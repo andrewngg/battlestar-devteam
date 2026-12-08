@@ -55,3 +55,8 @@
 [CR] Two gates, neither a code defect: [Git] commits the staged tree unchanged (AC1 passes on HEAD only then); QA runs php -l / artisan test / npm run build - PR #796 stays draft.
 [CR] Report: projects/mylrmp/04-cr/pr-7-review-r2.md - nits N-a..N-d cosmetic/QA-scope only.
 2026-12-08T13:19:59.9749217+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:20:51.1933567+08:00 "[CR]" task done - [CR] PR #7 approved: B1-B3, M1/M2/M3/M5, N1/N2 verified closed on the staged tree ΓÇö 7 paths, 0 Blade, restores hash-equal to baseline.
+2026-12-08T13:20:51.1933567+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:27:23.9801483+08:00 [QA] CONDITIONAL PASS TC-001-004: 16/24 criteria verified statically, 6 on runtime gates, 2 open (480px tap targets). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+[QA] Open: D1 480px selector vs spec ruling; D2 stale 03-dev patch set (mylrmp-tc001-003-vue.patch does not match the tree). Sign-off withheld; PR #796 stays draft.
+2026-12-08T13:27:23.9801483+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

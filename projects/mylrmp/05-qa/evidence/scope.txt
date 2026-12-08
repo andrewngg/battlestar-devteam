@@ -1,0 +1,57 @@
+# QA static evidence - scope (TC-001..TC-004 / PR #796)
+# tree: C:/Users/Admin/work/mylrmp2  branch: TC-001-003/gui-revamp  HEAD: d553b56cb09ff2e07b6a1a750611091f24978ae1
+# base: origin/irfan_dev = 64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3
+# captured: 2026-12-08T13:24:33+08:00
+
+## git diff --name-status origin/irfan_dev   (worktree, index == worktree)
+M	config/mylrmp-modules.php
+M	resources/css/app.css
+M	resources/js/Layouts/IndustriLayout.vue
+M	resources/js/Layouts/OfficerLayout.vue
+M	resources/js/Pages/Industri/Dashboard.vue
+M	resources/js/Pages/Industri/PilihSyarikat.vue
+M	resources/js/Pages/Officer/Dashboard.vue
+
+## git diff --stat origin/irfan_dev
+ config/mylrmp-modules.php                     | 46 ++++++++++++++-------------
+ resources/css/app.css                         | 38 ++++++++++++++++++++++
+ resources/js/Layouts/IndustriLayout.vue       | 45 ++++++++++++++++++++++++--
+ resources/js/Layouts/OfficerLayout.vue        |  4 +--
+ resources/js/Pages/Industri/Dashboard.vue     | 19 +++++++++--
+ resources/js/Pages/Industri/PilihSyarikat.vue | 33 +++++++++++++++++--
+ resources/js/Pages/Officer/Dashboard.vue      | 12 +++++--
+ 7 files changed, 162 insertions(+), 35 deletions(-)
+
+## git status --porcelain -uall
+M  resources/css/app.css
+M  resources/js/Layouts/IndustriLayout.vue
+M  resources/js/Layouts/OfficerLayout.vue
+M  resources/js/Pages/Industri/PilihSyarikat.vue
+M  resources/js/Pages/Officer/Dashboard.vue
+M  resources/views/components/layouts/industri.blade.php
+M  resources/views/components/layouts/officer.blade.php
+M  resources/views/industri/dashboard.blade.php
+D  resources/views/industri/pilih-syarikat.blade.php
+M  resources/views/layouts/industri.blade.php
+M  resources/views/officer/dashboard.blade.php
+
+## untracked files anywhere (expected: none)
+
+## paths under app/ routes/ database/ resources/views/ in the change set (expected: 0)
+(none)
+
+## restored Blade blobs: index vs origin/irfan_dev
+MATCH  b11b83185ec6c90b9f1afe8bf029d14f6617ecaa  resources/views/layouts/industri.blade.php
+MATCH  cf6133bcdd8e9eb25b3682ca5e1d6ea0a11d2acf  resources/views/components/layouts/industri.blade.php
+MATCH  c54a2bf18d784a88e0eae0cc6e7af799f75743b4  resources/views/industri/dashboard.blade.php
+MATCH  42f0b39c236e4374cc7039a59f51a6a25b0db326  resources/views/officer/dashboard.blade.php
+MATCH  9524afa6ee8436a1f3960bd328fddc96e7872fa8  resources/views/components/layouts/officer.blade.php
+
+## orphan view resources/views/industri/pilih-syarikat.blade.php
+fatal: path 'resources/views/industri/pilih-syarikat.blade.php' does not exist (neither on disk nor in the index)
+absent from index
+ls: cannot access 'resources/views/industri/pilih-syarikat.blade.php': No such file or directory
+absent from disk
+
+## git diff --name-status origin/irfan_dev -- resources/views/ (expected empty)
+(end)

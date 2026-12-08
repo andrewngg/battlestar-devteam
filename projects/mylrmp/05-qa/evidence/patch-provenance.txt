@@ -1,0 +1,14 @@
+# QA static evidence - provenance patch check (re-run, exit codes captured directly)
+# captured: 2026-12-08T13:25:14+08:00
+--- mylrmp-tc001-003.patch files=7 bytes=26120 rvp-nav-item-hits=0
+reverse-check exit=0
+--- mylrmp-tc001-003-vue.patch files=7 bytes=26970 rvp-nav-item-hits=7
+reverse-check exit=1
+error: patch failed: config/mylrmp-modules.php:514
+error: config/mylrmp-modules.php: patch does not apply
+error: patch failed: resources/css/app.css:8454
+error: resources/css/app.css: patch does not apply
+
+--- forward check against the post-image tree (expected to fail: tree IS the post-image)
+mylrmp-tc001-003.patch forward exit=1
+mylrmp-tc001-003-vue.patch forward exit=1

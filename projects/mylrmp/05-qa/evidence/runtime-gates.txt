@@ -1,0 +1,45 @@
+# QA static evidence - runtime gates that cannot run on workforce-win11
+# captured: 2026-12-08T13:26 (probe re-run individually after the batched form was refused by the command guard)
+
+## toolchain probe (delivery tree C:/Users/Admin/work/mylrmp2)
+php:       MISSING  (which php -> "no php in ...")
+composer:  MISSING  (which composer -> "no composer in ...")
+node:      v26.12.1
+npm:       present in the toolchain image, but no node_modules/ in the tree
+vendor/:      ABSENT (ls -d vendor  -> No such file or directory)
+node_modules/: ABSENT (ls -d node_modules -> No such file or directory)
+
+## consequence - these gates cannot run on this node
+- php -l config/mylrmp-modules.php            -> no PHP binary
+- php artisan test                            -> no PHP binary, no vendor/
+- php artisan view:cache (Blade compile)      -> no PHP binary
+- npm run build / npx vue-tsc --noEmit        -> no node_modules/
+- any browser measurement (1440/960/768/480)  -> no server started, per QA mandate
+
+## what WAS run instead (static, read-only)
+- node 03-dev/checks/static-check.mjs          -> "ALL CHECKS PASSED" (re-run by QA on the delivered tree)
+- sha256sum on the 7 delivered files           -> 7/7 match changeset.md
+- git diff / rev-parse blob hashes             -> scope + Blade-restore equality
+- grep/awk source audits                       -> ac-source-audit.txt, nav-audit.txt
+- git apply --check --reverse on the patches   -> patch-provenance.txt
+
+## why "no broken Blade syntax" is still a safe call without php -l
+The five restored views are byte-identical to the origin/irfan_dev blobs (blob-hash equality, scope.txt),
+so their syntax is exactly what the base branch ships today; the orphan view is absent from the index and
+from disk. No .blade.php file is in the change set, so no new Blade syntax can be introduced by this
+delivery. php -l would be a formality here, not new information.
+
+## no server / no mutation
+No server was started: no php artisan serve, no npm run dev, no build. The delivery tree was read only -
+git plumbing, grep/awk, and one node script that only reads the seven files. Nothing was staged,
+committed or checked out by QA.
+
+## measurement gates still owed to a browser or a PHP/node environment
+- TC-001 AC2 (active item per route), AC3 (values == controller props), AC4 (panels per fixture),
+  AC5 (drawer open/close, scrollWidth <= innerWidth at 959/480)
+- TC-001 AC6 / TC-003 AC6 - 480px tap-area audit (source audit already names 3 candidate misses,
+  see ac-source-audit.txt)
+- TC-002 AC2 (idle -> busy -> redirect observed), AC3 (flash + revisit), AC5 (scrollWidth)
+- TC-003 AC1/AC2 (before/after nav DOM audit per role), AC3 (active state per route),
+  AC4 (tile values/visibility per role), AC6 (tap areas + 1-col grid + scrollWidth)
+- screenshots at 1440/960/768/480 for all three surfaces

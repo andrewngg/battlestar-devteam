@@ -1,0 +1,54 @@
+# QA static evidence - changeset / manifest consistency
+# captured: 2026-12-08T13:25:09+08:00
+
+## 1. sha256 of the 7 delivered files vs changeset.md (03-dev/changeset.md lines 14-20)
+d2bdf0cfc7fbeed2 *config/mylrmp-modules.php
+1b4648663e3dc9a7 *resources/css/app.css
+24b36f10b9df0ab2 *resources/js/Layouts/IndustriLayout.vue
+0c7af54da8f36ca6 *resources/js/Layouts/OfficerLayout.vue
+77f8d6b004c13487 *resources/js/Pages/Industri/Dashboard.vue
+62ad6ee2158acefc *resources/js/Pages/Industri/PilihSyarikat.vue
+fdfb24a54f0c5c1d *resources/js/Pages/Officer/Dashboard.vue
+declared in changeset.md: d2bdf0cfc7fbeed2, 1b4648663e3dc9a7, 24b36f10b9df0ab2, 0c7af54da8f36ca6, 77f8d6b004c13487, 62ad6ee2158acefc, fdfb24a54f0c5c1d
+
+## 2. declared line counts vs wc -l (changeset.md uses wc -l + 1 for six entries; nit N-a)
+FILE                                          wc-l     declared
+config/mylrmp-modules.php                     583      584     
+resources/css/app.css                         8494     8494    
+resources/js/Layouts/IndustriLayout.vue       743      744     
+resources/js/Layouts/OfficerLayout.vue        266      267     
+resources/js/Pages/Industri/Dashboard.vue     253      254     
+resources/js/Pages/Industri/PilihSyarikat.vue 79       80      
+resources/js/Pages/Officer/Dashboard.vue      270      271     
+
+## 3. provenance patches - which one matches the delivered tree?  (see patch-provenance.txt)
+mylrmp-tc001-003.patch      : 7 files, 26120 bytes, rvp-nav-item hits 0 -> reverse-check exit 0 = MATCHES the tree
+mylrmp-tc001-003-vue.patch  : 7 files, 26970 bytes, rvp-nav-item hits 7 -> reverse-check exit 1 = DOES NOT MATCH
+(first output block below was produced by a pipeline and reported head's exit code, not git's; patch-provenance.txt is authoritative)
+
+## 4. why the -vue patch is stale (it carries a class the tree never had)
+rvp-nav-item occurrences in delivered resources/js: 0
+rvp-nav-group occurrences in delivered resources/js: 0
+-vue stat claims: resources/js/Layouts/OfficerLayout.vue | 22 ++---  (tree diff = 2 insertions / 2 deletions)
+2	2	resources/js/Layouts/OfficerLayout.vue
+(measurable consequence: the -vue patch's post-image OfficerLayout carries 22 changed lines, the delivered file 4)
+
+## 5. stale static-check record vs current tree
+checks/static-checks-tc001-003.txt asserts rvp-nav-item x6, rvp-nav-group x3, rvp-lewat x1 ('TC-001 revamp - additive') - none exist in the tree:
+resources/js/Layouts/OfficerLayout.vue:0
+resources/js/Pages/Officer/Dashboard.vue:0
+resources/js/Layouts/IndustriLayout.vue:0
+
+## 6. the record changeset.md actually cites (static-check.mjs, re-run by QA on the delivered tree)
+NOT RUN  php -l / php artisan view:cache / php artisan test - no PHP binary, no vendor/
+NOT RUN  vue-tsc / npm run build - no node_modules/
+Patch apply evidence: checks/patch-apply.txt (two-state, baseline origin/irfan_dev).
+No server was started.
+
+ALL CHECKS PASSED
+
+## 7. artefact inconsistency summary
+- changeset.md per-file SHA-256: all 7 MATCH the tree.
+- changeset.md statement 'post-image --check --reverse succeeds': true for mylrmp-tc001-003.patch (exit 0), false for mylrmp-tc001-003-vue.patch (exit 1).
+- 03-dev/README.md 'superseded artefacts' note is inverted: it calls mylrmp-tc001-003.patch superseded and -vue.patch current; the tree matches the former.
+- checks/static-checks-tc001-003.txt and mylrmp-tc001-003-vue.stat.txt record a superseded revision (187/40), not the delivered 162/35.

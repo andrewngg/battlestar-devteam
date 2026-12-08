@@ -1,0 +1,41 @@
+2026-12-08T13:27:23.9801483+08:00 [09-qa] [QA] CONDITIONAL PASS TC-001-004: 16/24 criteria verified statically, 6 on runtime gates, 2 open (480px tap targets). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+[QA] Open: D1 480px selector vs spec ruling; D2 stale 03-dev patch set (mylrmp-tc001-003-vue.patch does not match the tree). Sign-off withheld; PR #796 stays draft.
+2026-12-08T13:27:23.9801483+08:00 [09-qa] artifact: projects/mylrmp/05-qa/
+
+=== [QA] run record — TC-001..TC-004 sign-off (static verification only) — 2026-12-08T13:27+08:00 ===
+delivery tree : C:/Users/Admin/work/mylrmp2  branch TC-001-003/gui-revamp  HEAD d553b56 (+ staged fix round)
+base          : origin/irfan_dev = 64c153fa
+inputs        : 01-spec/TC-00{1,2,3}-acceptance.md, 02-design/TC-00{1,2,3}/, 03-dev/changeset.md + patches + checks/,
+                04-cr/pr-7-review-r2.md (APPROVE)
+method        : static only — git plumbing, grep/awk audits, sha256sum, one read-only node script.
+                No server, no npm run dev, no php artisan serve, no build, no browser. No file in the delivery
+                tree was staged, committed, checked out or edited by QA.
+verdict       : CONDITIONAL PASS — SIGN-OFF WITHHELD. 24 ACs = 16 PASS (static) / 6 CONDITION (C1-C6) / 2 OPEN.
+scope         : 7 files, 162+/35-, 0 paths under app/ routes/ database/ resources/views/, 0 untracked.
+                views/ vs base empty; 5 restored Blade blobs hash-equal to origin/irfan_dev; orphan view absent.
+                HEAD still lists 13 paths in origin/irfan_dev...HEAD (uncommitted fix round = [Git] gate G1).
+TC-001        : AC1 PASS (473/473 lines, keys 10/10, labels 56/56, can gates 25/25 identical, tuples 38 identical,
+                order = Design Q2), AC2/AC3/AC4/AC5 CONDITION (Runtime), AC6 OPEN (CTA .topbar-right > .btn-primary
+                36x40 at app.css:7825+7831 and .hdr-soalan 40px tall at app.css:7814 are outside the 44px rule at
+                IndustriLayout.vue:739), AC7 PASS (static), AC8 PASS.
+TC-002        : AC1/AC2/AC4/AC5/AC6/AC7 PASS (static), AC3 CONDITION. Triple signal (pl-baris-emas + Sedang digunakan
+                pill + primary wording), spinner + Sedang bertukar…, all rows disabled, empty state, reduced motion.
+TC-003        : AC1/AC2/AC4/AC5/AC7/AC8/AC9 PASS (static), AC3 CONDITION, AC6 OPEN (.topbar-logo 34px-tall crest
+                app.css:475 and .prof-akaun ~40px wide are outside the 7-control rule at app.css:8491).
+                app.css diff = one hunk at EOF, 38 added / 0 deleted lines → .portal-shell rules byte-identical.
+                muted 0.35 kept at app.css:1344; no .module-grid / .prof-btn / display:none in the banner.
+manifest      : 7/7 sha256 match changeset.md (d2bdf0cf, 1b464866, 24b36f10, 0c7af54d, 77f8d6b0, 62ad6ee2, fdfb24a5);
+                static-check.mjs re-run → ALL CHECKS PASSED. [D2] mylrmp-tc001-003-vue.patch is STALE (reverse-check
+                exit 1, carries rvp-nav-item x7 absent from the tree); mylrmp-tc001-003.patch matches (exit 0);
+                03-dev/README.md's superseded-artefacts note is inverted; static-checks-tc001-003.txt records the
+                stale revision. [N-a] app.css line column 8494 vs 8495.
+conditions    : C1 php -l/artisan test/blade compile (no php, no vendor), C2 npm build/vue-tsc (no node_modules),
+                C3 DOM audit 1440/960/768/480 with fixtures, C4 TC-002 state machine observed, C5 480px tap-area audit,
+                C6 [Git] commits the staged tree unmodified.
+artifacts     : projects/mylrmp/05-qa/TC-001-004-report.md
+                projects/mylrmp/05-qa/evidence/{scope,nav-audit,ac-source-audit,changeset-integrity,patch-provenance,runtime-gates}.txt
+dual-write    : cli log + hub mirror (2026-12-08_group.log) + pending-20261208-132724.json (hub 404, designed offline path)
+hand-off      : [QA] CONDITIONAL PASS TC-001-004 (PR #796) — 16/24 ACs verified statically, 6 conditions, 2 open (AC6 480px
+                tap targets); sign-off withheld; [D1] needs a Spec/Design ruling or one selector per portal, [D2] needs the
+                stale patch set withdrawn, [Git] G1 must commit the staged tree unchanged.
+=== end run record ===
