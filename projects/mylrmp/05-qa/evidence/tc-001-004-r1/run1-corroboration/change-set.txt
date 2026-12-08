@@ -1,0 +1,41 @@
+# change set 64c153fa..5fb318e5 — 2026-12-08T17:14:46+08:00
+
+## counts by status (all paths)
+    349 A
+      8 M
+## paths excluding public/build
+M	config/mylrmp-modules.php
+M	resources/css/app.css
+M	resources/js/Layouts/IndustriLayout.vue
+M	resources/js/Layouts/OfficerLayout.vue
+M	resources/js/Pages/Industri/Dashboard.vue
+M	resources/js/Pages/Industri/PilihSyarikat.vue
+M	resources/js/Pages/Officer/Dashboard.vue
+## forbidden trees (app routes database resources/views tests composer package vite)
+0
+
+## numstat, source only
+24	22	config/mylrmp-modules.php
+50	0	resources/css/app.css
+61	3	resources/js/Layouts/IndustriLayout.vue
+3	3	resources/js/Layouts/OfficerLayout.vue
+13	2	resources/js/Pages/Industri/Dashboard.vue
+31	2	resources/js/Pages/Industri/PilihSyarikat.vue
+9	3	resources/js/Pages/Officer/Dashboard.vue
+
+## Blade blob equality vs 64c153fa
+b11b83185ec6c90b9f1afe8bf029d14f6617ecaa b11b83185ec6c90b9f1afe8bf029d14f6617ecaa resources/views/layouts/industri.blade.php
+cf6133bcdd8e9eb25b3682ca5e1d6ea0a11d2acf cf6133bcdd8e9eb25b3682ca5e1d6ea0a11d2acf resources/views/components/layouts/industri.blade.php
+c54a2bf18d784a88e0eae0cc6e7af799f75743b4 c54a2bf18d784a88e0eae0cc6e7af799f75743b4 resources/views/industri/dashboard.blade.php
+42f0b39c236e4374cc7039a59f51a6a25b0db326 42f0b39c236e4374cc7039a59f51a6a25b0db326 resources/views/officer/dashboard.blade.php
+9524afa6ee8436a1f3960bd328fddc96e7872fa8 9524afa6ee8436a1f3960bd328fddc96e7872fa8 resources/views/components/layouts/officer.blade.php
+pilih-syarikat blade in tree: ABSENT
+
+## sha256 (first 16) of the 7 source files at 5fb318e5
+d2bdf0cfc7fbeed2  config/mylrmp-modules.php
+b3afb7637b1fb53c  resources/css/app.css
+946f31a091d64dcc  resources/js/Layouts/IndustriLayout.vue
+e7ca0ae16744671a  resources/js/Layouts/OfficerLayout.vue
+22ee04dce7618f65  resources/js/Pages/Industri/Dashboard.vue
+62ad6ee2158acefc  resources/js/Pages/Industri/PilihSyarikat.vue
+fdfb24a54f0c5c1d  resources/js/Pages/Officer/Dashboard.vue

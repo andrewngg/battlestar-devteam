@@ -1,0 +1,414 @@
+{
+    "sections": 5,
+    "items": 23,
+    "leaves": 55,
+    "withCan": 1,
+    "external": 7,
+    "structure": [
+        {
+            "cap": null,
+            "items": [
+                {
+                    "label": "Papan Pemuka",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                }
+            ]
+        },
+        {
+            "cap": "Permohonan Saya",
+            "items": [
+                {
+                    "code": "RACUN",
+                    "children": [
+                        {
+                            "label": "e-Daftar",
+                            "url": null,
+                            "can": "applications.create",
+                            "external": false
+                        },
+                        {
+                            "label": "e-Perawis",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "e-Variasi",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Perosak Baharu",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Permohonan Lain",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "e-Lesen LRMP",
+                    "children": [
+                        {
+                            "label": "e-Premis",
+                            "url": null,
+                            "can": null,
+                            "external": true
+                        },
+                        {
+                            "label": "e-HTP",
+                            "url": null,
+                            "can": null,
+                            "external": true
+                        },
+                        {
+                            "label": "e-Exam",
+                            "url": null,
+                            "can": null,
+                            "external": true
+                        },
+                        {
+                            "label": "e-PCO",
+                            "url": null,
+                            "can": null,
+                            "external": true
+                        },
+                        {
+                            "label": "e-Import",
+                            "url": null,
+                            "can": null,
+                            "external": true
+                        }
+                    ]
+                },
+                {
+                    "code": "e-Premis",
+                    "children": [
+                        {
+                            "label": "Pembaharuan Lesen Simpan dan Jual",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Inventori dan Stok Masuk",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Rekod Jualan Racun Terkawal",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Laporan Penjualan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Lesen SJ",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "e-HTP",
+                    "children": [
+                        {
+                            "label": "Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permit",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "e-PCO",
+                    "children": [
+                        {
+                            "label": "Permohonan Lesen",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Lesen",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "e-Import",
+                    "children": [
+                        {
+                            "label": "Pertanyaan Awal Produk Bioaktif",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Notifikasi Eksport",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Sokongan Eksport & Pelepasan Kastam",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Permit Standard / Sampel / R&D",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Laporan Penggunaan R&D",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "e-Iklan",
+                    "children": [
+                        {
+                            "label": "Pertanyaan Awal Iklan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Permohonan Iklan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Pembatalan Sijil Iklan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "e-Exam",
+                    "children": [
+                        {
+                            "label": "Permohonan Peperiksaan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Peperiksaan Dalam Talian",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "i-Services",
+                    "children": [
+                        {
+                            "label": "Aduan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Khidmat Nasihat",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                },
+                {
+                    "code": "BAJA",
+                    "children": [
+                        {
+                            "label": "Semak Nama Dagangan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "e-Daftar",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "e-Variasi",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        },
+                        {
+                            "label": "Senarai Permohonan",
+                            "url": null,
+                            "can": null,
+                            "external": false
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "cap": "Rekod",
+            "items": [
+                {
+                    "label": "Semua Permohonan",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                },
+                {
+                    "label": "Semua Lesen",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                },
+                {
+                    "label": "Rekod Pemeriksaan",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                },
+                {
+                    "label": "Notifikasi",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                }
+            ]
+        },
+        {
+            "cap": "Akaun",
+            "items": [
+                {
+                    "label": "Profil Syarikat",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                },
+                {
+                    "label": "Ejen Syarikat",
+                    "url": null,
+                    "can": "urus-ejen",
+                    "external": false
+                },
+                {
+                    "label": "Pratonton Borang SRS",
+                    "url": null,
+                    "can": null,
+                    "external": true
+                },
+                {
+                    "label": "Bayaran Dalam Talian",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                },
+                {
+                    "label": "Temujanji Pelanggan",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                },
+                {
+                    "label": "Aplikasi Mudah Alih",
+                    "url": null,
+                    "can": null,
+                    "external": true
+                }
+            ]
+        },
+        {
+            "cap": "Semakan prototaip",
+            "items": [
+                {
+                    "label": "Maklum balas prototaip",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                },
+                {
+                    "label": "Soalan pengesahan",
+                    "url": null,
+                    "can": null,
+                    "external": false
+                }
+            ]
+        }
+    ]
+}

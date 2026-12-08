@@ -1,0 +1,12 @@
+# build identity — 2026-12-08T17:14:39+08:00
+HEAD:            763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa  (fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles)
+origin/irfan_dev: 763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa
+fix/tc001-kpi-960: 763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa
+worktree:        ?? qa-evidence/ 
+
+# NOTE: the branch moved to the new head after this run was commissioned;
+# the graded build 5fb318e5 is pinned in a detached worktree;
+# git log:
+763795fa fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles
+5fb318e5 fix(ui): 2-up KPI band 960-1240px + .rvp-* banner above screen anchors (QA run-1 F-2/D3)
+88b150a4 chore(build): rebuild public/build for a93306ba

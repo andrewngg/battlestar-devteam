@@ -1,0 +1,19 @@
+# shipped artefact checks — 5fb318e5 — 2026-12-08T17:17:33+08:00
+
+## manifest entries / missing files
+entries 344 missing 0
+
+## asset blob parity vs 5fb318e5
+checked 350 files, mismatches: 0
+
+## layout chunk .kpi-row rules
+@media (width<=1240px) and (width>=960px){.industri-shell .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+1240px hits: 1
+1100px hits: 0
+
+## anchor check, four refs
+64c153fa: lines=8457 ends_with_anchors=True borang_once=True bingkai_before_first=True banner_ix=-1 first_anchor_ix=740361 banner_before_anchor=False
+88b150a4: lines=8506 ends_with_anchors=False borang_once=True bingkai_before_first=True banner_ix=740655 first_anchor_ix=740361 banner_before_anchor=False
+   tail: i { margin-right: 0; }|  .rvp-tile .tile-stat:nth-child(1) .tile-stat-n { font-size: 26px; }|}|/* === end .rvp-* === */|
+5fb318e5: lines=8507 ends_with_anchors=True borang_once=True bingkai_before_first=True banner_ix=740362 first_anchor_ix=743470 banner_before_anchor=True
+HEAD: lines=8507 ends_with_anchors=True borang_once=True bingkai_before_first=True banner_ix=740362 first_anchor_ix=743470 banner_before_anchor=True

@@ -292,3 +292,9 @@ Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+
 2026-12-08T17:09:03+08:00 [Git] spec-forms fix: committed 763795fa fix(spec) on fix/tc001-kpi-960 (4 PHP files, qa-evidence excluded) - pushed.
 2026-12-08T17:09:03+08:00 [Git] tracking branch: fast-forward irfan_dev 5fb318e5..763795fa, no force - refs verified equal via gh api.
 2026-12-08T17:09:03+08:00 [11-git] hub_push: failed (404) - message queued in projects/mylrmp/log/hub/pending-20261208-170841.json
+2026-12-08T17:09:37.8721791+08:00 "[Git]" task done - "[Git]" shipped out-of-scope spec-forms fix 763795fa (4 PHP files, qa-evidence excluded) and fast-forwarded irfan_dev 5fb318e5..763795fa with refs verified via ...
+2026-12-08T17:09:37.8721791+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T17:17:03.1258107+08:00 [QA] PASS TC-001-004: 15/24 criteria (0 FAIL / 0 OPEN / 9 CONDITION) on irfan_dev@5fb318e5 - run 1 NOT banked (0/3).
+[QA] D3 and F-2 closed, re-executed independently from the pinned 5fb318e5 bytes; F-5 reproduced on base 64c153fa, so pre-existing. Head has since moved to 763795fa (4 PHP files) - not covered, the sequence restarts there.
+[QA] Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md | corroboration: projects/mylrmp/05-qa/TC-001-004-r1-independent-check.md | evidence: projects/mylrmp/05-qa/evidence/tc-001-004-r1/run1b/
+2026-12-08T17:17:03.1258107+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

@@ -1,0 +1,348 @@
+{
+ "build": "5fb318e5",
+ "path": "harness-officer.html",
+ "samples": {
+  "1440": {
+   "vw": 1440,
+   "gridStyle": "263px 263px 263px 263px",
+   "tiles": 11,
+   "tileW": [
+    263
+   ],
+   "tileH": [
+    295.5,
+    206.5,
+    155.75
+   ],
+   "docSW": 1440,
+   "docCW": 1440,
+   "mcSW": 1166,
+   "mcCW": 1166,
+   "sidebarRows": 14,
+   "sidebarMin": 37,
+   "sidebarUnder44": 14,
+   "ctrls": [
+    {
+     "t": "hdr-cari|Cari",
+     "w": 600,
+     "h": 40
+    },
+    {
+     "t": "hdr-oku|Alat oku",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-peta|Peta aliran",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-soalan|Soalan",
+     "w": 41,
+     "h": 40
+    },
+    {
+     "t": "btn-ghost notif-btn|Notifikasi",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "prof-akaun|Akaun Syarikat",
+     "w": 71.88,
+     "h": 44
+    }
+   ]
+  },
+  "1240": {
+   "vw": 1240,
+   "gridStyle": "213px 213px 213px 213px",
+   "tiles": 11,
+   "tileW": [
+    213
+   ],
+   "tileH": [
+    295.5,
+    206.5,
+    176
+   ],
+   "docSW": 1240,
+   "docCW": 1240,
+   "mcSW": 966,
+   "mcCW": 966,
+   "sidebarRows": 14,
+   "sidebarMin": 37,
+   "sidebarUnder44": 14,
+   "ctrls": [
+    {
+     "t": "hdr-cari|Cari",
+     "w": 600,
+     "h": 40
+    },
+    {
+     "t": "hdr-oku|Alat oku",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-peta|Peta aliran",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-soalan|Soalan",
+     "w": 41,
+     "h": 40
+    },
+    {
+     "t": "btn-ghost notif-btn|Notifikasi",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "prof-akaun|Akaun Syarikat",
+     "w": 56.88,
+     "h": 44
+    }
+   ]
+  },
+  "960": {
+   "vw": 960,
+   "gridStyle": "300px 300px",
+   "tiles": 11,
+   "tileW": [
+    300
+   ],
+   "tileH": [
+    295.5,
+    206.5,
+    155.75
+   ],
+   "docSW": 960,
+   "docCW": 960,
+   "mcSW": 686,
+   "mcCW": 686,
+   "sidebarRows": 14,
+   "sidebarMin": 37,
+   "sidebarUnder44": 14,
+   "ctrls": [
+    {
+     "t": "hdr-cari|Cari",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-oku|Alat oku",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-peta|Peta aliran",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-soalan|Soalan",
+     "w": 41,
+     "h": 40
+    },
+    {
+     "t": "btn-ghost notif-btn|Notifikasi",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "prof-akaun|Akaun Syarikat",
+     "w": 56.88,
+     "h": 44
+    }
+   ]
+  },
+  "768": {
+   "vw": 768,
+   "gridStyle": "356px 356px",
+   "tiles": 11,
+   "tileW": [
+    356
+   ],
+   "tileH": [
+    295.5,
+    206.5,
+    155.75
+   ],
+   "docSW": 768,
+   "docCW": 768,
+   "mcSW": 758,
+   "mcCW": 758,
+   "sidebarRows": 14,
+   "sidebarMin": 37,
+   "sidebarUnder44": 14,
+   "ctrls": [
+    {
+     "t": "topbar-menu|Buka menu",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "topbar-logo|Jabatan PertanianS",
+     "w": 38,
+     "h": 38
+    },
+    {
+     "t": "hdr-cari|Cari",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-oku|Alat oku",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-peta|Peta aliran",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "hdr-soalan|Soalan",
+     "w": 41,
+     "h": 40
+    },
+    {
+     "t": "btn-ghost notif-btn|Notifikasi",
+     "w": 40,
+     "h": 40
+    },
+    {
+     "t": "prof-akaun|Akaun Syarikat",
+     "w": 56.88,
+     "h": 44
+    }
+   ]
+  },
+  "480": {
+   "vw": 480,
+   "gridStyle": "438px",
+   "tiles": 11,
+   "tileW": [
+    438
+   ],
+   "tileH": [
+    295.5,
+    206.5,
+    155.75
+   ],
+   "docSW": 480,
+   "docCW": 480,
+   "mcSW": 470,
+   "mcCW": 470,
+   "sidebarRows": 14,
+   "sidebarMin": 60,
+   "sidebarUnder44": 0,
+   "ctrls": [
+    {
+     "t": "topbar-menu|Buka menu",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "topbar-logo|Jabatan PertanianS",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-cari|Cari",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-oku|Alat oku",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-peta|Peta aliran",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-soalan|Soalan",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "btn-ghost notif-btn|Notifikasi",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "prof-akaun|Akaun Syarikat",
+     "w": 56.88,
+     "h": 44
+    }
+   ]
+  },
+  "390": {
+   "vw": 390,
+   "gridStyle": "348px",
+   "tiles": 11,
+   "tileW": [
+    348
+   ],
+   "tileH": [
+    295.5,
+    206.5,
+    155.75
+   ],
+   "docSW": 390,
+   "docCW": 390,
+   "mcSW": 380,
+   "mcCW": 380,
+   "sidebarRows": 14,
+   "sidebarMin": 60,
+   "sidebarUnder44": 0,
+   "ctrls": [
+    {
+     "t": "topbar-menu|Buka menu",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "topbar-logo|Jabatan PertanianS",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-cari|Cari",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-oku|Alat oku",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-peta|Peta aliran",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "hdr-soalan|Soalan",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "btn-ghost notif-btn|Notifikasi",
+     "w": 44,
+     "h": 44
+    },
+    {
+     "t": "prof-akaun|Akaun Syarikat",
+     "w": 56.88,
+     "h": 44
+    }
+   ]
+  }
+ }
+}
