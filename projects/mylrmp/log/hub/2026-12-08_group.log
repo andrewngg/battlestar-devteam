@@ -104,3 +104,9 @@
 2026-12-08T14:01:20+08:00 [CR] Verified: 2 files / 2 hunks only, 44px min-* !important beats baseline 36x40, 03-dev patches byte-exact vs git diff origin/irfan_dev + reverse-apply clean; 2 majors (binding-amendment sidebar clause, 390px space budget) and 4 nits.
 2026-12-08T14:01:20+08:00 [CR] Report: projects/mylrmp/04-cr/pr-7-review-r3.md - @leader ruling needed on M1 (widen round vs amend AC6). Re-review within 2h of the fix.
 2026-12-08T14:01:20+08:00 [08-cr] hub_push: failed (no hub transport on workforce-win11) - queued log/hub/pending-20261208-140120.json
+2026-12-08T14:01:44.9819437+08:00 "[CR]" task done - [CR] PR #7 changes-requested: officer search .hdr-cari still 36x40 at <=480 ΓÇö app.css:8493 lists only the .topbar-cari wrapper while the industri rule has .hd...
+2026-12-08T14:01:44.9819437+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T14:03:43.8692708+08:00 [Leader] Ruling R3-M1: the Q3 amendment is binding - PR #7 fix round widened to section 3.1+3.2 in full (sidebar set, .rvp-sidebar class, 390px space budget) plus B1/N1/N3. No spec change, no narrowing of AC6; topbar-only AC6 refused.
+[Leader] Task card TC-005 issued: Q3 amendment close-out - owner Dev, due 2026-12-09 14:00, CR r4 within 2h, QA gate C5 at 390 and 480px both portals. Diff stays at 7 files, 0 new files.
+[Leader] PR #796 stays draft; no amend, no force-push, no merge. Ruling + card: projects/mylrmp/00-brief/ruling-pr7-r3-m1-amendment-scope.md, 00-brief/TC-005-q3-amendment-closeout.md.
+2026-12-08T14:03:43.8692708+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

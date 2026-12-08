@@ -5,6 +5,11 @@
 - Due: **2026-12-09 18:00 (+08)**; CR re-review within 2h of the fix push
 - Tree: `C:/Users/Admin/work/mylrmp2`, branch `TC-001-003/gui-revamp` (HEAD d553b56, PR #796).
   **Not** the Downloads copy — a fix that exists only there does not exist.
+- **Partially superseded 2026-12-08 14:05:** CR r3 found this card's item-2 wording confined the
+  diff to the two topbar rules. The remaining scope (amendment §3.1/§3.2 in full, B1, N1, N3) is
+  re-issued as `00-brief/TC-005-q3-amendment-closeout.md` per ruling
+  `00-brief/ruling-pr7-r3-m1-amendment-scope.md`. AC1-AC8 below stay in force as regression
+  constraints.
 
 ## Scope — exactly these edits
 

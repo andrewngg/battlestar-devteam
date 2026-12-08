@@ -57,6 +57,18 @@ numbered subdir; [Git] commits on behalf of all roles.
   tree `C:/Users/Admin/work/mylrmp2`, branch `TC-001-003/gui-revamp`, PR #796 (draft until CR
   approval and QA sign-off).
 
+- D3 — Q3 amendment scope (2026-12-08, closes CR r3 M1): `02-design/TC-001-003-amendment-q3.md`
+  is **binding**, and TC-004's card wrongly confined the fix round to the two topbar rules.
+  Ruling: the round is **widened to amendment §3.1 and §3.2 in full** — sidebar set
+  (`.brand-anchor`, `.nav-a`, `.nav-parent`, `.nav-child`, `.sidebar-togol`), the `.rvp-sidebar`
+  class on the officer `<nav>`, the 390 px space-budget line — plus CR **B1** (`.hdr-cari` in the
+  `.rvp-topbar` list), **N1** (`.status-talian`/`.topbar-cari` symmetry) and **N3**
+  (full-enumeration assertions in `static-check.mjs`). **No [Spec] change, no narrowing of AC6**;
+  the topbar-only AC6 alternative is refused (it contradicts `TC-001-acceptance.md:30-31` and
+  reopens QA [D1]). Diff stays at 7 files, 0 new files. Card `00-brief/TC-005-q3-amendment-closeout.md`;
+  full rationale and constraints: `00-brief/ruling-pr7-r3-m1-amendment-scope.md`. PR #796 stays
+  draft; no amend, no force-push, no merge.
+
 ## Risks / open questions
 - R1: Blade vs Inertia path ambiguity (gated by D1).
 - R2: Agent view — no Blade file confirmed for /industri/pilih-syarikat yet; [Spec]
