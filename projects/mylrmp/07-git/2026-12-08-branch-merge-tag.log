@@ -92,3 +92,15 @@
 2026-12-08T16:55:10+08:00 [Git] push: scripts/gh-ship.ps1 -Branch TC-006/final-report-translations -AllowDirty -> fork; remote fork ref verified = 34af140
 2026-12-08T16:55:10+08:00 [Git] PR #2: draft=true state=OPEN head=34af140; body updated with QA run-1 (FAIL, not banked) + 3-run signoff rule; no force-push, no merge, no history rewrite
 2026-12-08T16:55:10+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/ for the next agent turn
+2026-12-08T17:08:40.0281328+08:00 [Git] ship branch=fix/tc001-kpi-960 sha=763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T17:08:40.0281328+08:00 [Git] commits ahead of origin/irfan_dev = 1
+2026-12-08T17:09:00+08:00 [Git] TASK out-of-scope defect fix (TC-001 spec forms) - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks; model=direct base=developer-unijaya/mylrmp2:irfan_dev
+2026-12-08T17:09:00+08:00 [Git] scope: app/Support/OfficerRoles.php (new ada()), app/Support/Spec/BorangPortal.php (opsi() default branch guards empty ada()), app/Http/Controllers/Officer/AnnouncementController.php (same guard), database/seeders/DatabaseSeeder.php (registers DemoEimportAliranSeeder) - 4 files, +17/-2; qa-evidence/ left untracked and NOT committed
+2026-12-08T17:09:00+08:00 [Git] pre-commit verify: php -l clean on all 4 files (PHP 8.3.37); task-card evidence: reproduced RoleDoesNotExist 'Pegawai Import', opsi() returns OK after fix, /industri/borang/racun.variasi renders, BingkaiTugasTest+Navigasi 10 passed/2 skipped
+2026-12-08T17:09:00+08:00 [Git] commit 763795fa on fix/tc001-kpi-960: fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles
+2026-12-08T17:09:00+08:00 [Git] push task branch: scripts/gh-ship.ps1 -Branch fix/tc001-kpi-960 -NoPR -Project mylrmp -> origin; remote ref verified = 763795fa
+2026-12-08T17:09:00+08:00 [Git] FF precheck: origin/irfan_dev..HEAD = 1, HEAD..origin/irfan_dev = 0, merge-base --is-ancestor = true - fast-forward safe
+2026-12-08T17:09:00+08:00 [Git] push: GIT_TERMINAL_PROMPT=0 git push origin HEAD:irfan_dev -> 5fb318e5..763795fa (fast-forward, no force)
+2026-12-08T17:09:00+08:00 [Git] gh api verify: branches/irfan_dev = 763795fa; branches/fix/tc001-kpi-960 = 763795fa (equal); compare 5fb318e5...763795fa status=ahead ahead=1 behind=0 files=the 4 PHP files (no qa-evidence/)
+2026-12-08T17:09:00+08:00 [Git] history: 5fb318e5..763795fa = 1 commit, 0 merge commits, parent = 5fb318e5 - linear, no rebase, no amend, no tag, main/master untouched
+2026-12-08T17:09:00+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/pending-20261208-170841.json for the next agent turn

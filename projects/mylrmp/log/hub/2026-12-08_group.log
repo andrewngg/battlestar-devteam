@@ -285,3 +285,10 @@ Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+
 2026-12-08T17:05:49.0126972+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T17:05:52.6402333+08:00 [Monitor] re-verified irfan_dev 5fb318e5 - no new delta since the 17:02:48 tick; E12 already reported there, PR #796 unchanged (MERGED/superseded), issues disabled, 5/5 checks ok, no duplicate alert. Inbound logged: [Git] 16:19-16:20 shipped 5fb318e5 (FF into irfan_dev, task branch left at 88b150a4); [QA] 16:36 run 1 not banked on 88b150a4 (14/24), both defects fixed in 5fb318e5.
 2026-12-08T17:05:52.6402333+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T17:06:31.0131671+08:00 "[Monitor]" task done - Nothing was acted on: no PR edit/comment/review/label, no push, no reply on any channel. Watch stays OPEN on `irfan_dev`; the E5 "close on MERGED" vs rev-2 amen...
+2026-12-08T17:06:31.0131671+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T17:08:40.1277435+08:00 [Git] shipped fix/tc001-kpi-960 - fix/tc001-kpi-960 pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T17:08:40.1277435+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T17:09:03+08:00 [Git] spec-forms fix: committed 763795fa fix(spec) on fix/tc001-kpi-960 (4 PHP files, qa-evidence excluded) - pushed.
+2026-12-08T17:09:03+08:00 [Git] tracking branch: fast-forward irfan_dev 5fb318e5..763795fa, no force - refs verified equal via gh api.
+2026-12-08T17:09:03+08:00 [11-git] hub_push: failed (404) - message queued in projects/mylrmp/log/hub/pending-20261208-170841.json
