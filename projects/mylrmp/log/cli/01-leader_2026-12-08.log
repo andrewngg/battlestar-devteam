@@ -48,3 +48,7 @@ Monitoring gate satisfied - PR #796 still draft, gates C1/C2/C5 unwaived, projec
 2026-12-08T15:32:02.0552368+08:00 ["[Leader]"] launched backend=hermes exit=0
 2026-12-08T15:32:02.0552368+08:00 ["[Leader]"] "[Leader]" task done - [Leader] commissioned [Monitor] watch on PR #796 - spec, hourly cron 4a684a1e9695 and a verified baseline tick on disk.
 2026-12-08T15:32:02.0906564+08:00 [01-leader] "[Leader]" task done - [Leader] commissioned [Monitor] watch on PR #796 - spec, hourly cron 4a684a1e9695 and a verified baseline tick on disk.
+2026-12-08T15:44:31.1357063+08:00 [01-leader] [Leader] D8 recorded: version tracking on irfan_dev - 00-brief/D8-version-tracking-irfan-dev.md (supersedes nothing).
+[Leader] Watch spec rev 2: irfan_dev head surface, E12 new version / E13 PR superseded / E14 divergence - 00-brief/watch-spec-mylrmp.md.
+[Leader] Task card TC-007 issued: V1 asset commit + fast-forward to irfan_dev - owner [Git] with [Dev] build, due 2026-12-09 18:00 +08.
+2026-12-08T15:44:31.1357063+08:00 [01-leader] artifact: projects/mylrmp/00-brief/

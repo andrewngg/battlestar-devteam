@@ -191,3 +191,11 @@ Monitoring gate satisfied - PR #796 still draft, gates C1/C2/C5 unwaived, projec
 2026-12-08T15:36:14.5605359+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T15:36:21.5850484+08:00 [Git] committed 93534a3 handover monitoring - Leader handover_monitoring, Monitor leader_link, team-rules, 11-monitor baseline/inbound/alerts/state, logs; shipped with Leader 5169679 to PR #2 draft - validate PASSED 203, no force-push.
 2026-12-08T15:36:21.5850484+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:36:37.2656782+08:00 "[Dev]" task done - [Dev] fix round 4 applied - KPI baselines equal at 3px, ready for re-review.
+2026-12-08T15:36:37.2656782+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:37:09.1934131+08:00 "[Git]" task done - [Git] committed 93534a3 + 49caae5 + 21a3f98 on TC-006/final-report-translations, pushed to fork and updated draft PR #2 (validate PASSED, no force-push) - shipp...
+2026-12-08T15:37:09.1934131+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:44:31.1357063+08:00 [Leader] D8 recorded: version tracking on irfan_dev - 00-brief/D8-version-tracking-irfan-dev.md (supersedes nothing).
+[Leader] Watch spec rev 2: irfan_dev head surface, E12 new version / E13 PR superseded / E14 divergence - 00-brief/watch-spec-mylrmp.md.
+[Leader] Task card TC-007 issued: V1 asset commit + fast-forward to irfan_dev - owner [Git] with [Dev] build, due 2026-12-09 18:00 +08.
+2026-12-08T15:44:31.1357063+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
