@@ -2,3 +2,10 @@
 [CR] Vue path is close: industri_nav reorder verified loss-free (0 lost/dup/url-changed), design Q1-Q9 traceable, no backend file touched.
 [CR] Report: projects/mylrmp/04-cr/pr-7-review.md - 3 blockers, 4 majors; @leader ruling needed on D1 scope. Re-review within 2h of fixes.
 2026-12-08T13:06:32.2956362+08:00 [08-cr] artifact: projects/mylrmp/04-cr/pr-7-review.md
+2026-12-08T13:06:51.6350755+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-08T13:06:51.6350755+08:00 ["[CR]"] "[CR]" task done - [CR] M1/M2/M3/M5 listed with file:line; re-review within 2h of a fix push. @leader ruling needed on D1 scope if [Dev] disputes blocker 1.
+2026-12-08T13:06:51.7028966+08:00 [08-cr] "[CR]" task done - [CR] M1/M2/M3/M5 listed with file:line; re-review within 2h of a fix push. @leader ruling needed on D1 scope if [Dev] disputes blocker 1.
+2026-12-08T13:19:59.9749217+08:00 [08-cr] [CR] PR #7 approved: B1-B3, M1/M2/M3/M5, N1/N2 verified closed on the staged tree - 7 paths, 0 Blade, restores hash-equal to baseline.
+[CR] Two gates, neither a code defect: [Git] commits the staged tree unchanged (AC1 passes on HEAD only then); QA runs php -l / artisan test / npm run build - PR #796 stays draft.
+[CR] Report: projects/mylrmp/04-cr/pr-7-review-r2.md - nits N-a..N-d cosmetic/QA-scope only.
+2026-12-08T13:19:59.9749217+08:00 [08-cr] artifact: projects/mylrmp/04-cr/pr-7-review-r2.md
