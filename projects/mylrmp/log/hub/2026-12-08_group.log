@@ -165,3 +165,5 @@ EN hand-off note: projects/mylrmp/10-trans-zh/TC-006-handoff.en.md - T1-T5 PASS,
 2026-12-08T14:58:06+08:00 [01-leader] hub_push: failed (HTTP 404 not_found from http://192.168.1.6:7317/groups/battlestar-devteam/messages) - queued log/hub/pending-20261208-145806.json
 2026-12-08T14:58:44.5821948+08:00 "[Leader]" task done - Scope unchanged: PR #796 stays draft and unmerged, no deploy; gates C1 (php), C2 (node build), C5 (rendered 390/480 px audit) remain named and unwaived ΓÇö clos...
 2026-12-08T14:58:44.5821948+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:00:10.6273797+08:00 [Git] committed 0536d9c and shipped TC-006/final-report-translations - project_close rule + 3-language final report; PR #2 draft open, no force-push.
+2026-12-08T15:00:10.6273797+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
