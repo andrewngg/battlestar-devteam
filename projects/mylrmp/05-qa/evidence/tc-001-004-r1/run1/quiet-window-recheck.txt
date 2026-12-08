@@ -1,0 +1,26 @@
+### authoritative sequential re-check 17:03:28
+== HEAD 5fb318e5 ==
+  [31;1m⨯[39;22m[90m [39m[90meach e lesen module opens there from its own link[39m[90m                                                           [39m [90m1.99s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mwithout e lesen the portal s own licence screens come back[39m[90m                                                  [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery registry leaf resolves to a real route[39m[90m                                                                [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mexactly one leaf is active per page[39m[90m                                                                         [39m [90m0.64s[39m  
+  [32;1m✓[39;22m[90m [39m[90munfiltered leaf is not active on a filtered page[39m[90m                                                            [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90mnav is not shared with guests[39m[90m                                                                               [39m [90m0.22s[39m  
+  [90mTests:[39m    [31;1m2 failed[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (42 assertions)[39m
+
+== BASE 64c153fa (worktree) ==
+  [31;1m⨯[39;22m[90m [39m[90meach e lesen module opens there from its own link[39m[90m                                                           [39m [90m2.72s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mwithout e lesen the portal s own licence screens come back[39m[90m                                                  [39m [90m0.50s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery registry leaf resolves to a real route[39m[90m                                                                [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90mexactly one leaf is active per page[39m[90m                                                                         [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90munfiltered leaf is not active on a filtered page[39m[90m                                                            [39m [90m0.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mnav is not shared with guests[39m[90m                                                                               [39m [90m0.30s[39m  
+  [90mTests:[39m    [31;1m2 failed[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (42 assertions)[39m
+
+== HEAD BingkaiTugasTest ==
+  [33;1m-[39;22m[90m [39m[90mevery part draws as designed[39m[90m [39m[33m→ node is not installed[39m[90m                                                        [39m [90m0.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe stylesheet ends with one empty anchor per screen in order[39m[90m                                               [39m [90m0.10s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery word the parts write has an english line[39m[90m                                                              [39m [90m0.10s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach part says how to use it and keeps its looks in the stylesheet[39m[90m                                          [39m [90m0.10s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old rail and the form dialog keep working for their users[39m[90m                                               [39m [90m0.12s[39m  
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (49 assertions)[39m

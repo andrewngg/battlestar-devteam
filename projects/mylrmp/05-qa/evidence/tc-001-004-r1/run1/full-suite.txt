@@ -2584,3 +2584,375 @@ operable program or batch file.
   [32;1m✓[39;22m[90m [39m[90man application with an empty chapter can be rejected with a reason[39m[90m                                          [39m [90m0.78s[39m  
   [32;1m✓[39;22m[90m [39m[90mthe super admin changes the status with a reason[39m[90m                                                            [39m [90m1.12s[39m  
   [32;1m✓[39;22m[90m [39m[90ma demo product carries its borang a so ps and pk can be tried[39m[90m                                               [39m [90m0.36s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SemakanNotaSrsTest[39m
+  [32;1m✓[39;22m[90m [39m[90mitem 24 names follow the application type[39m[90m                                                                   [39m [90m0.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbahagian b and d limits[39m[90m                                                                                     [39m [90m3.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90manswers fill from bahagian c and d[39m[90m                                                                          [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90man analytical standard must outlast a year[39m[90m                                                                  [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbab 7 follows efikasi pptx[39m[90m                                                                                  [39m [90m5.75s[39m  
+  [32;1m✓[39;22m[90m [39m[90mracun biologi follows gp7[39m[90m                                                                                  [39m [90m19.90s[39m  
+  [32;1m✓[39;22m[90m [39m[90mracun biologi bab 1 as the reviewers asked[39m[90m                                                                 [39m [90m18.89s[39m  
+  [32;1m✓[39;22m[90m [39m[90mracun biologi after the reviews of 20 okt[39m[90m                                                                  [39m [90m33.98s[39m  
+  [32;1m✓[39;22m[90m [39m[90mracun biologi bab d as unit toksikologi asked[39m[90m                                                               [39m [90m8.59s[39m  
+  [32;1m✓[39;22m[90m [39m[90mracun biologi bab a asks for the sds unit toksikologi reads[39m[90m                                                [39m [90m19.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mracun biologi bab a after the reviews of 21 okt[39m[90m                                                            [39m [90m74.26s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SemakanTeknikalIsiContohTest[39m
+  [32;1m✓[39;22m[90m [39m[90mit fills only what the unit left empty and the unit can then be sent[39m[90m                                        [39m [90m1.99s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe fill keeps the remarks the unit already wrote[39m[90m                                                           [39m [90m0.88s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach unit says what it filled[39m[90m                                                                               [39m [90m1.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90many penilai teknikal fills every unit that is still open and the fill names them[39m[90m                            [39m [90m4.75s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SemakanTeknikalParameterTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma study set item offers its own fields in spec order to every unit[39m[90m                                          [39m [90m1.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe evaluator queries fields of a study and an old free text reason is kept[39m[90m                                 [39m [90m0.72s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit efikasi queries a study by parameter only[39m[90m                                                              [39m [90m1.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma query needs a field of that study and another unit takes it too[39m[90m                                           [39m [90m1.12s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe queries pool beside the unit box where they can be changed or dropped[39m[90m                                   [39m [90m0.71s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe letter lists each query under its item and each goes to the company to answer[39m[90m                           [39m [90m2.04s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company answers each query against its field and the evaluator reads it beside the query[39m[90m                [39m [90m4.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma kuiri without field queries reads and answers as before[39m[90m                                                   [39m [90m1.81s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SemakanTeknikalTabTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma unit tab has no kuiri badge[39m[90m                                                                               [39m [90m0.26s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SemakanTeknikalTest[39m
+  [32;1m✓[39;22m[90m [39m[90meach unit lists the applicants data for review[39m[90m                                                              [39m [90m1.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mitems fall into sub chapters by heading number or chapter[39m[90m                                                   [39m [90m1.66s[39m  
+  [32;1m✓[39;22m[90m [39m[90man officer amends a complete item beside the original which stays[39m[90m                                           [39m [90m1.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma tidak lengkap item keeps its amendment and both reach the company[39m[90m                                         [39m [90m1.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly a penilai teknikal at tech review may record[39m[90m                                                           [39m [90m1.48s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma sub chapter kuiri is saved changed and removed[39m[90m                                                            [39m [90m0.93s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach unit goes to its ketua unit then the ks sends one kuiri letter by unit with the amendments[39m[90m             [39m [90m2.97s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma sub chapter kuiri alone goes in the letter preview and with its unit[39m[90m                                      [39m [90m1.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90mwith no kuiri the ks passes the review to label review with the amendments in the note[39m[90m                      [39m [90m3.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma ketua unit confirms only its own unit and returns it with a reason[39m[90m                                        [39m [90m2.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ks returns one unit which comes back through its ketua unit[39m[90m                                             [39m [90m2.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit residu evaluates the bab 4 data and keeps only valid inputs[39m[90m                                            [39m [90m1.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit residu keeps the jmpr rows per part and remembers them for the crop[39m[90m                                    [39m [90m1.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90mks02 allows each unit two kuiri and a sent kuiri is kept as a round[39m[90m                                         [39m [90m3.80s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit efikasi checks each study against gp 3[39m[90m                                                                 [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma demo made under an older spec gains the new fields and keeps its own[39m[90m                                      [39m [90m0.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit efikasi answers its checklist[39m[90m                                                                          [39m [90m0.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma unit summary keeps only its own fields[39m[90m                                                                    [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mno issue category is kept or shown and old ones stay out of the letter[39m[90m                                      [39m [90m1.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit efikasi reviews in the jrp format and sees the worked out rates[39m[90m                                        [39m [90m0.78s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit spesifikasi reads each annex ii criterion with what it pulls[39m[90m                                           [39m [90m1.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90man incomplete criterion marked tolak is a reason to reject not a kuiri[39m[90m                                      [39m [90m1.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma criterions row cell is amended by its own key[39m[90m                                                             [39m [90m0.78s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit spesifikasi says whether the lab report is within the allowed range[39m[90m                                    [39m [90m1.17s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SemakanTeknikalToksikologiTest[39m
+  [32;1m✓[39;22m[90m [39m[90meach unit reads its general information from borang a[39m[90m                                                       [39m [90m1.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe composition total is the sum of both tables and empty until a weight is filled[39m[90m                          [39m [90m0.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe sds section follows a chapter the tab lists[39m[90m                                                             [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe tab of a komoditi lists the studies of 3 1 only[39m[90m                                                         [39m [90m1.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe summary of a komoditi has no row for the studies it is not asked[39m[90m                                        [39m [90m0.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi sets the class before bab 3 and the label reads it[39m[90m                                         [39m [90m1.55s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmaterial tested keeps its slot and old answer but is no longer asked[39m[90m                                        [39m [90m0.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi writes its own statement of each appearance and the material tested in one save[39m[90m            [39m [90m1.71s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi keeps its own remarks after the sds out of the kuiri letter and the send condition[39m[90m         [39m [90m1.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe toksikologi summary starts from the studies results[39m[90m                                                     [39m [90m0.82s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbab 8 keeps its kuiri under the new heading[39m[90m                                                                 [39m [90m0.55s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi needs every item marked its class and a kenyataan before its ketua unit[39m[90m                    [39m [90m0.89s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi marks its items again and what it marked before reads again[39m[90m                                [39m [90m1.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma query is counted once when the box still holds the line of an item[39m[90m                                        [39m [90m0.80s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi writes the material tested on its own as the class is saved[39m[90m                                [39m [90m1.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe amendment sits beside the data in unit toksikologi and below it in unit spesifikasi and unit efikasi[39m[90m    [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit efikasi calls an item it sends back kuiri and the other units keep tidak lengkap[39m[90m                       [39m [90m1.08s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SenaraiIndustriAwamTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe applications list searches inside the companys own records[39m[90m                                              [39m [90m0.52s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe applications list sorts both ways ignores an unknown sort and keeps the search in its links[39m[90m             [39m [90m0.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe forms list searches and sorts inside the companys own forms[39m[90m                                             [39m [90m0.64s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe service applications list searches and sorts inside the users own records[39m[90m                               [39m [90m0.54s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe inspections list searches and sorts inside the companys own inspections[39m[90m                                 [39m [90m0.56s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe price list searches beside the state sorts and still opens an old q link[39m[90m                                [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe directory searches and sorts the tab on screen and keeps the other tab whole[39m[90m                            [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe warta searches names and cas numbers sorts both ways and never shows a gazetted one that is not[39m[90m         [39m [90m0.40s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SenaraiPegawaiModulTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe cases list searches with its type filter and keeps both in its page links[39m[90m                               [39m [90m0.87s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe cases list sorts both ways and ignores a sort it does not offer[39m[90m                                         [39m [90m0.96s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe complaints list searches what a card shows with its status filter[39m[90m                                       [39m [90m1.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe complaints list sorts both ways and an update returns to the same search[39m[90m                                [39m [90m0.91s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe inspection list searches the target inspector and status label and keeps its filters[39m[90m                    [39m [90m1.15s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe inspection list sorts by each column both ways and ignores a sort it does not offer[39m[90m                     [39m [90m1.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe licence list searches with its type and status filters and keeps them in its page links[39m[90m                 [39m [90m0.89s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe licence list sorts both ways and ignores a sort it does not offer[39m[90m                                       [39m [90m1.04s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe exam bank searches questions and options sorts them and keeps the search in its page links[39m[90m              [39m [90m1.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mswitching a question on or off returns to the same search[39m[90m                                                   [39m [90m0.44s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe sample list searches the number product and status and type labels with its tab[39m[90m                         [39m [90m1.95s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe sample list sorts by label and by the date shown and ignores a sort it does not offer[39m[90m                   [39m [90m1.13s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SenaraiPegawaiRacunTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe application inbox searches what it shows and keeps the stage filter and the search in its page links[39m[90m    [39m [90m0.96s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe application inbox sorts by its columns both ways and ignores a sort it does not offer[39m[90m                   [39m [90m1.15s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe form inbox searches by number company form and status and sorts both ways[39m[90m                               [39m [90m2.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe module inbox searches by number applicant company service and status and sorts both ways[39m[90m                [39m [90m1.86s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe product list searches name number registrant ingredient and status and sorts both ways[39m[90m                  [39m [90m2.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe premises list searches what it shows keeps the state filter and sorts both ways[39m[90m                         [39m [90m1.95s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SenaraiPentadbirTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma search treats underscore and percent as characters on sqlite too[39m[90m                                          [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe price list searches sorts and keeps the search in its page links[39m[90m                                        [39m [90m0.92s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe integration lists search and sort each on its own and keep both in their page links[39m[90m                     [39m [90m1.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company list searches sorts and keeps the search in its page links[39m[90m                                      [39m [90m1.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe login history searches sorts and keeps the search in its page links[39m[90m                                     [39m [90m1.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe audit log searches sorts and works with its filters[39m[90m                                                     [39m [90m1.65s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SenaraiPermohonanTindakanTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma role sees how many wait for it and can show only those[39m[90m                                                    [39m [90m1.01s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma role that acts on no stage gets no such choice[39m[90m                                                            [39m [90m0.73s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SenaraiTerkiniTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe officer inbox opens with the application sent last and a draft follows its own date[39m[90m                     [39m [90m0.44s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe next page continues the same order when many records share a day[39m[90m                                        [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer form inbox and the module applications open newest first[39m[90m                                        [39m [90m0.65s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company lists open newest first and keep the other sorts[39m[90m                                                [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company dashboard lists its recent applications by the day they were sent[39m[90m                               [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe accounts and the companies open with the newest on top[39m[90m                                                  [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma work queue shows the newest first and each row still says its days[39m[90m                                        [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe module summary lists what waits on the officer last updated first with its days[39m[90m                         [39m [90m0.40s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SenaraiTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe users list searches names emails and the company and keeps the search in its page links[39m[90m                 [39m [90m0.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe users list sorts by a column both ways and ignores a sort it does not offer[39m[90m                             [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma list built in php is searched and sorted the same way[39m[90m                                                     [39m [90m0.20s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SiasatanKesTest[39m
+  [32;1m✓[39;22m[90m [39m[90munit siasatan and its ketua seksyen are officer roles with a demo account and a sign in row each[39m[90m            [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma report with a case goes to unit siasatan and waits there[39m[90m                                                  [39m [90m0.96s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe state officers part of a case is not asked beyond jkkp 7 and the other template is unchanged[39m[90m            [39m [90m0.55s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit siasatan finds the report among its tasks and sees what the state sent above its own fields[39m[90m            [39m [90m0.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit siasatan must answer what the template asks and each ticked choice asks for its words[39m[90m                  [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit siasatan sends its part and the pengesahan it prepares to the ketua seksyen[39m[90m                            [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly unit siasatan takes the step and only at that step and a refusal says what the report waits for[39m[90m        [39m [90m1.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ketua seksyen confirms and the record reads both blocks of the pengesahan[39m[90m                               [39m [90m1.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ketua seksyen may decline with a reason and the pengesahan stays unconfirmed[39m[90m                            [39m [90m0.55s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma report the ketua seksyen does not confirm is back with unit siasatan with the reason on top[39m[90m               [39m [90m2.54s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit siasatan amends and sends it again and the history keeps both rounds[39m[90m                                   [39m [90m1.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer who amended a returned report does not confirm it and a report with no step is not returned[39m[90m     [39m [90m1.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone reviewer who plays both roles sends it again as unit siasatan and confirms it as ketua seksyen[39m[90m          [39m [90m1.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly the ketua seksyen and the heads confirm a report that went through unit siasatan[39m[90m                       [39m [90m1.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi and unit siasatan read the whole report of every state and change nothing[39m[90m                  [39m [90m4.80s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma penilai teknikal of another unit and the other officers do not read it[39m[90m                                    [39m [90m1.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma report sent before the steps is confirmed by pegawai pemeriksaan as it was and a confirmed one still open[39m[90m…[39m [90m1.77s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe list counts every report not yet confirmed in one tab[39m[90m                                                   [39m [90m0.74s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe form says where each template goes[39m[90m                                                                      [39m [90m0.33s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SiasatanLadangTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe sections carry the titles the reviewers asked for[39m[90m                                                       [39m [90m0.15s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe details are a table of the seven fields in the picture and none is required[39m[90m                             [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma notification needs its reference and one answered row and waits for its instructions[39m[90m                      [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma decision waits for the last step and the first two steps are not the approvers[39m[90m                            [39m [90m0.83s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit residu sends every row to a negeri before the instructions go[39m[90m                                          [39m [90m0.62s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma k u negeri officer fills the form of their own negeri only and it comes back to unit residu[39m[90m               [39m [90m0.83s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe report waits for every investigation and goes to ketua bahagian with its letter[39m[90m                         [39m [90m1.83s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma k u negeri officer opens only the notifications with a row for their negeri[39m[90m                               [39m [90m0.91s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe dashboard says what waits on each officer[39m[90m                                                               [39m [90m1.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe process map places a notification at the step of its stage[39m[90m                                              [39m [90m0.88s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma notification sent with the single answers reads them as the first row and waits for its instructions[39m[90m      [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90man older notification with no row goes straight to the report[39m[90m                                               [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe product number is not asked and a notification sent while it was still opens without showing or printin[39m[90m…[39m [90m1.25s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SidebarSubmodulTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery module s sidebar lists the cards of its page[39m[90m                                                          [39m [90m6.66s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\SijilSsmTest[39m
+  [31;1m⨯[39;22m[90m [39m[90mthe certificate is asked for checked and kept with the company[39m[90m                                              [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma company that signed up before has none and the pages say so[39m[90m                                               [39m [90m0.55s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SisipanBungkusanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe insert sits in bab 8 and is needed for a veterinar product only[39m[90m                                        [39m [90m36.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe checklist has the insert as item 23 and it applies only when one was sent[39m[90m                               [39m [90m1.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe penilai label opens the insert and an insert marked tiada goes into the kuiri[39m[90m                           [39m [90m1.10s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SjBaharuTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe field follows item 18 and is shown only where it can be true[39m[90m                                            [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtick pay notice list apply and leave the list[39m[90m                                                               [39m [90m4.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma tick beside premises in item 18 is not kept and tells nobody[39m[90m                                              [39m [90m2.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cancelled borang a does not keep the company on the list[39m[90m                                                  [39m [90m2.06s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SkrinDrafTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma step without a screen has a draft page with its questions[39m[90m                                                 [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90man unknown module process or step is not found[39m[90m                                                              [39m [90m1.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma company reads it in its own portal with the modules open questions[39m[90m                                        [39m [90m0.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe form of a step is named and linked only for an account that may fill it[39m[90m                                 [39m [90m1.04s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\SoalanPopupTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe owner unit sees its questions in the popup important first then oldest[39m[90m                                  [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90manother unit does not get it as for them[39m[90m                                                                    [39m [90m0.74s[39m  
+  [32;1m✓[39;22m[90m [39m[90manswering stores it and the next question comes[39m[90m                                                             [39m [90m0.52s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma closed popup does not open again in the same session but does at the next sign in[39m[90m                         [39m [90m1.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company dashboard gets the questions that name companies only[39m[90m                                           [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe popup carries a few questions and says how many there are in all[39m[90m                                        [39m [90m0.44s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthere is no popup while the feedback round is off or signed out[39m[90m                                             [39m [90m0.49s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mevery open question names only its owner[39m[90m                                                                    [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe owning unit account is asked a real question and an unrelated unit is not[39m[90m                               [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma fill in question is split so each unit gets only its own steps[39m[90m                                            [39m [90m0.26s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SoalanTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma reader sees their questions first and answers one[39m[90m                                                         [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90manswers are checked[39m[90m                                                                                         [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma company sees the questions for companies[39m[90m                                                                  [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma guest is shown what is waiting and comes back after signing in[39m[90m                                            [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe page is off outside a feedback round and asks a guest to sign in[39m[90m                                        [39m [90m0.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe brief gives each persons latest answer without their email[39m[90m                                              [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery reader sees the answers and only super admin sees who gave them[39m[90m                                       [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma question names its screen for everyone and links it for who may open it[39m[90m                                   [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma question links a record only to a reader who may open that record[39m[90m                                         [39m [90m0.17s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma list screen opens one of its records still in progress first[39m[90m                                              [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe dashboard card asks the important question first then the next[39m[90m                                          [39m [90m0.89s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma screen shows the open questions about it until they are answered[39m[90m                                          [39m [90m0.48s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery published question links to a screen that exists[39m[90m                                                      [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma reader the screen refuses signs in with one click as a role that opens it[39m[90m                                 [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma question draws the part of the form it asks about[39m[90m                                                         [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mquestion screens are remembered and warmed once[39m[90m                                                             [39m [90m0.24s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SokonganEksportTest[39m
+  [32;1m✓[39;22m[90m [39m[90mkepekatan is required and a customs letter states its quantity[39m[90m                                              [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe quantity belongs to the customs clearance letter alone and that letter has no registrant[39m[90m                [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe owner skips confirmation and the letter shows required and ticked fields only[39m[90m                           [39m [90m1.05s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma trader waits for the owner who permits it[39m[90m                                                                 [39m [90m0.56s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe owner refuses with a reason and the application is tidak sah[39m[90m                                            [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90mno answer in five working days makes it tidak sah[39m[90m                                                           [39m [90m0.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90man unregistered product is matched against e kilang and lesen simpan[39m[90m                                        [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90murus setia cancels a letter and its qr code shows it[39m[90m                                                        [39m [90m1.11s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SpecApplicationTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma company can send every industri form[39m[90m                                                                      [39m [90m1.92s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja renewal starts from a registered product and waits for its fee[39m[90m                                         [39m [90m0.54s[39m  
+  [32;1m✓[39;22m[90m [39m[90me label sits under e variasi and takes the label as svg[39m[90m                                                     [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90me label owes rm200 for a change of label or an added pack size only[39m[90m                                         [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mempty required fields are refused[39m[90m                                                                           [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mkuiri answer and approval[39m[90m                                                                                   [39m [90m0.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90mofficer forms need a second officer to approve[39m[90m                                                              [39m [90m0.79s[39m  
+  [32;1m✓[39;22m[90m [39m[90man approved pco or htp application issues its licence[39m[90m                                                       [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja sits in its own module[39m[90m                                                                                 [39m [90m0.52s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja borang a asks the block that fits its kategori[39m[90m                                                         [39m [90m0.54s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja elements and base materials are fixed tables[39m[90m                                                           [39m [90m0.44s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja answers saved before the tables still open and read[39m[90m                                                    [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja borang a splits business and status in other countries[39m[90m                                                 [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja status in other countries is three tables and a proof[39m[90m                                                  [39m [90m0.61s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja activities are ticks and item 20 follows mengilang[39m[90m                                                     [39m [90m0.85s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja each premises has its own type and licence[39m[90m                                                             [39m [90m0.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja microorganisms are a table for the kategori with an organic source[39m[90m                                     [39m [90m0.93s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja pack sizes get a label the system makes not the page or an upload[39m[90m                                      [39m [90m0.50s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja label directions and warnings are two optional proposed fields[39m[90m                                         [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja label prints directions and warnings when filled and always the number and date lines[39m[90m                  [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja old business answers read in todays shape[39m[90m                                                              [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja demo products hold bahagian c in todays shape[39m[90m                                                          [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja renewal reads a registered product saved in the old shape[39m[90m                                              [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbaja final label assessment has its time limit[39m[90m                                                              [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery form s longest reference fits its column[39m[90m                                                              [39m [90m0.18s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SpesifikasiJawapanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery listed test is required except those marked if required[39m[90m                                              [39m [90m23.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma parameter whose report is not given has a justification and documents[39m[90m                                    [39m [90m29.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma tk fills bahagian a for its tgai and for itself[39m[90m                                                          [39m [90m14.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90manother companys tgai is read with the owners letter[39m[90m                                                        [39m [90m0.51s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\StorEkshibitTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe bands follow the share of the capacity and a store without capacity shows only its count[39m[90m                [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe map counts the items a store holds and released or disposed items leave the count[39m[90m                       [39m [90m1.52s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma store without capacity says so and an io store has no count[39m[90m                                               [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe detail page lists what the store holds and a deactivated store is only for those who change the registe[39m[90m…[39m [90m0.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe store officer and the heads read the map and everyone else is refused[39m[90m                                   [39m [90m1.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly the ketua seksyen and the super admin add or change a store[39m[90m                                            [39m [90m3.09s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe server asks for the place a unique name and whole numbers and an io store keeps no capacity[39m[90m             [39m [90m0.71s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma store is deactivated not deleted and comes back when activated[39m[90m                                            [39m [90m0.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe handover offers only active exhibit stores and each says how full it is[39m[90m                                 [39m [90m0.54s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma store is picked in the handover and a full store is warned but not refused[39m[90m                                [39m [90m0.85s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe handover is not held up while the register has no active store[39m[90m                                          [39m [90m0.92s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe state of the inventory follows the store the handover named[39m[90m                                             [39m [90m1.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma record made before the register keeps its text and is asked for its state as before[39m[90m                       [39m [90m1.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe store officer picks the store of an exhibit and the handover store is the first choice[39m[90m                  [39m [90m2.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe io may name a stor io when opening a file and the store lists the open files without a count[39m[90m            [39m [90m1.93s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe map is a card of the module for those who read it and the demo stores show every band[39m[90m                   [39m [90m1.60s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\StorSerahanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe handover made in e serbu carries the dates witnesses and names and the store signs it without the io be[39m[90m…[39m [90m1.77s[39m  
+  [32;1m✓[39;22m[90m [39m[90mgoods stay in the store of the state that raided and a store of another state is warned about not refused[39m[90m   [39m [90m1.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe stor officers receipt fills the inventory from the senarai bongkar and the case takes the items when th[39m[90m…[39m [90m9.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe qr of a sticker or its tanda opens the handover record where the movement is logged[39m[90m                     [39m [90m1.62s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe io opens the recording from the raid record and the investigation paper carries only the way to it[39m[90m      [39m [90m0.72s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe samples status is its own line and the warning goes to the ro with a copy to the ketua seksyen once and[39m[90m…[39m [90m0.78s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma sample the lab has started is not warned about and the limit is one setting for the lab and the warning[39m[90m   [39m [90m0.81s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma new store has its profile and band and the second kind is called stor sampel while old records still read[39m[90m [39m [90m1.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe demo stores named stor io take the name stor sampel with the papers that name them and a store added by[39m[90m…[39m [90m0.66s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Studio\StudioMcpTest[39m
+  [32;1m✓[39;22m[90m [39m[90monly a live token of a studio role gets in[39m[90m                                                                  [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mclaude brings comments in and an issue through to a checked change[39m[90m                                          [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90manswers marks and rules from claude[39m[90m                                                                         [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mclaude gets the writing guide and the ready prompts[39m[90m                                                         [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mclaude reads the latest project context[39m[90m                                                                     [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90mclaude records an audit of the manual rules and reads the board back[39m[90m                                        [39m [90m0.39s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Studio\StudioSlashTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe command file is served and drives the studio read only[39m[90m                                                  [39m [90m0.36s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Studio\StudioTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe studio is not there while switched off[39m[90m                                                                  [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly the super admin and the pengurus dokumen open it[39m[90m                                                       [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdocuments are registered from pasted links with the team names[39m[90m                                              [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma doc not shared by link says so[39m[90m                                                                            [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcomments become issues and a repeat is flagged[39m[90m                                                              [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma check keeps a version only when the text changed and runs the rules[39m[90m                                       [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma changed issue closes only when its quoted words are gone[39m[90m                                                  [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma check reads the open comments from the export and closes those resolved in google docs[39m[90m                    [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma check still runs when the comments cannot be read[39m[90m                                                         [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe page says when it last checked so it can check again by itself[39m[90m                                          [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90man answer needs a reason and stays in the studio[39m[90m                                                            [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mpublishing waits for every issue and rule then keeps the pdf[39m[90m                                                [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma claude token is shown once and can be revoked[39m[90m                                                             [39m [90m0.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe studio holds no way to write to google[39m[90m                                                                  [39m [90m0.15s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdecision citations are checked against their status today[39m[90m                                                   [39m [90m0.71s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SuperAdminMasukSebagaiTest[39m
+  [32;1m✓[39;22m[90m [39m[90msuper admin masuk sebagai akaun syarikat direkod dan kembali sekali klik[39m[90m                                    [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmfa akaun tidak boleh diubah semasa masuk sebagai[39m[90m                                                           [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbukan super admin super admin lain dan akaun digantung ditolak[39m[90m                                              [39m [90m0.76s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtiada tanpa pusingan semakan[39m[90m                                                                                [39m [90m0.45s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Syor77Test[39m
+  [32;1m✓[39;22m[90m [39m[90ma bait station study reads the columns of slide 5 one by one[39m[90m                                                [39m [90m0.17s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma granule molluscicide reads its bait rate and none of the spray columns[39m[90m                                    [39m [90m0.17s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma liquid molluscicide reads its spray columns[39m[90m                                                               [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma fungicide study reads the columns of its method only[39m[90m                                                      [39m [90m0.25s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\SystemConfigTest[39m
+  [32;1m✓[39;22m[90m [39m[90msuper admin can view and update config[39m[90m                                                                      [39m [90m0.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90mofficer without settings permission gets 403[39m[90m                                                                [39m [90m0.54s[39m  
+  [32;1m✓[39;22m[90m [39m[90msettings nothing reads are not listed or changed[39m[90m                                                            [39m [90m0.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdevstage sync record is not an editable setting[39m[90m                                                             [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe screening limits are listed and saved with zero as no limit[39m[90m                                             [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe screening limits refuse a blank a negative a fraction and a word[39m[90m                                        [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90maudit page filters by action[39m[90m                                                                                [39m [90m0.45s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\TambahSyorTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma product outside agriculture adds by new studies in its own template[39m[90m                                       [39m [90m0.65s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe page offers the company products and what bab 7 searches[39m[90m                                                [39m [90m0.72s[39m  
+  [32;1m✓[39;22m[90m [39m[90mnew study data adds its rows after the approved label[39m[90m                                                       [39m [90m0.66s[39m  
+  [32;1m✓[39;22m[90m [39m[90meppo extrapolation keeps the indicator row and adds one per crop[39m[90m                                            [39m [90m0.66s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma tambah syor stops on what cannot be sent[39m[90m                                                                  [39m [90m0.82s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma study used for another product names its no lrmp and one that was not keeps none[39m[90m                          [39m [90m1.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma study is asked the cells of the formulation the record holds[39m[90m                                              [39m [90m1.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit efikasi reviews an extrapolation as bab 7 and decides it there[39m[90m                                         [39m [90m1.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit efikasi verifies a crop the extrapolation names and the list lacks[39m[90m                                     [39m [90m1.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma tambah on new data keeps the registration checklist and reject needs a reason[39m[90m                             [39m [90m1.14s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\TanamanBaharuTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma name the list lacks waits for the evaluator and a name it has does not[39m[90m                                    [39m [90m1.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe area of a household study is taken for an area[39m[90m                                                          [39m [90m0.65s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe area of a pco study is taken for an area and an older typed one waits until it is verified[39m[90m              [39m [90m2.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe area of a pco study in an e syor waits for the evaluator too[39m[90m                                            [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe evaluator verifies a name and every company is offered it[39m[90m                                               [39m [90m2.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly a name this application holds can be verified and only as a crop or an area[39m[90m                            [39m [90m1.01s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma text too long to be a name is not registered[39m[90m                                                              [39m [90m0.87s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly the evaluator of a unit that is still theirs verifies[39m[90m                                                  [39m [90m1.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90man older draft with a typed name still loads and sends and the sample stays in the list[39m[90m                    [39m [90m12.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdata rujukan keeps the verified names and a name added there joins the list[39m[90m                                 [39m [90m0.80s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe listing reads an e syors data too[39m[90m                                                                       [39m [90m0.34s[39m  
