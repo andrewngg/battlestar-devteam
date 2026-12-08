@@ -263,3 +263,13 @@ Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+
 2026-12-08T16:11:30.6263119+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T16:15:24.0521335+08:00 [QA] PASS TC-001-004: 18/24 PASS (static), 6 CONDITION, 0 FAIL, 0 OPEN. D3 CLOSED - 1241px 4 cols, labels one line, value offset 58 x4; 2x2 at 1240/1101/960/480; 26-width scan 960-1440 clean. C2 (npm run build + ship) still outstanding. Report: projects/mylrmp/05-qa/TC-001-004-report.md.
 2026-12-08T16:15:24.0521335+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:19:16.4012801+08:00 [Git] shipped fix/tc001-kpi-960 - fix/tc001-kpi-960 pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T16:19:16.4012801+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:19:53.1056399+08:00 [Git] fix/tc001-kpi-960: committed 5fb318e5 (2-up KPI 960-1240 + .rvp-* above the Skrin anchors) - BingkaiTugasTest 4 passed 1 skipped, D3 re-measure 4 cols at 1241 / 2 at 1240-960-480-390, no h-scroll.
+[Git] refs: task branch pushed and irfan_dev fast-forwarded 88b150a4..5fb318e5 (no force) - gh api confirms both heads equal; PR #796 stays MERGED, head move noted.
+[Git] Ship log: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log - hub push 404, message queued.
+2026-12-08T16:19:53.1056399+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:20:09.6504949+08:00 "[Git]" task done - [Git] committed 5fb318e5 (2-up KPI 960ΓÇô1240 + .rvp-* above Skrin anchors) on fix/tc001-kpi-960, fast-forwarded irfan_dev 88b150a4..5fb318e5 with both refs ver...
+2026-12-08T16:20:09.6504949+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:32:03.2928297+08:00 [QA] FAIL TC-001-004: 14/24 criteria pass (7 CONDITION, 3 FAIL). Run 1 not banked - D3 clamp absent from build 88b150a4 (960-1239px), and BingkaiTugasTest:48 regressed by d553b56c. Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md
+2026-12-08T16:32:03.2928297+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

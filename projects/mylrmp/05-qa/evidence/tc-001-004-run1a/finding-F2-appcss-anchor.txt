@@ -1,0 +1,19 @@
+# QA run-1a - F-2: BingkaiTugasTest:48 on build 88b150a4 vs baseline 64c153fa
+# assertion: app.css ends with '\n\n' + the 8 /* Skrin: ... */ anchors + '\n'
+
+## baseline app.css (64c153fa), 8456 lines, tail:
+/* ═══ Skrin: Semakan Teknikal ═══ */
+
+/* ═══ Skrin: Penilaian Label ═══ */
+
+## build app.css (88b150a4), 8505 lines, tail:
+  .rvp-tile .tile-stat:nth-child(1) .tile-stat-n { font-size: 26px; }
+}
+/* === end .rvp-* === */
+
+## framework-free run of the same assertion:
+baseline 64c153fa : PASS  endsWith=true borangA_once=true  lines=8456  tail="knikal ═══ *\/\n\n\/* ═══ Skrin: Penilaian Label ═══ *\/\n"
+
+build    88b150a4 : FAIL  endsWith=false borangA_once=true  lines=8505  tail="child(1) .tile-stat-n { font-size: 26px; }\n}\n\/* === end .rvp-* === *\/\n"
+
+head     5fb318e5 : PASS  endsWith=true borangA_once=true  lines=8506  tail="knikal ═══ *\/\n\n\/* ═══ Skrin: Penilaian Label ═══ *\/\n"

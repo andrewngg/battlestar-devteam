@@ -1,0 +1,437 @@
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="file:///C:/Users/Admin/work/mylrmp2/resources/css/app.css"><style>
+
+/* ══════════════════════════════════════════════════════════════════
+   Verbatim from resources/views/components/layouts/industri.blade.php,
+   namespaced under .industri-shell so the green industri design system
+   never leaks into the officer/public portals.
+   ══════════════════════════════════════════════════════════════════ */
+.industri-shell {
+  /* The sidebar's accent (shared sidebar rules in app.css). */
+  --nav-aksen:   #006837;
+  --nav-latar:   #f0fdf4;
+  /* One sidebar tone for both portals, the officer portal's navy (user, 5 Nov 2026); green stays the main action's colour. */
+  --sidebar-latar: #0a2440;
+  /* Reference design tokens */
+  --navy:        #061B31;
+  --slate:       #5b6b84;
+  --off-white:   #F8FAFC;
+  --border:      #E5EDF5;
+  --shadow-blue: rgba(50,50,93,0.25);
+  --shadow-blk:  rgba(0,0,0,0.10);
+
+  /* Aliases for blade templates */
+  --bg:          #F8FAFC;
+  --surface:     #ffffff;
+  --surface-2:   #F8FAFC;
+  --border-2:    #cdd8e5;
+
+  --text:        #061B31;
+  --text-2:      #2d3e55;
+  --text-3:      #4f5f77;
+  --text-4:      #5b6b84;
+
+  --brand:       #006837;
+  --brand-light: #f0fdf4;
+  --brand-mid:   #16a34a;
+  --brand-dark:  #004d28;
+  --gold:        #FFCC00;
+
+  --amber:       #b45309;
+  --amber-bg:    #fffbeb;
+  --red:         #c81e1e;
+  --red-bg:      #fef2f2;
+  --blue:        #2563eb;
+  --blue-bg:     #eff6ff;
+  --orange:      #c2410c;
+  --orange-bg:   #fff7ed;
+  --purple:      #7c3aed;
+  --purple-bg:   #faf5ff;
+  --teal:        #0e7490;
+  --teal-bg:     #ecfeff;
+
+  --mono: 'SF Mono', 'Cascadia Code', ui-monospace, 'Courier New', monospace;
+  --font: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --stripe-shadow: rgba(50,50,93,0.25) 0px 13px 27px -5px, rgba(0,0,0,0.10) 0px 8px 16px -8px;
+  --stripe-shadow-sm: rgba(50,50,93,0.15) 0px 8px 18px -6px, rgba(0,0,0,0.06) 0px 4px 10px -4px;
+
+  --sidebar-w: 242px;
+  --topbar-h:  58px;
+
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  font-size: 16px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.industri-shell *, .industri-shell *::before, .industri-shell *::after { box-sizing: border-box; }
+
+/* ─── STRIPE SHADOWS ─────────────────────────────────── */
+.industri-shell .stripe-shadow    { box-shadow: var(--stripe-shadow); }
+.industri-shell .stripe-shadow-sm { box-shadow: var(--stripe-shadow-sm); }
+.industri-shell .card-hover { transition: transform 200ms ease-out, box-shadow 200ms ease-out; }
+.industri-shell .card-hover:hover { transform: translateY(-3px); box-shadow: var(--stripe-shadow); }
+.industri-shell .eyebrow { font-size: 13px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--brand); }
+
+
+/* ─── MAIN ──────────────────────────────────────────────── */
+.industri-shell .main {
+  flex: 1; display: flex; flex-direction: column;
+  height: 100vh; overflow: hidden; min-width: 0;
+}
+
+/* ─── TOPBAR ─────────────────────────────────────────────── */
+.industri-shell .topbar {
+  height: var(--topbar-h); min-height: var(--topbar-h);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0 32px;
+  display: flex; align-items: center; gap: 12px;
+  flex-shrink: 0;
+}
+.industri-shell .topbar-back {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 15px; color: var(--text-3);
+  text-decoration: none; cursor: pointer;
+  transition: color 0.1s;
+}
+.industri-shell .topbar-back:hover { color: var(--brand); }
+.industri-shell .topbar-div { width: 1px; height: 18px; background: var(--border); flex-shrink: 0; }
+.industri-shell .topbar-title {
+  font-size: 16.5px; font-weight: 600;
+  color: var(--text); letter-spacing: -0.02em;
+}
+.industri-shell .topbar-right { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+/* The account button is the shared one (app.css); only its colour follows this portal. */
+.industri-shell .prof-btn { background: var(--brand); color: #fff; }
+.industri-shell .btn-ghost {
+  display: flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px;
+  background: none; border: 1px solid var(--border);
+  border-radius: 8px; cursor: pointer;
+  color: var(--text-3); text-decoration: none; padding: 0;
+  transition: background-color 100ms ease, border-color 100ms ease, color 100ms ease; position: relative;
+}
+.industri-shell .btn-ghost svg { flex-shrink: 0; }
+.industri-shell .btn-ghost:hover { background: var(--bg); color: var(--text-2); border-color: var(--border-2); }
+.industri-shell .notif-dot {
+  position: absolute; top: 7px; right: 7px;
+  width: 6px; height: 6px;
+  background: var(--red); border-radius: 50%;
+  border: 1.5px solid var(--surface);
+}
+.industri-shell .btn-primary {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 16px;
+  background: var(--brand); color: #fff;
+  font-family: var(--font);
+  font-size: 15px; font-weight: 500;
+  border: none; border-radius: 4px;
+  cursor: pointer; text-decoration: none;
+  transition: background 150ms ease, transform 150ms ease;
+  white-space: nowrap;
+}
+.industri-shell .btn-primary:hover { background: var(--brand-dark); transform: translateY(-1px); }
+.industri-shell .btn-primary:active { transform: translateY(0); }
+
+/* ─── CONTENT ────────────────────────────────────────────── */
+.industri-shell .main-content {
+  flex: 1; overflow-y: auto;
+  padding: 32px 36px;
+  background: var(--bg);
+}
+.industri-shell ::-webkit-scrollbar { width: 4px; }
+.industri-shell ::-webkit-scrollbar-track { background: transparent; }
+.industri-shell ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+/* ─── PAGE HEADING ───────────────────────────────────────── */
+.industri-shell .pg-head {
+  display: flex; align-items: flex-start;
+  justify-content: space-between; gap: 16px;
+  margin-bottom: var(--ruang-blok, 28px);
+}
+.industri-shell .pg-title {
+  margin: 0; font-size: 23px; font-weight: 700;
+  color: var(--text); letter-spacing: -0.03em; line-height: 1.2;
+}
+.industri-shell .pg-sub { font-size: 15px; color: var(--text-3); margin-top: 4px; }
+
+/* ─── KPI CARDS ──────────────────────────────────────────── */
+.industri-shell .kpi-row {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 16px; margin-bottom: var(--ruang-blok, 28px);
+}
+/* Each card is tinted with the colour of what it counts, the same as the status labels in the list below: grey-blue
+   for all applications, amber in progress, green approved, red rejected. */
+.industri-shell .kpi {
+  background: var(--accent-bg);
+  border: 1px solid #dbe4ee;
+  border-radius: 8px;
+  padding: 20px 22px 18px;
+  box-shadow: var(--stripe-shadow-sm);
+  transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+}
+.industri-shell .kpi:hover { transform: translateY(-2px); box-shadow: var(--stripe-shadow); }
+.industri-shell .kpi.accent-brand { background: var(--brand-light); border-color: #bbf7d0; }
+.industri-shell .kpi.accent-blue  { background: var(--blue-bg); border-color: #bfdbfe; }
+.industri-shell .kpi.accent-red   { background: var(--red-bg); border-color: #fecaca; }
+.industri-shell .kpi-lbl {
+  font-size: 12.5px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--text-4); margin-bottom: 14px;
+}
+.industri-shell .kpi-val {
+  font-size: 42px; font-weight: 700;
+  letter-spacing: -0.05em; color: var(--text);
+  line-height: 1; margin-bottom: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.industri-shell .kpi-val.v-brand { color: var(--brand); }
+.industri-shell .kpi-val.v-blue  { color: var(--blue); }
+.industri-shell .kpi-val.v-red   { color: var(--red); }
+.industri-shell .kpi-foot { font-size: 13.5px; color: var(--text-4); display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.industri-shell .kpi-foot strong { color: var(--text-3); font-weight: 500; }
+.industri-shell .kpi-trend {
+  display: inline-flex; align-items: center; gap: 2px;
+  font-size: 12.5px; font-weight: 600;
+  padding: 1px 5px; border-radius: 4px;
+}
+.industri-shell .trend-up  { background: var(--brand-light); color: var(--brand); }
+.industri-shell .trend-neu { background: var(--bg); color: var(--text-4); border: 1px solid var(--border); }
+
+/* ─── SECTION CARD ───────────────────────────────────────── */
+.industri-shell .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: var(--ruang-blok, 20px);
+  box-shadow: var(--stripe-shadow-sm);
+}
+.industri-shell .card-head {
+  display: flex; flex-wrap: wrap; align-items: center;
+  padding: 16px 20px; border-bottom: 1px solid var(--border); gap: 8px 10px;
+}
+.industri-shell .card-title { font-size: 15.5px; font-weight: 600; color: var(--text); letter-spacing: -0.01em; flex: 1 1 12rem; min-width: 0; }
+.industri-shell .card-meta  { font-size: 14px; color: var(--text-4); }
+.industri-shell .card-link {
+  font-size: 14.5px; font-weight: 500;
+  color: var(--brand); text-decoration: none;
+  display: flex; align-items: center; gap: 3px;
+  transition: color 0.1s;
+}
+.industri-shell .card-link:hover { color: var(--brand-dark); }
+
+/* ─── DATA TABLE ─────────────────────────────────────────── */
+.industri-shell .tbl { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.industri-shell .tbl th {
+  font-size: 12.5px; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  color: var(--text-4); padding: 10px 16px;
+  border-bottom: 1px solid var(--border);
+  text-align: left; background: var(--surface-2); white-space: nowrap;
+}
+.industri-shell .tbl td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-2); vertical-align: middle;
+}
+.industri-shell .tbl tr:last-child td { border-bottom: none; }
+.industri-shell .tbl tbody tr { transition: background 0.08s; }
+.industri-shell .tbl tbody tr:hover td { background: #fafbfc; }
+
+.industri-shell .app-chip {
+  font-size: 14.5px; font-weight: 600; font-variant-numeric: tabular-nums;
+  background: var(--bg); border: 1px solid var(--border);
+  color: var(--text-2); padding: 2px 8px;
+  border-radius: 5px; letter-spacing: 0.01em;
+  white-space: nowrap; display: inline-block;
+}
+.industri-shell .prod-name { font-size: 15.5px; font-weight: 500; color: var(--text); line-height: 1.3; }
+.industri-shell .prod-ing  { font-size: 13.5px; color: var(--text-4); margin-top: 1px; }
+
+/* ─── STATUS PILLS ───────────────────────────────────────── */
+.industri-shell .st {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: 13.5px; font-weight: 500;
+  padding: 3px 9px 3px 7px; border-radius: 6px;
+  white-space: nowrap; line-height: 1.4;
+}
+.industri-shell .st::before {
+  content: ''; width: 5px; height: 5px;
+  border-radius: 50%; flex-shrink: 0;
+}
+.industri-shell .st-ok   { background: var(--brand-light); color: var(--brand); }
+.industri-shell .st-ok::before   { background: var(--brand-mid); box-shadow: 0 0 0 2px rgba(22,163,74,.2); }
+.industri-shell .st-rev  { background: var(--amber-bg); color: var(--amber); }
+.industri-shell .st-rev::before  { background: var(--amber); }
+.industri-shell .st-rej  { background: var(--red-bg); color: var(--red); }
+.industri-shell .st-rej::before  { background: var(--red); }
+.industri-shell .st-sub  { background: var(--blue-bg); color: var(--blue); }
+.industri-shell .st-sub::before  { background: var(--blue); }
+.industri-shell .st-drf  { background: var(--bg); color: var(--text-3); border: 1px solid var(--border); }
+.industri-shell .st-drf::before  { background: var(--border-2); }
+.industri-shell .st-nds  { background: var(--orange-bg); color: var(--orange); }
+.industri-shell .st-nds::before  { background: var(--orange); }
+.industri-shell .st-tec  { background: var(--purple-bg); color: var(--purple); }
+.industri-shell .st-tec::before  { background: #8b5cf6; }
+
+.industri-shell .tbl-action {
+  font-size: 14px; font-weight: 500;
+  color: var(--brand); text-decoration: none;
+  padding: 4px 10px;
+  border: 1px solid #bbf7d0; border-radius: 6px;
+  background: var(--brand-light);
+  display: inline-block; transition: all 0.1s; white-space: nowrap;
+}
+.industri-shell .tbl-action:hover { background: #dcfce7; border-color: #86efac; color: var(--brand-dark); }
+
+/* ─── EMPTY STATE ─────────────────────────────────────────── */
+.industri-shell .empty {
+  padding: 56px 24px; text-align: center;
+  display: flex; flex-direction: column; align-items: center;
+}
+.industri-shell .empty-icon {
+  width: 44px; height: 44px; background: var(--bg);
+  border: 1px solid var(--border); border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 14px; color: var(--text-4);
+}
+.industri-shell .empty-title { font-size: 16px; font-weight: 600; color: var(--text-2); margin-bottom: 5px; }
+.industri-shell .empty-sub   { font-size: 15px; color: var(--text-4); margin-bottom: 18px; max-width: 280px; }
+
+/* ─── SECTION HEADING (wizard pages etc.) ─────────────────── */
+.industri-shell .section-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 10px; padding: 20px; margin-bottom: 20px;
+}
+.industri-shell .section-header {
+  display: flex; align-items: center;
+  justify-content: space-between; margin-bottom: 14px;
+}
+.industri-shell .section-title { font-size: 16px; font-weight: 600; color: var(--text); }
+.industri-shell .section-more  { font-size: 14.5px; color: var(--brand); cursor: pointer; font-weight: 500; text-decoration: none; }
+.industri-shell .section-more:hover { text-decoration: underline; }
+
+/* ─── BADGE (legacy compat) ──────────────────────────────── */
+.industri-shell .badge { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 6px; font-size: 13.5px; font-weight: 500; gap: 5px; }
+.industri-shell .badge::before { content: ''; width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+.industri-shell .badge-diluluskan   { background: var(--brand-light); color: var(--brand); }
+.industri-shell .badge-diluluskan::before { background: var(--brand-mid); }
+.industri-shell .badge-ditolak      { background: var(--red-bg); color: var(--red); }
+.industri-shell .badge-ditolak::before { background: var(--red); }
+.industri-shell .badge-dalam-proses { background: var(--amber-bg); color: var(--amber); }
+.industri-shell .badge-dalam-proses::before { background: var(--amber); }
+.industri-shell .badge-draf         { background: var(--bg); color: var(--text-3); border: 1px solid var(--border); }
+.industri-shell .badge-draf::before { background: var(--border-2); }
+.industri-shell .badge-dihantar     { background: var(--blue-bg); color: var(--blue); }
+.industri-shell .badge-dihantar::before { background: var(--blue); }
+.industri-shell .badge-semakan      { background: var(--orange-bg); color: var(--orange); }
+.industri-shell .badge-semakan::before { background: var(--orange); }
+
+/* ─── CHIPS ───────────────────────────────────────────────── */
+.industri-shell .chip { font-size: 12.5px; font-weight: 600; padding: 2px 8px; border-radius: 5px; display: inline-flex; align-items: center; }
+.industri-shell .chip-brand { background: var(--brand-light); color: var(--brand); }
+.industri-shell .chip-green { background: #dcfce7; color: #15803d; }
+.industri-shell .chip-amber { background: var(--amber-bg); color: var(--amber); }
+.industri-shell .chip-red   { background: var(--red-bg); color: var(--red); }
+.industri-shell .chip-blue  { background: var(--blue-bg); color: var(--blue); }
+.industri-shell .chip-gray  { background: var(--bg); color: var(--text-3); border: 1px solid var(--border); }
+
+.industri-shell input, .industri-shell select, .industri-shell textarea { font-family: var(--font); }
+
+/* Industri-only parts of the folding sidebar; the shared rules are in app.css (.portal-shell). */
+.industri-shell .btn-ghost:focus-visible { outline: 2px solid var(--navy); outline-offset: 2px; }
+.industri-shell .topbar-title { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 959px) {
+  .industri-shell .topbar { padding: 0 16px; gap: 8px; }
+  .industri-shell .main-content { padding: 20px 16px 0; }
+  .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: var(--ruang-blok, 20px); }
+}
+@media (max-width: 599px) {
+  /* Only the plus shows; the words stay for screen readers. */
+  .industri-shell .topbar-cta-teks { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .industri-shell .topbar-right .btn-primary { width: 34px; height: 34px; padding: 0; justify-content: center; }
+}
+@media (max-width: 767px) {
+  /* The breadcrumb under the bar links the same list, and the bar needs the room for the search and account buttons. */
+  .industri-shell .topbar-back, .industri-shell .topbar-div { display: none; }
+}
+
+/* ─── TC-001 revamp: primary KPI emphasis ─────────
+   Additive and scoped to the industri portal. Tokens come from the shared
+   .portal-shell block in resources/css/app.css (--el-biru #4f46e5,
+   --el-pautan #4338ca, --el-garis, --el-bayang). Decisions: Q1 (Dalam Proses
+   is primary), Q3 (480px fit rule), AC3 (uniform values), AC6 (44px targets). */
+/* The label row carries the action chip without moving the value's baseline. */
+.industri-shell .kpi-lbl { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; min-height: 21px; }
+.industri-shell .kpi-chip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px;
+  font-weight: 700; letter-spacing: 0.06em; color: var(--el-pautan); text-transform: uppercase; }
+.industri-shell .kpi-chip svg { flex-shrink: 0; }
+.industri-shell .kpi-pautan { display: inline-flex; align-items: center; gap: 4px; color: var(--el-pautan);
+  font-weight: 600; text-decoration: none; }
+.industri-shell .kpi-pautan:hover { color: var(--el-biru-gelap); text-decoration: underline; text-underline-offset: 3px; }
+.industri-shell .kpi-pautan:focus-visible { outline: 2px solid var(--el-biru); outline-offset: 3px; border-radius: 3px; }
+/* Primary card: a 3px top edge. All four cards reserve the same 3px transparent
+   top border, so only the indigo colour distinguishes the primary value row. */
+.portal-shell.industri-shell .kpi-row .kpi {
+  border-top-width: 3px;
+  border-top-color: transparent;
+}
+.portal-shell.industri-shell .kpi-row .kpi.kpi-utama {
+  border-top-color: var(--el-biru);
+  box-shadow: 0 6px 16px -8px var(--shadow-blue, rgba(50,50,93,.25)), var(--el-bayang, var(--stripe-shadow-sm));
+}
+/* An external sidebar item: up-right arrow after the label, paired with the title. */
+.industri-shell .nav-luar { display: inline-flex; align-items: center; margin-left: auto; opacity: .75; flex-shrink: 0; }
+.industri-shell .nav-a:hover .nav-luar { opacity: 1; }
+/* ≤480px: the KPI row fits two columns without overflow; values shrink equally (AC5). */
+@media (max-width: 480px) {
+  .industri-shell .kpi { padding: 14px 16px 12px; }
+  .industri-shell .kpi-val { font-size: 32px; margin-bottom: 8px; }
+  /* Q3 amendment - 44x44 floor, sidebar (no exceptions) */
+  .industri-shell .sidebar :is(
+    .brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol
+  ) {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+  .industri-shell .sidebar-top, .industri-shell .sidebar-kaki .sidebar-togol { min-height: 48px; }
+  /* Q3 amendment - 44x44 floor, topbar (no exceptions) */
+  .industri-shell .topbar :is(
+    .topbar-menu, .topbar-cari, .hdr-cari, .hdr-oku, .hdr-peta, .hdr-soalan,
+    .status-talian, .notif-btn, .topbar-right > .btn-primary,
+    .topbar-right > .btn-ghost, .prof-akaun
+  ) {
+    min-width: 44px !important;
+    min-height: 44px !important;
+  }
+  /* Space budget: drop the search wrapper's reserved 16px at phone width. */
+  .industri-shell .topbar-cari { margin-right: 0; }
+}
+/* 960-1240px: four KPI cards cannot hold a two-word Malay label beside the sidebar; CR R6 B1 - the sidebar leaves <230px cards above that, so go 2x2 early. */
+@media (max-width: 1240px) and (min-width: 960px) {
+  .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+</style></head><body style="margin:0"><div class="portal-shell industri-shell" style="display:flex;height:100vh;overflow:hidden"><nav class="sidebar" aria-label="Menu"><div class="sidebar-top"><a class="brand-anchor" href="#"><span class="brand-teks">myLRMP</span></a></div><div class="sidebar-body"><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 0</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 1</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 2</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 3</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 4</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 5</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 6</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 7</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 8</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 9</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 10</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 11</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 12</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 13</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 14</span></a><a class="nav-a" href="#"><span class="nav-ic"><svg width="18" height="18"></svg></span><span class="nav-teks">Item 15</span></a></div><div class="sidebar-kaki"><button type="button" class="sidebar-togol"><span class="sidebar-togol-teks">Kecilkan</span></button></div></nav><div class="main" style="flex:1;min-width:0;display:flex;flex-direction:column;overflow:hidden"><header class="topbar">
+<button type="button" class="topbar-menu" aria-label="Buka menu"><svg width="20" height="20"></svg></button>
+<div class="topbar-title">Papan Pemuka</div>
+<div class="topbar-cari"><button type="button" class="hdr-cari" aria-label="Cari"><svg width="16" height="16"></svg></button></div>
+<div class="topbar-right">
+<button type="button" class="hdr-oku" aria-label="Alat oku"><svg width="16" height="16"></svg></button>
+<button type="button" class="hdr-peta" aria-label="Peta"><svg width="16" height="16"></svg></button>
+<button type="button" class="notif-btn" aria-label="Notifikasi"><svg width="16" height="16"></svg></button>
+<button type="button" class="prof-akaun" aria-label="Akaun">A</button>
+<button type="button" class="btn-primary"><span class="topbar-cta-teks">Mohon</span></button>
+</div></header><main class="main-content"><div class="kpi-row">
+<div class="kpi"><div class="kpi-lbl">Jumlah Permohonan</div><div class="kpi-val">12</div></div>
+<div class="kpi accent-blue kpi-utama"><div class="kpi-lbl">Dalam Proses</div><div class="kpi-val v-blue">5</div>
+<div class="kpi-foot"><span class="kpi-chip">PERLU TINDAKAN</span><a class="kpi-pautan" href="#"><strong>5</strong>&nbsp;menunggu tindakan anda</a></div></div>
+<div class="kpi accent-brand"><div class="kpi-lbl">Diluluskan</div><div class="kpi-val v-brand">6</div></div>
+<div class="kpi accent-red"><div class="kpi-lbl">Ditolak</div><div class="kpi-val v-red">1</div><div class="kpi-foot">Semak sebab penolakan</div></div>
+</div><div style="height:1400px"></div></main></div></div></body></html>

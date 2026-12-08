@@ -67,3 +67,5 @@ Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+
 2026-12-08T16:03:42.8426069+08:00 [09-qa] "[QA]" task done - [QA] Rev 4 - FAIL, sign-off withheld (D3 open, 3 conditions).
 2026-12-08T16:15:24.0521335+08:00 [09-qa] [QA] PASS TC-001-004: 18/24 PASS (static), 6 CONDITION, 0 FAIL, 0 OPEN. D3 CLOSED - 1241px 4 cols, labels one line, value offset 58 x4; 2x2 at 1240/1101/960/480; 26-width scan 960-1440 clean. C2 (npm run build + ship) still outstanding. Report: projects/mylrmp/05-qa/TC-001-004-report.md.
 2026-12-08T16:15:24.0521335+08:00 [09-qa] artifact: projects/mylrmp/05-qa/
+2026-12-08T16:32:03.2928297+08:00 [09-qa] [QA] FAIL TC-001-004: 14/24 criteria pass (7 CONDITION, 3 FAIL). Run 1 not banked - D3 clamp absent from build 88b150a4 (960-1239px), and BingkaiTugasTest:48 regressed by d553b56c. Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md
+2026-12-08T16:32:03.2928297+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report-r1.md
