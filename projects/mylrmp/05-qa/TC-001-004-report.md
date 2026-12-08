@@ -11,7 +11,7 @@
 
 ## VERDICT: **CONDITIONAL PASS — sign-off withheld**
 
-Of 24 acceptance criteria: **16 verified PASS on static evidence**, **6 held as conditions**
+Of 24 acceptance criteria: **15 verified PASS on static evidence**, **7 held as conditions**
 because the remaining proof is a gate this node cannot run (value equality, computed boxes,
 redirect/flash, per-route DOM), and **2 are OPEN** on a source-level gap (480px tap targets,
 TC-001 AC6 and TC-003 AC6). Nothing in the 7-file code change set is wrong: scope, nav reorder,
@@ -91,7 +91,7 @@ waived). Evidence: `evidence/scope.txt`.
 | AC2 selection affordance | **PASS (static)** | One `<button>` per row (`:42`); wordings `Teruskan dengan syarikat ini` / `Bertindak bagi syarikat ini` / `Sedang bertukar…`; `:disabled="!!memilih"` on every row (all disabled while one is busy); spinner `pl-spinner` rendered only on the clicked row (`:43–45`); `aria-busy` kept. The observed state machine is **C2**. |
 | AC3 selection works e2e | **CONDITION (C2)** | `router.post('/industri/pilih-syarikat', { syarikat: s.id })` unchanged (`:16–20`), `onFinish` clears `memilih`; redirect/flash/revisit need the app running. |
 | AC4 sidebar matches nav model | **PASS (static)** | Shared `IndustriLayout.vue` nav model is the TC-001 one; `/industri/pilih-syarikat` is not in `industri_nav` (0 items active) and Design Q2 confirms no agent item was added. |
-| AC5 mobile | **PASS (static)** | ≤480: rows stack, buttons full width `min-height: 44px`, meta `overflow-wrap: anywhere` (`:73–77`); current-row accent is a 3px *transparent* border on every row with colour only on `.pl-baris-emas` (`:69–70`), so rows stay aligned (N1). `scrollWidth` is **C2**. |
+| AC5 mobile | **CONDITION (C2)** | Source: ≤480 rows stack, buttons full width `min-height: 44px`, meta `overflow-wrap: anywhere` (`:73–77`); current-row accent is a 3px *transparent* border on every row with colour only on `.pl-baris-emas` (`:69–70`), so rows stay aligned (N1). `scrollWidth <= innerWidth` is a rendered measurement (**C2**). |
 | AC6 backend untouched | **PASS (static)** | No `app/`, `routes/`, `database/` path; validation/`EjenSyarikat` flow not in the diff. `php artisan test` is **C1**. |
 | AC7 process | **PASS** | as above. |
 
@@ -143,7 +143,7 @@ Also present and correct: empty state `v-else` on `syarikat.length === 0` with i
 | C3 | Runtime DOM audit at 1440/960/768/480 with the §2 fixtures | QA mandate is static-only; no server started | AC2/AC4/AC5 and the value-equality halves of AC3/AC4 stay unproven |
 | C4 | TC-002 state machine (idle → one busy + all disabled → redirect + flash) | needs the POST route live | AC2/AC3 of TC-002 remain source-level only |
 | C5 | 480px tap-area audit for the controls named in [D1] | needs rendered boxes | If the audit confirms 36×40 and 34/40px boxes, AC6 fails on both portals |
-| C6 | [Git] commits the staged tree unmodified (ruling R3) | not QA's remit | `git diff --name-status origin/irfan_dev...HEAD` prints 7 paths instead of 13 only after that commit; any drift = new review |
+| C6 | [Git] commits the staged tree unmodified (ruling R3) | not QA's remit | `git diff --name-status origin/irfan_dev...HEAD` keeps printing 13 paths until that commit lands (7 after it); any drift = new review |
 
 ## 8. Open items for [Leader] / [Dev] / [Git]
 
@@ -178,7 +178,7 @@ Also present and correct: empty state `v-else` on `syarikat.length === 0` with i
 
 ```
 [QA] CONDITIONAL PASS — SIGN-OFF WITHHELD for TC-001..TC-004 / PR #796
-     24 ACs: 16 PASS (static) · 6 CONDITION (C1-C6) · 2 OPEN ([D1] AC6 at 480px, both portals)
+     24 ACs: 15 PASS (static) · 7 CONDITION (C1-C6) · 2 OPEN ([D1] AC6 at 480px, both portals)
      Code change set: 7 files, hashes verified, 0 backend/Blade paths — no defect found in it.
      Blocking before a clean PASS: [D1] spec-or-CSS decision, C1/C2 gates green, [Git] G1 commit.
      Signed: [QA] · 2026-12-08 · node workforce-win11 · static verification only, no server run.
