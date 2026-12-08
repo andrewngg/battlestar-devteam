@@ -36,3 +36,14 @@
 2026-12-08T15:00:10+08:00 [Git] commits ahead of origin/main = 20
 2026-12-08T15:00:10+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations; verified draft=true state=OPEN
 2026-12-08T15:00:10+08:00 [Git] no force-push, no merge; PR remains draft for human merge
+2026-12-08T15:36:18.9194526+08:00 [Git] TASK handover-monitoring artefacts - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks
+2026-12-08T15:36:18.9194526+08:00 [Git] validate.ps1 -Quiet: PASSED 203 checks (before commit)
+2026-12-08T15:36:18.9194526+08:00 [Git] commit 93534a3 on TC-006/final-report-translations: feat(team): handover monitoring - Leader asks owner, Monitor reports to Leader; mylrmp PR #796 watch - 11 files, +328/-2
+2026-12-08T15:36:18.9194526+08:00 [Git] scope: config/agents/01-leader.yaml (handover_monitoring), config/agents/12-monitor.yaml (leader_link), config/team-rules.md (Monitoring and follow-up + DoD), projects/mylrmp/11-monitor/ (baseline, inbound, alerts, watch-state), 01-leader/12-monitor/11-git CLI logs, 2026-12-08 group log
+2026-12-08T15:36:18.9194526+08:00 [Git] Leader commit 5169679 (00-brief/D7-handover-monitoring.md, 00-brief/watch-spec-mylrmp.md) was already on the branch and is shipped by this push
+2026-12-08T15:36:18.9194526+08:00 [Git] commit 49caae5 on behalf of [Dev]: docs(dev): record PR #796 fix round 3 evidence (F1/F2/F3) - 3 files, +128
+2026-12-08T15:36:18.9194526+08:00 [Git] excluded: config/hub.yaml (node-local identity), scripts/launch-role.ps1 (out of scope)
+2026-12-08T15:36:18.9194526+08:00 [Git] ship branch=TC-006/final-report-translations sha=49caae5 remote=fork repo=andrewunijaya-ship-it/battlestar-devteam pr=https://github.com/andrewngg/battlestar-devteam/pull/2
+2026-12-08T15:36:18.9194526+08:00 [Git] commits ahead of origin/main = 24
+2026-12-08T15:36:18.9194526+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations; verified draft=true state=OPEN; body updated with monitoring scope and evidence
+2026-12-08T15:36:18.9194526+08:00 [Git] no force-push, no merge; PR remains draft for human merge

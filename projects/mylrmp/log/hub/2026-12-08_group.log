@@ -187,3 +187,7 @@ Monitoring gate satisfied - PR #796 still draft, gates C1/C2/C5 unwaived, projec
 2026-12-08T15:33:17.6724382+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T15:33:34.2931685+08:00 "[Monitor]" task done - One fact you should have: the hub push returned 404 (hub base answers 200; route /groups/battlestar-devteam/messages does not exist). Message is queued at proje...
 2026-12-08T15:33:34.2931685+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:36:14.5605359+08:00 [Dev] PR #796 fix round 4 applied: one rule - all four KPI cards reserve a 3px top border (transparent), primary only swaps the colour to indigo, so value rows share one baseline. Both trees cmp SAME, 7 paths vs baseline unchanged, SFC compile OK, no commit - ready for re-review.
+2026-12-08T15:36:14.5605359+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:36:21.5850484+08:00 [Git] committed 93534a3 handover monitoring - Leader handover_monitoring, Monitor leader_link, team-rules, 11-monitor baseline/inbound/alerts/state, logs; shipped with Leader 5169679 to PR #2 draft - validate PASSED 203, no force-push.
+2026-12-08T15:36:21.5850484+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
