@@ -3,31 +3,59 @@
   "role": "12-monitor",
   "watch_spec": "projects/mylrmp/00-brief/watch-spec-mylrmp.md",
   "repo": "developer-unijaya/mylrmp2",
+  "watch_spec_rev": 2,
   "pr": 796,
-  "last_ok_tick": "2026-12-08T15:32:41+08:00",
+  "last_ok_tick": "2026-12-08T15:48:12+08:00",
   "last_ok_tick_channel": "cron",
   "last_tick_result": "ok",
-  "state": "OPEN",
+  "state": "MERGED",
   "isDraft": true,
   "headRefName": "TC-001-003/gui-revamp",
-  "headRefOid": "3a40ec1ab4a87cc6914f39b44758f743ade0558e",
+  "headRefOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
   "baseRefName": "irfan_dev",
   "reviewDecision": "",
-  "mergeable": "MERGEABLE",
-  "mergeStateStatus": "CLEAN",
-  "mergedAt": null,
+  "mergeable": "UNKNOWN",
+  "mergeStateStatus": "UNKNOWN",
+  "mergedAt": "2026-12-08T07:45:47Z",
+  "mergedWithoutCommand": true,
+  "mergeCommitOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+  "prSuperseded": true,
+  "prSupersededReason": "irfan_dev and TC-001-003/gui-revamp are the same commit (compare status=identical, ahead_by=0, behind_by=0); the PR compares nothing.",
+  "tracking_branch": {
+    "name": "irfan_dev",
+    "head": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+    "headShort": "88b150a4",
+    "headDate": "2026-12-08T07:45:27Z",
+    "headSubject": "chore(build): rebuild public/build for a93306ba",
+    "version": "V1",
+    "previousHead": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+    "containsTaskHead": true,
+    "diverged": false
+  },
+  "irfanDevHead": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+  "seenIrfanDevShas": [
+    "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+    "88b150a44ebad33f6bb5f900c1d824204a0be0b7"
+  ],
+  "liveSurface": "irfan_dev (tracking-branch head) - further pushes are the version events",
   "statusChecks": [],
   "seenReviewIds": [],
-  "seenCommentIds": [],
+  "seenCommentIds": [
+    "IC_kwDOTe7kQ88AAAABv6E5jg"
+  ],
   "seenIssueNumbers": [],
+  "seenInboundRefs": [
+    "hub:2026-12-08T15:48:14.6086460+08:00#09-qa"
+  ],
   "hasIssuesEnabled": false,
   "issuesSurface": "disabled",
   "watchedSurfaces": [
-    "pr#796",
-    "pr#796/reviews",
-    "pr#796/comments",
+    "pr#796 (terminal - MERGED, superseded)",
+    "pr#796/reviews (terminal)",
+    "pr#796/comments (terminal)",
     "repo/config:hasIssuesEnabled",
-    "issues (conditional - skipped while disabled)"
+    "issues (conditional - skipped while disabled)",
+    "irfan_dev head (live, rev 2 / D8)"
   ],
   "outOfScope": [
     "deploy/preview URL",
@@ -42,5 +70,6 @@
   "cronJobId": "4a684a1e9695",
   "baselineTickUtc": "2026-12-08T07:32:41Z",
   "baselineSnapshot": "projects/mylrmp/11-monitor/2026-12-08-baseline.md",
-  "notes": "Dedupe ledger. An item is reported once, on the tick that first sees its id. Re-reading must be idempotent: same state in, zero messages out. State is NOT advanced on a failed tick (E10) - the next good tick reports the accumulated delta once."
+  "openSpecQuestion": "E5 says 'report once, then close the watch'; rev 2 plus the D8 tick instruction say the watch continues on irfan_dev. Watch kept OPEN on irfan_dev; the E5 close clause was held, not executed. [Leader] to record or amend in 00-brief/.",
+  "notes": "Dedupe ledger. An item is reported once, on the tick that first sees its id. Re-reading must be idempotent: same state in, zero messages out. State is NOT advanced on a failed tick (E10) - the next good tick reports the accumulated delta once. Post-merge the PR surfaces are terminal: only an irfan_dev head change (E12), divergence (E14) or an issues flip (E9) can fire again."
 }
