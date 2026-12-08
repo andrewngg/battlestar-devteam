@@ -275,3 +275,5 @@ Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+
 2026-12-08T16:32:03.2928297+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T16:36:43.7727821+08:00 [QA] FAIL TC-001-004: 14/24 criteria on irfan_dev@88b150a4 (7 CONDITION, 3 FAIL) - run 1 NOT banked. D3 clamp in no artefact of the build (960-1239px 4-up), BingkaiTugasTest:48 regressed by d553b56c. Both fixed in 5fb318e5 - next sequence starts at r1 on that head. Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md
 2026-12-08T16:36:43.7727821+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:55:11.2356995+08:00 [Git] commit 34af140: QA 3-run signoff rule + run-1 evidence - pushed to fork, PR #2 updated (draft OPEN).
+2026-12-08T16:55:11.2356995+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

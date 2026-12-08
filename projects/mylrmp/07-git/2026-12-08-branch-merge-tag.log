@@ -85,3 +85,10 @@
 2026-12-08T16:19:50+08:00 [Git] PR #796: MERGED (mergeCommit 88b150a4), head ref TC-001-003/gui-revamp untouched - no PR change needed; head move of the tracking branch to 5fb318e5 noted, the merged PR now compares nothing new
 2026-12-08T16:19:50+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/pending-20261208-161916.json for the next agent turn
 2026-12-08T16:19:50+08:00 [Git] no force-push, no merge command, no tag, main/master untouched
+2026-12-08T16:55:10+08:00 [Git] TASK QA evidence commit - validate pwsh ./scripts/validate.ps1: PASSED 203 checks
+2026-12-08T16:55:10+08:00 [Git] scope: config/agents/09-qa.yaml (signoff 3 consecutive runs), config/team-rules.md (DoD 3 consecutive clean runs), projects/mylrmp/05-qa (run-1 report + r0/r1 evidence), log entries - 117 files, +20075/-4
+2026-12-08T16:55:10+08:00 [Git] excluded: config/hub.yaml, scripts/launch-role.ps1, .launch/; other-role WIP left uncommitted (03-dev, 04-cr, 11-monitor)
+2026-12-08T16:55:10+08:00 [Git] commit 34af140 on TC-006/final-report-translations: qa: 3-consecutive-run signoff rule + run-1 evidence (build 88b150a4 FAIL, fixes in 5fb318e5)
+2026-12-08T16:55:10+08:00 [Git] push: scripts/gh-ship.ps1 -Branch TC-006/final-report-translations -AllowDirty -> fork; remote fork ref verified = 34af140
+2026-12-08T16:55:10+08:00 [Git] PR #2: draft=true state=OPEN head=34af140; body updated with QA run-1 (FAIL, not banked) + 3-run signoff rule; no force-push, no merge, no history rewrite
+2026-12-08T16:55:10+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/ for the next agent turn
