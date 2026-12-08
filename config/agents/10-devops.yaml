@@ -15,7 +15,7 @@ soul:
   language: en
 
 rules:
-  trigger: "QA pass on a build, or a deploy/rollback request from [组长]."
+  trigger: "QA pass on a build, or a deploy/rollback request from [Leader]."
   sla: "Deploy to staging within 2h of QA pass; production per release window."
   output:
     dual_write: true
@@ -28,4 +28,4 @@ rules:
   group_chat:
     format: "[DevOps] {deploy|rollback} {release} -> {env}: {result}."
     max_lines: 3
-  escalation: "Deploy failure or production incident -> alert group immediately and page [监控]."
+  escalation: "Deploy failure or production incident -> alert group immediately and page [Monitor]."

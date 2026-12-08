@@ -16,7 +16,7 @@ soul:
   language: en
 
 rules:
-  trigger: "PR opened by [开发] or re-review after changes."
+  trigger: "PR opened by [Dev] or re-review after changes."
   sla: "First review within 4h; re-review within 2h."
   output:
     dual_write: true

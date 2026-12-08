@@ -9,18 +9,18 @@ exception).
 
 | # | Role | Backend | Writes to |
 |---|------|---------|-----------|
-| 01 | Leader `[组长]` | hermes | `projects/{slug}/00-brief/` |
+| 01 | Leader `[Leader]` | hermes | `projects/{slug}/00-brief/` |
 | 02 | Spec `[Spec]` | hermes | `projects/{slug}/01-spec/` |
-| 03 | Translator MS `[译-MS]` | hermes | `projects/{slug}/08-trans-ms/` |
-| 04 | Translator EN `[译-EN]` | hermes | `projects/{slug}/09-trans-en/` |
-| 05 | Translator ZH `[译-ZH]` | hermes | `projects/{slug}/10-trans-zh/` |
-| 06 | Design `[设计]` | opencode | `projects/{slug}/02-design/` |
-| 07 | Dev `[开发]` | opencode | `projects/{slug}/03-dev/` |
+| 03 | Translator MS `[Trans-MS]` | hermes | `projects/{slug}/08-trans-ms/` |
+| 04 | Translator EN `[Trans-EN]` | hermes | `projects/{slug}/09-trans-en/` |
+| 05 | Translator ZH `[Trans-ZH]` | hermes | `projects/{slug}/10-trans-zh/` |
+| 06 | Design `[Design]` | opencode | `projects/{slug}/02-design/` |
+| 07 | Dev `[Dev]` | opencode | `projects/{slug}/03-dev/` |
 | 08 | Code Review `[CR]` | hermes | `projects/{slug}/04-cr/` |
-| 09 | QA `[验收]` | hermes | `projects/{slug}/05-qa/` |
+| 09 | QA `[QA]` | hermes | `projects/{slug}/05-qa/` |
 | 10 | DevOps `[DevOps]` | opencode | `projects/{slug}/06-devops/` |
 | 11 | Git `[Git]` | opencode | `projects/{slug}/07-git/` |
-| 12 | Monitor `[监控]` | hermes | `projects/{slug}/11-monitor/` |
+| 12 | Monitor `[Monitor]` | hermes | `projects/{slug}/11-monitor/` |
 
 ## Three-step onboarding
 

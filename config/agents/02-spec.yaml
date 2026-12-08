@@ -15,7 +15,7 @@ soul:
   language: en
 
 rules:
-  trigger: "Task card from [组长] lands in projects/{slug}/00-brief/."
+  trigger: "Task card from [Leader] lands in projects/{slug}/00-brief/."
   sla: "Draft spec within 4h; final spec within 1 day."
   output:
     dual_write: true
