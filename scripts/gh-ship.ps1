@@ -110,8 +110,9 @@ $headSha = (& git rev-parse --verify ("refs/heads/" + $Branch) 2>$null | Out-Str
 if (-not $headSha) { throw "local branch not found: $Branch (create and commit it first)" }
 
 $dirtyRaw = (& git status --porcelain --untracked-files=no 2>$null | Out-String).Trim()
-# config/hub.yaml is node-local by design (per-node join code / identity); ignore it.
-$dirty = (@($dirtyRaw -split "`n") | Where-Object { $_.Trim() -and $_ -notmatch 'config/hub\.yaml' }) -join "`n"
+# Node-local config and runtime transcripts are not code: config/hub.yaml carries
+# per-node identity, projects/*/log/ is appended live by the other roles.
+$dirty = (@($dirtyRaw -split "`n") | Where-Object { $_.Trim() -and $_ -notmatch 'config/hub\.yaml' -and $_ -notmatch 'projects/[^/]+/log/' }) -join "`n"
 if ($dirty -and -not $AllowDirty) {
     throw "working tree has uncommitted tracked changes - [Git] commits first, or pass -AllowDirty. Uncommitted:`n$dirty"
 }
