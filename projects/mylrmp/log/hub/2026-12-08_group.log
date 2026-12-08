@@ -93,3 +93,14 @@
 2026-12-08T13:37:24.6993327+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T13:54:23.5564011+08:00 [Design] Amended Q3 tap targets: projects/mylrmp/02-design/TC-001-003-amendment-q3.md - 11 topbar + sidebar controls reach 44x44 at <=480px, overrides baseline 36px, no exceptions; ready for Dev/QA.
 2026-12-08T13:54:23.5564011+08:00 [06-design] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:54:42.0758677+08:00 "[Design]" task done - [Design] Amended Q3 tap targets with a no-exception 44├ù44 rule for all sidebar/topbar controls at Γëñ480px, including CTA/logo/account and baseline-36px overri...
+2026-12-08T13:54:42.0758677+08:00 [06-design] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:57:26+08:00 [Dev] Applied Q3 tap-target amendment to PR #796: IndustriLayout.vue:739 + app.css:8493 topbar :is() extended, 44px floor pinned with !important.
+2026-12-08T13:57:26+08:00 [Dev] Exactly 2 files, no commit; artefacts regenerated (patches identical md5 a8a0c6a2, static checks pass) - closes QA D1.
+2026-12-08T13:57:26+08:00 [07-dev] hub_push: failed (no hub transport) - queued log/hub/pending-20261208-135726.json
+2026-12-08T13:57:46.3941889+08:00 "[Dev]" task done - [Dev] Q3 tap-target amendment applied (IndustriLayout.vue:739 + app.css:8493, 44px min-* pinned) and 03-dev artefacts regenerated; static checks pass - ready fo...
+2026-12-08T13:57:46.3941889+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T14:01:20+08:00 [CR] PR #7 changes-requested: officer search .hdr-cari still 36x40 at <=480 - app.css:8493 lists only the .topbar-cari wrapper, the industri rule does have .hdr-cari.
+2026-12-08T14:01:20+08:00 [CR] Verified: 2 files / 2 hunks only, 44px min-* !important beats baseline 36x40, 03-dev patches byte-exact vs git diff origin/irfan_dev + reverse-apply clean; 2 majors (binding-amendment sidebar clause, 390px space budget) and 4 nits.
+2026-12-08T14:01:20+08:00 [CR] Report: projects/mylrmp/04-cr/pr-7-review-r3.md - @leader ruling needed on M1 (widen round vs amend AC6). Re-review within 2h of the fix.
+2026-12-08T14:01:20+08:00 [08-cr] hub_push: failed (no hub transport on workforce-win11) - queued log/hub/pending-20261208-140120.json
