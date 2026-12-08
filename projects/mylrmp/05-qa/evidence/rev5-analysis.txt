@@ -1,0 +1,99 @@
+Rev 5 - D3 close-out analysis, fix round 6 (clamp 960-1240px).  [QA] 2026-12-08, node workforce-win11
+====================================================================================================
+
+1. WHAT CHANGED (round 6)
+-------------------------
+IndustriLayout.vue, working tree, +4 / -0 lines (git diff, one hunk at the end of the <style> block):
+
+  /* 960-1240px: four KPI cards cannot hold a two-word Malay label beside the sidebar; CR R6 B1 -
+     the sidebar leaves <230px cards above that, so go 2x2 early. */
+  @media (max-width: 1240px) and (min-width: 960px) {
+    .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+Round 5's `@media (max-width: 1100px) and (min-width: 960px)` is gone: asserted by
+rev5-harness-build.py, which refuses to build the harness if `max-width: 1240px` is absent or
+`max-width: 1100px` is still present. Nothing else in the tree changed in this round
+(IndustriLayout.vue 946f31a0 / 762 lines; the other six delivered files are byte-identical to
+Revision 4 - d2bdf0cf, 567a07dc, e7ca0ae1, 22ee04dc, 62ad6ee2, fdfb24a5).
+
+2. THE ARITHMETIC THAT DECIDES THE BAND
+---------------------------------------
+In the shell harness (sidebar in flow, 242px, .main-content padding 36px/36px, 10px scrollbar
+gutter, 16px column gap):
+
+  row width      = viewport - 324
+  card width     = (row width - 48) / 4        (4-up)   ->  viewport - 93
+  card content   = card width - 46             (22px padding x2 + 1px border x2)
+  one-line label need: "JUMLAH PERMOHONAN", 12.5px/700, 0.1em tracking, uppercase
+                     = 138.03px with the harness fallback font
+                     = 165.53px with the repository's Inter TTF (font-stress run, .kpi-lbl need)
+
+  first viewport where all four labels fit on one line:
+     fallback metrics: 4 x (138.03 + 46) + 48 + 324 = 1108.1px
+     Inter metrics:    4 x (165.53 + 46) + 48 + 324 = 1218.1px
+
+So the *widest realistic* metric needs the 4-up band to start at or above ~1218px. The clamp at
+1240 leaves 22px of viewport margin (5.72px of card-content margin: 171.25 available vs 165.53
+needed at 1241), which is why 1240 is the right number rather than the 1218 edge. It also means
+the design is exactly one label metric away from re-opening the hole: any change that makes the
+uppercase label wider than 171.25px at 1241 re-opens it, and nothing else guards that edge.
+
+3. MEASURED RESULT (rev5-kpi-measure.json / .txt, rev5-band-scan.json)
+---------------------------------------------------------------------
+  1440  4 cols 267.00 x4      tops 172.8 x4        labels 21/1 line  offset 58 x4   PASS
+  1241  4 cols 217.25 x4      tops 172.8 x4        labels 21/1 line  offset 58 x4   PASS  <- close-out width
+  1240  2 cols 450.00 x2      tops 172.8 / 335.8   labels 21/1 line  offset 58 x4   PASS
+  1101  2 cols 380.50 x2      tops 172.8 / 335.8   labels 21/1 line  offset 58 x4   PASS  <- Rev 4 failure width
+  960   2 cols 310.00 x2      tops 172.8 / 355.8   labels 21/1 line  offset 58 x4   PASS
+  480   2 cols 211.00 x2      tops 152.8 / 329.8   labels 21/1 line  offset 52 x4   PASS
+  scrollWidth == innerWidth at every width; 0 elements beyond the viewport edge (480: 53 hits,
+  all of them the closed off-canvas drawer at left:-242, which is the designed state).
+
+Band scan, 27 widths from 960 to 1440 in 20px steps plus 1240/1241: every width 2-up below 1241
+and 4-up at/above it, one label line in every card, one value offset per row, no h-scroll.
+Failing widths: none. The Rev 4 hole (1101-1217) is gone - 1101, 1150, 1200 and 1220 all render 2x2.
+
+4. FONT STRESS AT THE CLOSE-OUT WIDTH
+-------------------------------------
+The portal declares 'Inter' first in --font but the web UI never loads it (@font-face exists only
+in resources/views/pdf/kemajuan.blade.php, a PDF view), so the rendered label metric depends on the
+client machine. Both cases were measured at 1241:
+
+  fallback font : need 138.03 / content 171.25 -> one line, 33.22px spare
+  repo Inter TTF: need 165.53 / content 171.25 -> one line,  5.72px spare
+
+Verdict is the same under both, and the Inter figure is the one to hold the design to.
+
+5. HARNESS NOTE - 242 vs 248px SIDEBAR (why my card widths differ from the Leader's numbers)
+-------------------------------------------------------------------------------------------
+app.css sets --sidebar-w: 248px on :root; the IndustriLayout.vue <style> sets --sidebar-w: 242px
+on .industri-shell. A custom property declared on the element wins over the inherited :root value
+regardless of source order, so the delivered shell is 242px wide and cards are ~6px wider than in
+a harness that ends up at 248. Measured: 1440 -> 267.00 (242 sidebar) vs 265.50 (248 sidebar,
+Revision 4) vs 263 (Leader's harness). The verdict is insensitive: at 1241 the 248px variant gives
+215.75px cards / 169.75px content, still above the 165.53px Inter need.
+
+6. OBSERVATIONS (no acceptance criterion attached)
+--------------------------------------------------
+N-7 (carried)  the 960-1240 band still does not repeat the <=959 block's
+               margin-bottom: var(--ruang-blok, 20px), so the row keeps the desktop spacing.
+               Cosmetic; unchanged by round 6.
+N-8 (new)      the primary card's footer link wraps while the 4-up band is narrow: .kpi-foot is
+               51px at 1241-1340 and 35px from ~1360 up (measured 1241/1260/1280/1300/1320/1340 =
+               51, 1360/1440 = 35). Grid stretch keeps all four cards the same height (180 vs 164),
+               so AC3 is unaffected - but the band 1241-1355 shows a two-line footer. Design call.
+N-6 (carried)  390px: 166px cards / 132px content (padding drops to 16px at <=480, so content =
+               card - 34) -> label 32px (2 lines), value offset 63 vs 52. 480 passes: 177px of
+               content against a 165.53px Inter need. Pre-existing, not caused by round 5 or 6;
+               390 is a C5 width, not one of AC3's audited widths (1440/960/768/480). Unchanged.
+
+7. WHAT IS STILL NOT TRUE
+-------------------------
+D3 is closed on the delivered source bytes only. The fix is still uncommitted, unbuilt and
+unpushed: branch fix/tc001-kpi-960 has 0 commits above origin/irfan_dev, origin has no such
+branch, PR #796 is MERGED at 88b150a4, and public/build/assets/IndustriLayout-CA0ylcNu.css
+(15:42:37) predates the source (16:03:20) and contains 0 occurrences of both `1100px` and
+`1240px` - with 2 .kpi-row rules only (4-up base and <=959 2-up). A user loading today's build
+still sees the old geometry at 960 and at 1101-1217. That is C2, and it is a shipping gate for
+[Dev]/[Git]/[DevOps], not a QA re-measure.

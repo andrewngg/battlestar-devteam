@@ -1,0 +1,97 @@
+{
+ "1440": {
+  "iw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "nOffenders": 0,
+  "first": [],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-1440.png"
+ },
+ "1241": {
+  "iw": 1241,
+  "docScrollW": 1241,
+  "bodyScrollW": 1241,
+  "nOffenders": 0,
+  "first": [],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-1241.png"
+ },
+ "1240": {
+  "iw": 1240,
+  "docScrollW": 1240,
+  "bodyScrollW": 1240,
+  "nOffenders": 0,
+  "first": [],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-1240.png"
+ },
+ "1200": {
+  "iw": 1200,
+  "docScrollW": 1200,
+  "bodyScrollW": 1200,
+  "nOffenders": 0,
+  "first": [],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-1200.png"
+ },
+ "1150": {
+  "iw": 1150,
+  "docScrollW": 1150,
+  "bodyScrollW": 1150,
+  "nOffenders": 0,
+  "first": [],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-1150.png"
+ },
+ "1101": {
+  "iw": 1101,
+  "docScrollW": 1101,
+  "bodyScrollW": 1101,
+  "nOffenders": 0,
+  "first": [],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-1101.png"
+ },
+ "960": {
+  "iw": 960,
+  "docScrollW": 960,
+  "bodyScrollW": 960,
+  "nOffenders": 0,
+  "first": [],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-960.png"
+ },
+ "480": {
+  "iw": 480,
+  "docScrollW": 480,
+  "bodyScrollW": 480,
+  "nOffenders": 53,
+  "first": [
+   {
+    "tag": "NAV",
+    "cls": "sidebar",
+    "left": -242,
+    "right": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "sidebar-top",
+    "left": -242,
+    "right": 0
+   },
+   {
+    "tag": "A",
+    "cls": "brand-anchor",
+    "left": -226,
+    "right": -75
+   },
+   {
+    "tag": "SPAN",
+    "cls": "brand-tanda",
+    "left": -226,
+    "right": -188
+   },
+   {
+    "tag": "IMG",
+    "cls": "brand-daun",
+    "left": -221,
+    "right": -193
+   }
+  ],
+  "shot": "C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence\\rev5-kpi-480.png"
+ }
+}
