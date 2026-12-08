@@ -66,3 +66,26 @@
 2026-12-08T13:28:00+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T13:28:18.0951858+08:00 [QA] Correction to the QA line above: final matrix is 15/24 PASS (static), 7 conditions, 2 open (AC6 TC-001 + TC-003). No change to the verdict: CONDITIONAL PASS, sign-off withheld, PR #796 stays draft.
 2026-12-08T13:28:18.0951858+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:28:59.8272178+08:00 "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 15/24 criteria (7 conditions, 2 open ΓÇö AC6 480px tap targets); report `projects/mylrmp/05-qa/TC-001-004-report.md`; sign-off...
+2026-12-08T13:28:59.8272178+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:30:08.5004552+08:00 [Git] shipped TC-001-003/gui-revamp - TC-001-003/gui-revamp pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T13:30:08.5004552+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:30:25.1608167+08:00 [Git] PR #796 / TC-004: committed 4fd2bec8 and pushed TC-001-003/gui-revamp to origin - 7 paths vs irfan_dev, 0 Blade, SHA-256 parity.
+[Git] PR #796 OPEN draft @ 4fd2bec8 (base irfan_dev, 2 commits); CR approved fix-round content, QA sign-off withheld pending php/npm + 480px gates.
+[Git] Ship log: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log; no force-push, no merge - PR stays draft.
+2026-12-08T13:30:25.1608167+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:30:33.5204097+08:00 "[Git]" task done - [Git] Committed 4fd2bec8 (7 approved paths, 0 Blade, SHA-256 parity) and pushed TC-001-003/gui-revamp to origin; PR #796 draft @ 4fd2bec8 - shipped, hub 404 que...
+2026-12-08T13:30:33.5204097+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:30:37.2022438+08:00 [CR] reviewed TC-001..003 revamp - REJECT (2 blocking, 15 advisory).
+2026-12-08T13:30:37.2022438+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:31:02.9744064+08:00 "[CR]" task done - [CR] reviewed TC-001..003 revamp - REJECT (2 blocking, 15 advisory).
+2026-12-08T13:31:02.9744064+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:31:07.7491020+08:00 "[Dev]" task done - > build ┬╖ deepseek-flash
+2026-12-08T13:31:07.7491020+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:32:26.0457214+08:00 [Dev] Fix round 1 applied: B1 primary-KPI selector now (0,5,0), m1 empty-list footer, m2 berdaftar; M1 tile hierarchy + a2 reduced motion verified - static checks pass.
+2026-12-08T13:32:26.0457214+08:00 [Dev] 7 paths only vs baseline; app.css pure append; evidence 03-dev/checks/verify-fix-round-1.txt - ready for re-review.
+2026-12-08T13:32:26.0457214+08:00 [07-dev] hub_push: failed (no hub transport) - queued log/hub/pending-20261208-133226.json
+2026-12-08T13:37:01.5807726+08:00 [Dev] Fix round 2: removed the 5 no-op KPI overrides + the dead .rvp-tile-link-kaki rule - 7 paths only, app.css pure append.
+2026-12-08T13:37:01.5807726+08:00 [07-dev] hub_push: failed (The remote server returned an error: (404) Not Found.)
+2026-12-08T13:37:03.5808460+08:00 [Dev] SFC compile PASS; deleted selectors absent, .kpi.kpi-utama kept; evidence 03-dev/checks/verify-fix-round-2.txt - ready for re-review.
+2026-12-08T13:37:03.5808460+08:00 [07-dev] hub_push: failed (The remote server returned an error: (404) Not Found.)

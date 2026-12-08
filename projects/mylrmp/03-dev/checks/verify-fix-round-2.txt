@@ -1,0 +1,112 @@
+﻿Fix round 2 verification - 2026-12-08T13:36:02.8710808+08:00
+Delivery: C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev
+Baseline: C:\Users\Admin\work\mylrmp2-irfan-baseline
+
+== 1. grep: the five deleted selectors in IndustriLayout.vue (expect no match) ==
+grep -nF ".industri-shell .kpi-row .kpi { background: #fff;" -> no match (grep exit 1)
+grep -nF ".industri-shell .kpi.accent-blue, .industri-shell .kpi.accent-brand, .industri-shell .kpi.accent-red {" -> no match (grep exit 1)
+grep -nF ".industri-shell .kpi-val.v-blue  { color: var(--el-pautan); }" -> no match (grep exit 1)
+grep -nF ".industri-shell .kpi-val.v-brand { color: var(--el-biru-gelap); }" -> no match (grep exit 1)
+grep -nF ".industri-shell .kpi.accent-brand .kpi-lbl::before { background: var(--el-biru-gelap); }" -> no match (grep exit 1)
+
+== 2. grep: the kept primary-card selector (expect 1 match) ==
+    722:.portal-shell.industri-shell .kpi-row .kpi.kpi-utama {
+grep exit: 0
+
+== 3. grep: rvp-tile-link-kaki in app.css (expect no match) ==
+grep -nF "rvp-tile-link-kaki" app.css -> no match (grep exit 1)
+
+== 4. app.css diff vs baseline is a pure append (expect removed=0) ==
+diff -u <baseline app.css> <delivery app.css> | grep '^-' | grep -v '^---' | wc -l -> removed=0
+baseline bytes=744395 delivery bytes=746811 delta=+2416
+
+== 5. diff -rq vs baseline (expect exactly the same 7 paths) ==
+    Files 'C:\Users\Admin\work\mylrmp2-irfan-baseline/config/mylrmp-modules.php' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/config/mylrmp-modules.php' differ
+    Files 'C:\Users\Admin\work\mylrmp2-irfan-baseline/resources/css/app.css' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/css/app.css' differ
+    Files 'C:\Users\Admin\work\mylrmp2-irfan-baseline/resources/js/Layouts/IndustriLayout.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Layouts/IndustriLayout.vue' differ
+    Files 'C:\Users\Admin\work\mylrmp2-irfan-baseline/resources/js/Layouts/OfficerLayout.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Layouts/OfficerLayout.vue' differ
+    Files 'C:\Users\Admin\work\mylrmp2-irfan-baseline/resources/js/Pages/Industri/Dashboard.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Pages/Industri/Dashboard.vue' differ
+    Files 'C:\Users\Admin\work\mylrmp2-irfan-baseline/resources/js/Pages/Industri/PilihSyarikat.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Pages/Industri/PilihSyarikat.vue' differ
+    Files 'C:\Users\Admin\work\mylrmp2-irfan-baseline/resources/js/Pages/Officer/Dashboard.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Pages/Officer/Dashboard.vue' differ
+differing file count: 7
+
+== 6. node SFC compile + static assertions (verify-fix-round-2.mjs) ==
+    PASS  SFC compile resources/js/Layouts/IndustriLayout.vue - parse=0 template=0 styleErrors=0 blocks(template/scriptSetup/style)=1/1/1
+    PASS  deleted rule absent: .industri-shell .kpi-row .kpi { background: #fff;
+    PASS  deleted rule absent: .industri-shell .kpi.accent-blue, .industri-shell .kpi.accent-brand, .industri-shell .kpi.accent-red {
+    PASS  deleted rule absent: .industri-shell .kpi-val.v-blue  { color: var(--el-pautan); }
+    PASS  deleted rule absent: .industri-shell .kpi-val.v-brand { color: var(--el-biru-gelap); }
+    PASS  deleted rule absent: .industri-shell .kpi.accent-brand .kpi-lbl::before { background: var(--el-biru-gelap); }
+    PASS  deleted declaration absent: background: #fff; border: 1px solid var(--el-garis); border-radius: 10px;
+    PASS  deleted declaration absent: background: #fff; border-color: var(--el-garis);
+    PASS  kept rule present: .industri-shell .kpi-lbl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    PASS  kept rule present: .industri-shell .kpi-chip {
+    PASS  kept rule present: .industri-shell .kpi-pautan {
+    PASS  kept rule present: .industri-shell .kpi-pautan:hover {
+    PASS  kept rule present: .industri-shell .kpi-pautan:focus-visible {
+    PASS  kept rule present: .portal-shell.industri-shell .kpi-row .kpi.kpi-utama {
+    PASS  kept rule present: border-top: 3px solid var(--el-biru);
+    PASS  kept rule present: box-shadow: 0 6px 16px -8px
+    PASS  kept rule present: .industri-shell .nav-luar {
+    PASS  kept rule present: @media (max-width: 480px) {
+    PASS  kept rule present: .industri-shell .kpi-val { font-size: 32px; margin-bottom: 8px; }
+    PASS  dead rule absent: rvp-tile-link-kaki
+    PASS  kept CSS rule: tile padding 16px
+    PASS  kept CSS rule: tile-stat min-height
+    PASS  kept CSS rule: primary figure 28px
+    PASS  kept CSS rule: secondary figure 16px/500
+    PASS  kept CSS rule: labels 12px caps
+    PASS  kept CSS rule: .rvp-buka kept
+    PASS  app.css pure append - baseline 744395B is an exact prefix of delivery 746811B (+2416B)
+    
+    ALL FIX-ROUND-2 CHECKS PASSED
+node exit: 0
+
+== 7. Edited block tail (IndustriLayout.vue) ==
+720: .industri-shell .kpi-pautan:focus-visible { outline: 2px solid var(--el-biru); outline-offset: 3px; border-radius: 3px; }
+721: /* Primary card: a 3px indigo top edge plus the raised shadow, the one heavier card in the row. */
+722: .portal-shell.industri-shell .kpi-row .kpi.kpi-utama {
+723:   border-top: 3px solid var(--el-biru);
+724:   box-shadow: 0 6px 16px -8px var(--shadow-blue, rgba(50, 50, 93, 0.25)), var(--el-bayang, var(--stripe-shadow-sm));
+725: }
+726: /* An external sidebar item: up-right arrow after the label, paired with the title. */
+727: .industri-shell .nav-luar { display: inline-flex; align-items: center; margin-left: auto; opacity: .75; flex-shrink: 0; }
+728: .industri-shell .nav-a:hover .nav-luar { opacity: 1; }
+729: /* â‰¤480px: the KPI row fits two columns without overflow; values shrink equally (AC5). */
+730: @media (max-width: 480px) {
+731:   .industri-shell .kpi { padding: 14px 16px 12px; }
+732:   .industri-shell .kpi-val { font-size: 32px; margin-bottom: 8px; }
+733:   .industri-shell .sidebar :is(.nav-a, .nav-parent, .nav-child) { min-height: 44px; }
+734:   .industri-shell .sidebar-top, .industri-shell .sidebar-kaki .sidebar-togol { min-height: 48px; }
+735:   .industri-shell .topbar :is(.topbar-menu, .notif-btn, .hdr-oku, .hdr-peta, .hdr-cari, .prof-akaun) {
+736:     min-width: 44px; min-height: 44px;
+737:   }
+738: }
+739: </style>
+740: 
+
+== 8. Edited block tail (app.css) ==
+8471: 
+8472: /* Uniform KPI tiles: same padding, the grid row stretches to equal height. */
+8473: .rvp-tile { padding: 16px; }
+8474: .rvp-tile .tile-stat { min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+8475: /* Within a tile: the primary figure leads, the secondary follows (Q7). */
+8476: .rvp-tile .tile-stat:nth-child(1) .tile-stat-n { font-size: 28px; }
+8477: .rvp-tile .tile-stat:nth-child(2) .tile-stat-n { font-size: 16px; font-weight: 500; }
+8478: .rvp-tile .tile-stat-lbl { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+8479: 
+8480: /* e-Lesen is a jump link, not a measurement: arrow + "Buka", no value area. */
+8481: .rvp-buka { display: inline-flex; align-items: center; gap: 5px; min-height: 32px; color: var(--brand); font-size: 14px; font-weight: 600; text-decoration: none; }
+8482: .rvp-buka:hover { text-decoration: underline; text-underline-offset: 3px; }
+8483: .rvp-buka:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; border-radius: 3px; }
+8484: 
+8485: /* AC6: every sidebar and topbar control reaches 44x44 at phone width. */
+8486: @media (max-width: 480px) {
+8487:   .rvp-nav :is(.nav-a, .nav-parent, .nav-child) { min-height: 44px; }
+8488:   /* The 7 topbar controls: menu, search, bell, AlatOku (.hdr-oku), PetaAliran
+8489:      (.hdr-peta), SoalanButang (.hdr-soalan), StatusTalian (.status-talian). */
+8490:   .rvp-topbar :is(.topbar-menu, .topbar-cari, .notif-btn, .hdr-oku, .hdr-peta, .hdr-soalan, .status-talian) { min-width: 44px; min-height: 44px; }
+8491:   .rvp-tile .tile-stat:nth-child(1) .tile-stat-n { font-size: 26px; }
+8492: }
+8493: /* === end .rvp-* === */
+
