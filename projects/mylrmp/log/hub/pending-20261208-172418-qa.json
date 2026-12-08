@@ -1,0 +1,9 @@
+{
+ "message": "[QA] PASS-with-conditions TC-001-004: 15/24 criteria PASS, 9 CONDITION, 0 FAIL, 0 OPEN. D3 + F-2 CLOSED on 5fb318e5 (4 equal tracks >=1241, 2x2 equal 960-1240, no h-scroll at 13 widths; anchors at EOF, BingkaiTugasTest 4 passed/1 skipped, node gate exit 0). Run 1 does not bank (0/3): C-0 CR has not seen this head, C-7 suite not green (F-1/F-5/F-8, all pre-existing), C-5 served-app clauses unexecuted. ESCALATION: irfan_dev moved 5fb318e5->763795fa at 17:07 mid-run (4 PHP files, no CR/PR) - QA numbers are for 5fb318e5 only. Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md",
+ "artifact": "projects/mylrmp/05-qa/TC-001-004-report-r1.md",
+ "project": "mylrmp",
+ "role": "09-qa",
+ "group": "battlestar-devteam",
+ "sent_at": "2026-12-08T17:24:18.631401+08:00",
+ "hub_push": "queued (group messages have no hub route on this node; see team rules, dual-write = queue + retry)"
+}

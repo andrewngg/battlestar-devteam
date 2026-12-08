@@ -7,6 +7,9 @@
   (`d553b56c`, `4fd2bec8`, `3a40ec1a`, `a93306ba`, `88b150a4`, `5fb318e5`)
 - Previous FAIL record kept as `05-qa/TC-001-004-report-r0.md` (build `88b150a4`; its numbering has D3 as **F-4** —
   this report's numbering starts at F-5 so the two files never collide)
+- **The build moved while this run was being written:** at 17:07 the tracking branch, the task branch and this
+  working tree all advanced `5fb318e5 → 763795fa` (4 PHP files, out of scope, unreviewed). Every measurement in
+  §1–§14 belongs to `5fb318e5`; the frontend bytes of `763795fa` are identical to it, the backend is not. **§15.**
 - CR state: **R7 = APPROVE** (`04-cr/pr-7-review-r7.md`) for the D3 clamp on `88b150a4` + 1 uncommitted hunk.
   **No CR review exists for `5fb318e5`** (no `-r8` in `04-cr/`): the `.rvp-*` banner move is test-verified and
   CR-unreviewed → **C-0**.
@@ -204,6 +207,8 @@ the test's pinned order was already stale before this change. Not a fail of this
 | **F-1** | pre-existing, order-dependent | record only | `tests/Feature/AgihanTeknikalTest.php:258`: **passes alone** (5 passed / 224 assertions, G2d), fails in full order. Introduced by `db25a30a`, an ancestor of `origin/irfan_dev`; this change touches no PHP, no test, no service. |
 | **F-5** | pre-existing, deterministic | **blocks any "suite green" claim** | `tests/Feature/IndustriNavTest.php:68,88` — nav group order; reproduced identically on base `64c153fa` (§7). Needs an owner: either the test's pinned order is the stale artefact, or an earlier PR reordered `industri_nav`. |
 | **F-6** | pre-existing, test portability | record | `BingkaiTugasTest:32` uses `shell_exec('command -v node')`, impossible under `cmd.exe`, so the node gate is **skipped** on Windows. Passes when executed directly (`node tests/rujukan/bingkai.mjs`, exit 0). Fix: `exec('node --version')` or `Process` with a resolved path. |
+| **F-7** | **new, process — escalation** | **blocking the sequence** | At 17:06:53–17:09, while this run was executing, `763795fa` was committed in this tree and fast-forwarded onto `irfan_dev` and `fix/tc001-kpi-960`: 4 **PHP** files (`app/`, `database/`) with **no CR review** and no task card. The build under test is now a different build, and the "no `app/`/`database/` diff" property every AC7 attestation relies on is no longer true of the tracking branch. §15. |
+| **F-8** | pre-existing, deterministic — **the real cause of most red tests** | record + fix list | `resources/views/public/borang-srs/_label-svg.blade.php:330` holds `const XML = '<?xml version="1.0" …?>';`. Blade compiles the `<?xml` as a PHP open tag, so the compiled view is invalid PHP and **every page that includes the partial returns 500** (`ParseError: syntax error, unexpected identifier "version"`). Byte-identical to the baseline, 0 Blade paths in this change. One-line fix: wrap the script in `@verbatim`. `run1b/f8-blade-xml-tag-bug.txt`. |
 | **N-6** | carried observation | not blocking | 390 px: card 1 label wraps (37.5 px), value offset 68.5 vs 52. Pre-dates the change and is outside AC3's audited widths. |
 | **N-7** | carried observation | cosmetic | The ≥960 band keeps the desktop 24 px row margin where ≤959 uses 20 px. |
 | **N-8** | environment | record | A `php artisan serve --host=127.0.0.1 --port=8000` has been running since 14:24 against this clone (not started by QA, not used). |
@@ -246,6 +251,7 @@ the test's pinned order was already stale before this change. Not a fail of this
 | C-1 | Full-order `php artisan test` | **not completed** — 40 min, killed before the summary; 49 `⨯` / 18 classes, with a foreign `artisan test` in the same tree (17:02:34) | The marks are contaminated (shared `bootstrap/cache`, `storage/framework/views`). A full-order run must complete alone on a quiet host before any sign-off counts. |
 | C-5 | Served-app audit: fixtures, active state per route, POST→redirect→flash, drawer handlers, KPI values vs props, `pilih-syarikat` at 390/480 | not executable under the static/harness mandate | The 9 CONDITION rows above. **For the Leader:** a zero-CONDITION run is unreachable while C-5 is out of mandate — either authorise the served app for these clauses or rule them out of the signoff, otherwise the 3-run rule can never be satisfied. |
 | C-7 | AC7 / TC-003 AC7 "test green" | not green; causes pre-existing (F-1, F-5) | Needs an owner for the two red classes before the clause can be decided. |
+| **C-8** | **build identity** | **moved**: `5fb318e5 → 763795fa` at 17:07, 4 PHP files, no CR review (F-7, §15) | Every number in this report belongs to `5fb318e5`. The tracking branch is now a build QA has not gated, and its backend diff is non-zero. Run 2 must be on `763795fa` (or on a head the Leader names); this report cannot be extended to it. |
 
 ## 11. Sign-off state
 
@@ -291,6 +297,132 @@ python <evidence>/harness-build.py <evidence>       # asserts the clamp is in th
 
 ---
 
-**Run-1 result on `5fb318e5`: CONDITIONAL PASS — 15 PASS · 9 CONDITION · 0 FAIL · 0 OPEN. D3 and F-2 are closed
-with evidence; the run does not bank (0/3) because 9 clauses need the served app, the full suite cannot complete on
-this host, CR has not seen this head, and two pre-existing red classes (F-1, F-5) block AC7's "tests green" clause.**
+## 14. Independent re-measurement — second QA instance, same build (addendum)
+
+Written after the report above, by a second QA run on the same tree at 17:10 (+08). Every gate below was
+re-executed from scratch; **no JSON, PNG or console output from §1–§13 was reused**. Evidence:
+`projects/mylrmp/05-qa/evidence/tc-001-004-r1/run1b/`.
+
+### 14.1 What reproduces exactly
+
+| §  | claim re-measured | result |
+|---|---|---|
+| §1 | scope `64c153fa..5fb318e5` | **357 paths = 7 source + 350 `public/build`**, 0 A / 0 D, 0 `app/` `routes/` `database/` `views/` `tests/` |
+| §1 | this round only `88b150a4..5fb318e5` | **303 paths** = `resources/css/app.css`, `IndustriLayout.vue`, 301 `public/build`; `app.css` **+16/−15** (block move, banner byte-identical); the clamp `+4/−0` |
+| §3 | clamp in the shipped chunk | `@media (width<=1240px) and (width>=960px){…repeat(2,minmax(0,1fr))}`, `1100px` **absent**, 5 `.kpi-row` rules |
+| §3 | manifest ↔ chunk | `_IndustriLayout-BIHhN6A6.css` → `assets/IndustriLayout-BIHhN6A6.css` |
+| §4 | the band | **1241 → 4 equal tracks** (label 1×21 px, offsets 58×4); **1240/1200/1101/1100/1024/960 → 2 equal tracks**, offsets 58×4; 959/768 → 2 equal; 480 → 2 × 198, offsets 52×4; `scrollWidth == clientWidth` on `<html>` and `.main-content` at **all 13 widths** (adds 1280 and 1024 to §4's set) |
+| §4 | one primary card | only card 2 `border-top: 3px rgb(79,70,229)`, others `3px rgba(0,0,0,0)`; one chip, on card 2 |
+| §5 | officer shell | 11 `rvp-tile` at every width; module grid **4 × 256.5 (1440) / 4 × 152.5 (1024) / 2 (960, 768) / 1 (480, 390)**; 16 sidebar rows; no h-scroll |
+| §6 | F-2 | banner `:8443–8490`, first anchor `:8492`, **last line of the file is `penilaian label` anchor `:8506`**; `BingkaiTugasTest` **4 passed, 1 skipped, 49 assertions** |
+| §2 | node gate | `node tests/rujukan/bingkai.mjs` → **exit 0**, asserted sentence present (node v26.12.1) |
+| §2 | G2a–G2d | Navigasi **6 p / 1 s / 138 a** (37.15 s) · EjenSyarikat **7 p / 465 a** (9.14 s) · AgihanTeknikal alone **5 p / 224 a** (12.57 s) |
+| §7 | nav multiset | independent extraction (*not* booting the app: balanced-bracket text extraction, comments stripped): **50 tuples = 50, 43 unique each, lost 0, gained 0**; the `+24/−22` is indentation only |
+
+### 14.2 Touch targets, measured with the drawer open
+
+§4b records the drawer's CSS half. This run measured the *rows* too, by applying the class the layout itself
+applies when the drawer opens (`.portal-shell.is-laci`) and letting the shipped CSS do the rest:
+
+| portal | 480 | 390 |
+|---|---|---|
+| company topbar | **8/8 = 44×44** (menu, cari, oku, peta, soalan, notif, CTA, akaun) | **8/8 = 44×44** |
+| company sidebar | **19/19 ≥ 44** (min 44 × 151) | **19/19 ≥ 44** |
+| officer topbar | **7/7 = 44×44** (menu, cari, oku, peta, notif, akaun, logo) | **7/7 = 44×44** |
+| officer sidebar | **16/16 ≥ 44** | **16/16 ≥ 44** |
+
+The count differs from §5 (10/10) because this run counts only nodes with a non-zero box: the fixed
+`.status-talian` toast and the hidden `nav-sub` children are excluded, not measured as violations.
+
+### 14.3 Where the two measurement sets differ, and why
+
+The 1440 card is **260.5 px** here against **269.5 px** in §4 (≈9 px/card), and 1241 is **210.75** against
+**219.75**. The rule is identical; the shell is not: this run emulates `mobile=false` at every width, so the
+document keeps a **10 px** scrollbar (`doc 1430 / client 1430` at a 1440 viewport — the equality is the
+no-h-scroll proof), while §4's ≤480 samples use `mobile=true` overlay scrollbars. The remaining ~26 px is
+`.main-content` padding. Both sets agree on everything the ACs ask: **4 equal above 1240, 2 equal inside
+960–1240, one 21 px label line, level value offsets, no horizontal scroll, one primary card.**
+
+### 14.4 The full-suite count is contaminated in **both** directions — and the structural finding is not
+
+`evidence/…/run1/full-suite.txt` (16:22 → 17:02) and `run1b/full-suite-raw.txt` (16:33:00 → 17:02:19,
+**1825 ✓ / 45 ⨯, classes A–R only, no summary line**) ran **at the same time in the same tree**, each seeing
+the other's `artisan test` in `Win32_Process`. Neither tally is authoritative, and §2's 49 ⨯ / 18 classes
+and this run's 45 ⨯ / 14 classes must not be quoted as the suite's true state. The wrapper's exit code belongs
+to the trailing `tail` in the same command line, so `full-suite-raw.txt` records neither a `Tests:` summary nor
+a verdict: 45 red is a **partial** state at class R, not a final one. (This instance's earlier
+`--filter=BingkaiTugasTest` and `EpayTest` runs at 17:02 are the processes §8/N-9 records as foreign; the
+foreign 16:22 suite is what this instance's `run1/full-suite.txt` read as "killed at 40 min".)
+
+What **is** structural, and independent of concurrency, was checked by reading the classes and by running them
+alone **after** both suites had stopped — and it splits into **two** causes, not one:
+
+| class | cause | evidence |
+|---|---|---|
+| every class that renders a borang-srs page (`BorangSrsTest` 18/37 in full order, and part of the rest) | **F-8 — a Blade compile defect**: `resources/views/public/borang-srs/_label-svg.blade.php:330` holds the JS string `'<?xml version="1.0" …?>'`; Blade copies the `<?xml` as a PHP open tag, the compiled view is invalid PHP, and every page that includes it returns **500** (`ParseError: syntax error, unexpected identifier "version"`) | `run1b/f8-blade-xml-tag-bug.txt` + `failing-classes-alone-b.txt:41-47,173` |
+| `PortalSmokeTest` (3 tests) | **no `RefreshDatabase`** (grep: 0) against sqlite `:memory:` | alone: **3/3 fail**, `no such table: roles / products` (`portal-smoke-alone.txt`) |
+| `InertiaPropsContractTest` (1) | **no `RefreshDatabase`** (0) | alone: **1/1 fail**, `no such table: roles` |
+| `EpayTest` (6) | carries the trait, and fails alone anyway | **6/6 fail**, `no such table: roles` at `EpayTest.php:27` (`failing-classes-alone-a.txt`) |
+| `BorangSrsTest` (37) alone | the F-8 defect above, plus its own runtime | did **not** finish in a 600 s window; 18 red in full order (`full-suite-tally.txt`) |
+
+Both causes are pre-existing and both are outside this change: `resources/views/`, `tests/`, `database/`,
+`phpunit.xml`, `composer.*` are all **0 paths** against `64c153fa`. A CSS/Vue change cannot produce an invalid
+compiled Blade or a table-less in-memory database. **F-4 / C-7 stand, now with a fixable root cause instead of
+a shrug: F-8 is one `@verbatim` block, and the fixture gap is a trait plus a seeder.**
+
+### 14.5 Consequences for the verdict
+
+Unchanged: **15 PASS · 9 CONDITION · 0 FAIL · 0 OPEN**, run 1 does not bank (0 of 3). Two corrections to the
+record above: (a) the suite tallies in §2/C-1 are contaminated — keep them as "the suite does not complete
+here", drop the counts; (b) the remaining blockers are **C-0** (this head unreviewed), **C-1/C-7** (suite not
+green, pre-existing, needs an owner) and **C-5** (served-app clauses) — none of them is a defect of `5fb318e5`.
+
+---
+
+## 15. The build moved during the run — `763795fa`, unreviewed, out of scope
+
+Found at 17:12 when the refs were re-read for the dual-write. It is a **reportable event**, not a detail:
+
+```
+HEAD             763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa   (was 5fb318e5 at 16:31)
+origin/irfan_dev 763795fa
+origin/fix/tc001-kpi-960 763795fa
+763795fa fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles
+  app/Http/Controllers/Officer/AnnouncementController.php   2 +-
+  app/Support/OfficerRoles.php                             12 ++++++++++++
+  app/Support/Spec/BorangPortal.php                         2 +-
+  database/seeders/DatabaseSeeder.php                       3 +++
+```
+
+| check | measured |
+|---|---|
+| committed on | the same branch, in this working tree, **17:06:53–17:09** (`git reflog`: `HEAD@{0}: commit`), while QA was running |
+| CR review of `763795fa` | **none** — `04-cr/` has no `-r8`; R7 predates it |
+| relation to TC-001..TC-004 | **none** — 4 PHP files, 0 frontend files; outside the task card's scope |
+| frontend bytes vs the build measured in §1–§14 | `git diff --name-only 5fb318e5..763795fa -- resources/ public/build/` = **0**; `app.css` still 8 506 lines, chunk still `BIHhN6A6.css` (14 553 B) — **so §3–§6 still describe this head's UI exactly** |
+| backend property AC7 attests | **broken**: the tracking branch now carries `app/` and `database/` changes that were never reviewed, and `git diff 64c153fa..HEAD` for `app/` `database/` is no longer 0 |
+
+Consequences:
+
+1. **The three-run sequence cannot bank on `5fb318e5`.** The tracking branch head is the build; it moved. Run 2 on
+   `5fb318e5` would be a run on a superseded head.
+2. **`763795fa` needs its own review and its own QA pass** before anything counts — 4 PHP files and a seeder are
+   exactly the surface TC-001 AC7 / TC-003 AC7 certify as untouched.
+3. It also explains part of F-4: the commit is titled *"tolerate missing seeded roles (500 on spec forms) + seed
+   e-IMPORT roles"*, i.e. someone else hit the same missing-role condition this run reproduced as
+   `no such table: roles`. That is corroboration that the fixture gap is real and pre-existing — and a warning
+   that it was "fixed" by a guard in application code rather than in the test fixtures.
+4. QA's own gates were **not** run against `763795fa`: the filters, the suite and the standalone reproductions all
+   started on `5fb318e5` (16:31–17:07). The one `BorangSrsTest` standalone run that was still in flight when the
+   tree moved is logged as `failing-classes-alone-b.txt` and is labelled invalid for this build in that file.
+
+**Escalated** to the group and to [DevOps]/[Dev]/[CR] with this report: an unreviewed PHP commit landed on the
+tracking branch mid-QA, and the branch is now the head QA must re-test.
+
+---
+
+**Run-1 result on `5fb318e5`: CONDITIONAL PASS — 15 PASS · 9 CONDITION · 0 FAIL · 0 OPEN, measured twice by two
+independent harnesses (§1–§13, §14). D3 and F-2 are closed with evidence; the run does not bank (0/3) because 9
+clauses need the served app (C-5), the suite cannot go green for pre-existing reasons (F-1/F-5/F-8, C-7), CR has
+not seen this head (C-0), and the tracking branch moved under the run (F-7/C-8). No failing criterion belongs to
+this build.**
