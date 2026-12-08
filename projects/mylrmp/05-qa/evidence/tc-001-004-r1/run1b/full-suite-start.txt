@@ -1,1 +1,7 @@
 start 16:33:00
+end 17:02:19
+  [32;1m✓[39;22m[90m [39m[90mthe whole loop from the request to the cancelled product and e iklan told[39m[90m                                   [39m [90m2.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma kuiri goes back to the company and the second round reaches the officer again[39m[90m                             [39m [90m0.84s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma rejection by the lembaga keeps the registration[39m[90m                                                           [39m [90m0.79s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma site without the e iklan role still cancels the product[39m[90m                                                   [39m [90m0.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe loop walked by one reviewer account switching role[39m[90m                                                      [39m [90m0.97s[39m  

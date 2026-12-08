@@ -1,0 +1,26 @@
+== refs ==
+fix/tc001-kpi-960 5fb318e5
+irfan_dev 88b150a4
+origin/fix/tc001-kpi-960 5fb318e5
+origin/irfan_dev 5fb318e5
+
+== commits 64c153fa..5fb318e5 ==
+5fb318e5 fix(ui): 2-up KPI band 960-1240px + .rvp-* banner above screen anchors (QA run-1 F-2/D3)
+88b150a4 chore(build): rebuild public/build for a93306ba
+a93306ba fix(ui): KPI row reserves one 3px top edge, chip sits under the value
+3a40ec1a fix(ui): complete Q3 44px tap-target floor - topbar and sidebar, <=480px
+4fd2bec8 fix(ui): TC-004 — Blade paths out of scope, .rvp-* namespace fixes, KPI/tile polish
+d553b56c feat(ui): company and officer dashboard revamp (TC-001..TC-003)
+
+== task-branch remote? ==
+5fb318e5ffd6695480ea3561bc69bc5dad846e53	refs/heads/fix/tc001-kpi-960
+
+== tests dir untouched since base ==
+(empty above = untouched)
+
+== branch containing the failing test file history ==
+2b75055f feat(racun): label Unit Efikasi, banding semula, halaman Label, TC Borang A, ujian aliran pendaftaran (K-1110 to K-1119)
+0013aad0 feat(racun): Borang A takes Perkilangan and several activities, e-Notify follows the meeting, P3 gets a label step (MB-516 to MB-520, MB-522, S-659)
+
+== AgihanTeknikal ancestor check ==
+db25a30a IS an ancestor of irfan_dev

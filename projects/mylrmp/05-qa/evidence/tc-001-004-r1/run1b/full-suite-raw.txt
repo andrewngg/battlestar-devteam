@@ -1757,3 +1757,563 @@ operable program or batch file.
   [32;1m✓[39;22m[90m [39m[90ma table 7 7 saved before keeps loading and what was typed stays[39m[90m                                             [39m [90m0.17s[39m  
   [32;1m✓[39;22m[90m [39m[90mthe templates of the new columns are the ones the page is checked on[39m[90m                                        [39m [90m0.15s[39m  
   [32;1m✓[39;22m[90m [39m[90mthe pass mark reads the same as the page on the shared cases[39m[90m                                                [39m [90m0.12s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Mb489PcoTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe study asks what slide 4 lists then the method[39m[90m                                                           [39m [90m0.17s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe method is chosen from the four and the list follows it[39m[90m                                                  [39m [90m0.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery box of a method belongs to that method alone[39m[90m                                                          [39m [90m0.12s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe sample study can be sent and asks nothing of other methods[39m[90m                                              [39m [90m4.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma complete study of each method can be sent[39m[90m                                                                [39m [90m19.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma method asks for its own boxes only[39m[90m                                                                       [39m [90m18.74s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe choices and numbers stay inside their range[39m[90m                                                             [39m [90m4.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma rate the scope does not use is locked and the solvent goes with dilution[39m[90m                                  [39m [90m3.84s[39m  
+  [32;1m✓[39;22m[90m [39m[90manother substrate is written only under lain lain[39m[90m                                                           [39m [90m7.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe fixed wording the slides give is stored where table 7 7 or the label reads it[39m[90m                           [39m [90m0.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe system works out each methods figures and stores them with their unit[39m[90m                                   [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe agricultural boxes are hidden not asked and not required[39m[90m                                                [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma study saved before set 8 opens with everything it held[39m[90m                                                    [39m [90m5.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma study older than fifteen years is still refused and the crop rule is gone[39m[90m                                 [39m [90m3.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtable 7 7 reads each method as slide 9 does[39m[90m                                                                 [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe columns and headings of table 7 7 for a pco product[39m[90m                                                     [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe wall and fogging studies give bab 8 their re entry sentences[39m[90m                                            [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe spraying guide reads the equipment the slides fix[39m[90m                                                       [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mwhere the slides give no sentence the gap note stays[39m[90m                                                        [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer reads the boxes of the method and none of the hidden ones[39m[90m                                       [39m [90m0.22s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\MenuModulLainTest[39m
+  [32;1m✓[39;22m[90m [39m[90man account that only acts keeps one menu[39m[90m                                                                    [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90man account with no observer role gets the read list as its working list[39m[90m                                     [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma position folds what it only reads[39m[90m                                                                         [39m [90m0.34s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\MesyuaratAliranTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma call needs only the call and starts the chain at the material[39m[90m                                             [39m [90m0.84s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole chain from the material to the folder[39m[90m                                                             [39m [90m2.82s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe calendar plans a slot and shows its call[39m[90m                                                                [39m [90m3.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe home counts each step for who acts and the map places every step[39m[90m                                        [39m [90m0.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe one who recorded the decisions does not confirm them but another account or another role does[39m[90m           [39m [90m2.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone reviewer account that switches role records as urus setia and confirms as the ketua[39m[90m                     [39m [90m2.50s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\MfaKodTest[39m
+  [32;1m✓[39;22m[90m [39m[90mcompany with mfa is asked for the code then signed in[39m[90m                                                       [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mofficer with mfa is asked for the code then signed in[39m[90m                                                       [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmfa off signs in directly[39m[90m                                                                                   [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma wrong password fails the normal way and sends no code[39m[90m                                                     [39m [90m0.44s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe code runs out after ten minutes[39m[90m                                                                         [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mfive wrong tries kill the code and a new one is asked after a minute[39m[90m                                        [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mresend waits a minute and the old code dies[39m[90m                                                                 [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe code is stored hashed and shown only where the mailer is log[39m[90m                                            [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe one click reviewer sign in is never asked for a code[39m[90m                                                    [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe code page without a waiting sign in goes back to the login page[39m[90m                                         [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma code page of the other portal sends her to her own[39m[90m                                                        [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma suspended account is refused before a code is sent[39m[90m                                                        [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90man account that signs in from the phone app goes back into the app[39m[90m                                          [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe code is six digits[39m[90m                                                                                      [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old admin demo sign in never lets an mfa account in without the code[39m[90m                                    [39m [90m0.19s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ModuleApplicationFlowTest[39m
+  [32;1m✓[39;22m[90m [39m[90mindustri can submit module application[39m[90m                                                                      [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mrequired fields are enforced from config[39m[90m                                                                    [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90munknown type returns 404[39m[90m                                                                                    [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mofficer can approve and letter is downloadable[39m[90m                                                              [39m [90m0.88s[39m  
+  [32;1m✓[39;22m[90m [39m[90mofficer without module permission cannot view inbox[39m[90m                                                         [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mindustri cannot view others application[39m[90m                                                                     [39m [90m0.24s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\ModuleDashboardTest[39m
+  [31;1m⨯[39;22m[90m [39m[90mmodule landing shows dashboard stats[39m[90m                                                                        [39m [90m0.69s[39m  
+  [32;1m✓[39;22m[90m [39m[90madmin module dashboard shows user counts[39m[90m                                                                    [39m [90m0.74s[39m  
+  [32;1m✓[39;22m[90m [39m[90mracun summary lists what waits on the officers role first[39m[90m                                                   [39m [90m0.61s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmobile module has no dashboard section[39m[90m                                                                      [39m [90m0.51s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\ModuleSkeletonTest[39m
+  [32;1m✓[39;22m[90m [39m[90msuper admin can open every module landing page[39m[90m                                                              [39m [90m1.84s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery card opens what its status says[39m[90m                                                                       [39m [90m0.52s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmodule without gate permission returns 403[39m[90m                                                                  [39m [90m0.52s[39m  
+  [32;1m✓[39;22m[90m [39m[90munknown module returns 404[39m[90m                                                                                  [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mindustri user is redirected from module pages[39m[90m                                                               [39m [90m0.42s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mlauncher shows phase groupings[39m[90m                                                                              [39m [90m0.94s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\MudahAlihAliranTest[39m
+  [31;1m⨯[39;22m[90m [39m[90mthe label is a soft copy for the public and comes with borang a for an officer[39m[90m                              [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma lapsed or cancelled product shows no label[39m[90m                                                                [39m [90m0.54s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma product screen opened from the scanner is logged once with its result[39m[90m                                     [39m [90m0.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scan report is read by the bkrpb officers and filters[39m[90m                                                   [39m [90m1.04s[39m  
+  [31;1m⨯[39;22m[90m [39m[90man enforcement officer has a card and anyone can confirm it[39m[90m                                                 [39m [90m0.37s[39m  
+  [31;1m⨯[39;22m[90m [39m[90man officer who does not raid is told the card is not theirs[39m[90m                                                 [39m [90m0.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe public reads approved prices only and no shop or officer is named[39m[90m                                       [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe price report groups by officer state premise kind and date[39m[90m                                              [39m [90m0.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma company reads its notices and what it owes in the app[39m[90m                                                     [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe survey list leads to its report for the officers who review it[39m[90m                                          [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery step of the phone app has a screen on the map[39m[90m                                                         [39m [90m0.49s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\MudahAlihLapanganTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma guest is sent to sign in and another account is told the screens are for officers[39m[90m                         [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90man officer sees their tasks and opens the form with the task filled in[39m[90m                                      [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma role without field work is told who does it[39m[90m                                                               [39m [90m0.32s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mthe raid form is stored once with its photos and signed paper and reaches the enforcement inbox[39m[90m             [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma sketch drawn on the phone travels with the raid form and is stored once[39m[90m                                   [39m [90m0.86s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe copy of the senarai bongkar is e mailed to the representative when the officer took an address[39m[90m          [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma price entry names the signed in officer and reaches the iservices inbox[39m[90m                                   [39m [90m0.65s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe statistics open for a guest and give totals only[39m[90m                                                        [39m [90m0.31s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\MudahAlihTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma guest opens every screen[39m[90m                                                                                  [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma no lrmp opens its product and an unknown one says not found[39m[90m                                               [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma lapsed or cancelled product says so[39m[90m                                                                       [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe arrow back stays inside the app[39m[90m                                                                         [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe search finds registered products by name number or ingredient[39m[90m                                           [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer pwa tab and card open the app[39m[90m                                                                   [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmenus follow who is signed in and no tab leads nowhere[39m[90m                                                      [39m [90m0.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90msigning in and out in the app uses the portals forms and stays in the app[39m[90m                                   [39m [90m0.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe one click rows of the feedback round sign in from the app[39m[90m                                               [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma company follows only its own applications[39m[90m                                                                 [39m [90m0.59s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach kind of application lands in its group[39m[90m                                                                 [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe application list says what to do when a group is empty and has a group for every row[39m[90m                    [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma complaint from the app reaches the officers list with its photos and position[39m[90m                             [39m [90m0.50s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe app refuses a fourth photo or a file that is not a picture[39m[90m                                              [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe status check needs the phone or email given with the complaint[39m[90m                                          [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mguessing at reference numbers is stopped on the form[39m[90m                                                        [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90man appointment is kept as a spec form and reaches the iservices inbox[39m[90m                                       [39m [90m0.71s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\MyTasksTest[39m
+  [31;1m⨯[39;22m[90m [39m[90mdashboard shows pending module applications for decider[39m[90m                                                     [39m [90m0.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90mnon decider does not see module queue row[39m[90m                                                                   [39m [90m0.53s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NamaLuarTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "a name the list has"[39m[90m                                        [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "any case"[39m[90m                                                   [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "any case in the list"[39m[90m                                       [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "spaces around the name and the list's"[39m[90m                      [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "a name the list lacks, as typed"[39m[90m                            [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "its case is kept as typed"[39m[90m                                  [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "several names, one lacking"[39m[90m                                 [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "two lacking, in the order typed"[39m[90m                            [39m [90m0.59s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "a name that holds a listed one is not that name"[39m[90m            [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "a place an older p c o draft described, commas and brackets[39m[90m…[39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "a part of a listed name is not that name"[39m[90m                   [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "empty parts are no names"[39m[90m                                   [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "an empty cell"[39m[90m                                              [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "no cell"[39m[90m                                                    [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma cell names what its list lacks with data set "an empty list lacks every name"[39m[90m                             [39m [90m0.26s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NamaPerosakTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a common name, then[39m[90m… [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "several pests, paire[39m[90m…[39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "no common name: the[39m[90m… [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a gap keeps each nam[39m[90m…[39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a name with no commo[39m[90m…[39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "several common names[39m[90m…[39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a scientific name th[39m[90m…[39m [90m0.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "counts that do not p[39m[90m…[39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "brackets with nothin[39m[90m…[39m [90m0.50s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a scientific name al[39m[90m…[39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a scientific name al[39m[90m…[39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a genus written with[39m[90m…[39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "a scientific name wi[39m[90m…[39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "markup typed in a na[39m[90m…[39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "markup typed in a na[39m[90m…[39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "spaces round a name[39m[90m… [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe scientific names of a reading are the runs the page sets in italics with data set "nothing"[39m[90m             [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe marks of a reading are single stars round the scientific names only[39m[90m                                     [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "one pest with its common name"[39m[90m                       [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "several, paired by place"[39m[90m                            [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "no common name: the scientific name alone"[39m[90m           [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "no common name at all (the cell was never filled)"[39m[90m   [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "a gap keeps each name's place"[39m[90m                       [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "several common names of one species stay as my pesti[39m[90m…[39m [90m0.17s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "a common name that is the scientific name is not sai[39m[90m…[39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "a common name typed in an older row with no pest cho[39m[90m…[39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "counts that do not pair: every common name stands be[39m[90m…[39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "spaces around the names go"[39m[90m                          [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "nothing chosen"[39m[90m                                      [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest reads with its common name first with data set "nothing at all"[39m[90m                                      [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "the same cell"[39m[90m                  [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "both empty"[39m[90m                     [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "scientific name alone, then wit[39m[90m…[39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "several pests"[39m[90m                  [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "one with a common name, one wit[39m[90m…[39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "a row already in the new shape"[39m[90m [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "another pest"[39m[90m                   [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "a pest dropped from the study"[39m[90m  [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old and the new shape of a pest cell name the same pests with data set "an empty cell is not a pest"[39m[90m    [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe studies give table 7 7 and the label the pest with its common names[39m[90m                                     [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest without a common name reads as its scientific name alone[39m[90m                                             [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma row of table 7 7 saved with the scientific names alone keeps what was typed in it[39m[90m                         [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer reads the pest with its common name and no column of the common name[39m[90m                            [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90man application sent with the scientific names alone reads table 7 7 with the common names for the officer[39m[90m   [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe summary of borang a reads table 7 7 with the common names for an application sent before[39m[90m                [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe columns that read as pests say so and the others do not[39m[90m                                                 [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officers study and table 7 7 say which cells are pests and the text stays plain[39m[90m                         [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe summary of borang a names the pest readings in its text for the page to italicise[39m[90m                       [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma spec forms record marks a scientific name and leaves a common name plain[39m[90m                                  [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmany long common names in the cell nobody sees do not stop a draft from saving[39m[90m                              [39m [90m1.05s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma spec forms record lists the pest with its common names and no column of the common name[39m[90m                   [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe common name a search column fills is the systems in every set and the cell does not say scientific name[39m[90m…[39m [90m0.37s[39m  
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\NavigasiTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery link a role is shown opens for that role[39m[90m                                                             [39m [90m60.98s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma page under a module the officer cannot open keeps only the tabs they can[39m[90m                                  [39m [90m0.59s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe module bar says what the module is for and groups its pages[39m[90m                                             [39m [90m0.38s[39m  
+  [33;1m-[39;22m[90m [39m[90ma card that opens a draft screen or another module stays off the sidebar[39m[90m [39m[33m→ No module card opens a draft scr[39m[90m…[39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer sidebar lists the modules a role may open with their pages grouped[39m[90m                              [39m [90m0.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe e lesen module gives way to a link to each e lesen module[39m[90m                                               [39m [90m1.07s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma penilai teknikal of unit toksikologi has i monitoring in the sidebar with the poisoning case reports only[39m[90m [39m [90m2.70s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NoLrmpTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe first label kuiri gives the next no lrmp and item 6 says how to print it[39m[90m                                [39m [90m2.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma later label kuiri keeps the number and item 6 is checked as any other[39m[90m                                     [39m [90m2.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe technical review and its kuiri give no number and no label is approved without one[39m[90m                      [39m [90m0.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma renewal ps or pk keeps its products number from the first save[39m[90m                                            [39m [90m4.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe approved product takes no lrmp a renewal keeps it and a rejected number is never reused[39m[90m                 [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe seeder fills only records past their first label kuiri and runs again safely[39m[90m                            [39m [90m0.35s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NomborJirpTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma new number puts the running number after a slash[39m[90m                                                          [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe migration rewrites the numbers already stored and only those[39m[90m                                            [39m [90m0.19s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NotifikasiBahanTidakPerluDaftarTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe page starts with no notice and the list has no entry for the substance[39m[90m                                  [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe notice reaches every active elesen officer and no one else[39m[90m                                              [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe notice carries the substance its cas and the company[39m[90m                                                    [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma substance without a cas number is sent and says so[39m[90m                                                        [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officers see it in the bell and in their notifications[39m[90m                                                  [39m [90m0.51s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company is told it was sent once and what happens next[39m[90m                                                  [39m [90m0.55s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma name or cas that is in the list is refused and nothing is sent[39m[90m                                            [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma blank name and a cas in the wrong shape are refused[39m[90m                                                       [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mit says so when no officer can be told[39m[90m                                                                      [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly a company account can send it[39m[90m                                                                          [39m [90m0.18s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NotifikasiDibacaTest[39m
+  [32;1m✓[39;22m[90m [39m[90msenarai menunjukkan belum dibaca dan tidak membacanya[39m[90m                                                       [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmembuka satu membaca yang itu sahaja dan terus ke skrinnya[39m[90m                                                  [39m [90m0.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90malamat luar kembali ke senarai dan notifikasi orang lain ditolak[39m[90m                                            [39m [90m0.27s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NotifikasiRcSuratTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe form pdf is the secretariats own form with each section in its wording[39m[90m                                  [39m [90m0.89s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe boxes are ticked only for the answers given[39m[90m                                                             [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe letter opens with the acknowledgement of receipt and then the response form[39m[90m                             [39m [90m2.12s[39m  
+  [32;1m✓[39;22m[90m [39m[90mstep six names the secretariats address the copy and the letter and goes once[39m[90m                               [39m [90m1.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90mwith no active ketua unit import the letter still goes and the officer is told no one was copied[39m[90m            [39m [90m0.39s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NotifyAturanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe fee follows the item amended and the rate of each further product is one setting[39m[90m                        [39m [90m0.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90mperkara 1 waits for its fee and a free item goes straight to doa[39m[90m                                            [39m [90m0.94s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma tukar hak milik of two products owes the first fee and one further rate[39m[90m                                   [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone active process per product while other products run together and name and address go in one[39m[90m             [39m [90m0.93s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe letter is a permission for a paid item and a notice that lembaga took note for a free one[39m[90m               [39m [90m1.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma change of legal entity is rejected with the recommendation and the link to perubahan sumber[39m[90m               [39m [90m0.91s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer loop assign evaluate return and decide with separate accounts and with one reviewer account[39m[90m     [39m [90m1.35s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\NotifyExpansionTest[39m
+  [32;1m✓[39;22m[90m [39m[90mmodule application submission notifies deciding officers[39m[90m                                                    [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mannouncement targets industri audience only[39m[90m                                                                 [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90mannouncement requires settings permission[39m[90m                                                                   [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mofficer notifications page shows unread without reading them[39m[90m                                                [39m [90m0.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe bell lists the latest notifications and reads them in both portals[39m[90m                                      [39m [90m0.39s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PapanKetuaKosongTest[39m
+  [32;1m✓[39;22m[90m [39m[90meach head is told what is empty[39m[90m                                                                             [39m [90m0.20s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PapanLabelTest[39m
+  [32;1m✓[39;22m[90m [39m[90munit label opens its own page with the five matters and the five sub modules[39m[90m                                [39m [90m1.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma month chosen counts only that month and a bad month falls back to this one[39m[90m                                [39m [90m1.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe page lists what waits for the officer in unit label only[39m[90m                                                [39m [90m1.17s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PaparanBinaTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma company downloads its own inspection report and notice and no other[39m[90m                                       [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe system guide is for officers only[39m[90m                                                                       [39m [90m0.36s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PaparanBinaTugasTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma stage has one colour that says who it waits on[39m[90m                                                            [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma kuiri reads as waiting on the company not as doa checking[39m[90m                                                 [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer list and the company list draw a stage in the same class[39m[90m                                        [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company dashboard counts only what waits on the company[39m[90m                                                 [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma draft with its application fee unpaid says pay the fee[39m[90m                                                    [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma company with nothing waiting has an empty list[39m[90m                                                            [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma form status has the colour of whose turn it is[39m[90m                                                            [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe forms inbox counts each tab and says whose turn and since when[39m[90m                                          [39m [90m0.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe forms inbox sorts by how long a form has waited[39m[90m                                                         [39m [90m0.38s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PascaPendaftaranTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery demo company gets one registered product[39m[90m                                                              [39m [90m5.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma ps or pk made from the demo record passes todays rules[39m[90m                                                    [39m [90m4.64s[39m  
+  [32;1m✓[39;22m[90m [39m[90man older demo record is repaired when the seeder runs again[39m[90m                                                 [39m [90m5.20s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma ps or pk made from a komoditi record passes todays rules[39m[90m                                                  [39m [90m6.90s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma demo record with an incomplete bab 4 gets it made again[39m[90m                                                   [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe applicant is told of a change of stage[39m[90m                                                                  [39m [90m0.25s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PasswordPolicyTest[39m
+  [32;1m✓[39;22m[90m [39m[90muser creation rejects password below 12 chars[39m[90m                                                               [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90muser creation rejects password without symbols[39m[90m                                                              [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90muser creation accepts compliant password[39m[90m                                                                    [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90mofficer password change enforces policy[39m[90m                                                                     [39m [90m0.33s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PcoKawasanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe pco area is the picker the household study has in borang a and in e variasi[39m[90m                             [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90misi data contoh fills a name of the list so no area waits for verification[39m[90m                                  [39m [90m2.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma listed area is kept as chosen an older typed one as typed and table 7 7 takes either[39m[90m                     [39m [90m12.06s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PegawaiIklanAliranTest[39m
+  [32;1m✓[39;22m[90m [39m[90mpegawai iklan holds every urus setia step and nothing else of the other modules[39m[90m                             [39m [90m0.61s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole loop on separate accounts with pegawai iklan acting again on the second round[39m[90m                     [39m [90m8.62s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone reviewer account plays the company and pegawai iklan in turn and acts again on the second round[39m[90m         [39m [90m5.76s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe map marks the urus setia lanes as the roles own[39m[90m                                                         [39m [90m0.85s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma fresh database gives pegawai iklan an application at each urus setia step and finished ones for every tab[39m[90m [39m [90m1.65s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PegawaiIklanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mpegawai iklan signs in in one click and reviews the e iklan forms[39m[90m                                           [39m [90m1.47s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PegawaiPemantauTest[39m
+  [32;1m✓[39;22m[90m [39m[90munit residu files the mrl forms and the other technical units do not[39m[90m                                        [39m [90m0.73s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit residu has i monitoring in the sidebar from either login button[39m[90m                                        [39m [90m0.98s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe import officer is not given the prm while s751 is open[39m[90m                                                  [39m [90m0.50s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit residu s row names i monitoring and not e import in its own section[39m[90m                                    [39m [90m1.58s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PelanLakarKanvasTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe spec marks the pelan lakar fields as drawn on a canvas[39m[90m                                                  [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma png drawn on the canvas is stored as the pelan lakar and opened like any upload[39m[90m                           [39m [90m1.03s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma sketch photographed on paper is still taken and a drawing is optional[39m[90m                                     [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe drawing is checked as an upload is[39m[90m                                                                      [39m [90m0.61s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma viewer who may not fill the form cannot send a drawing[39m[90m                                                    [39m [90m1.05s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemantauanKesMrlTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe system pulls the results once and each case carries its mygap status[39m[90m                                    [39m [90m0.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly unit residu pulls the results[39m[90m                                                                          [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole case runs from the notification through i surveillance to the closing[39m[90m                             [39m [90m1.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone reviewer account walks the case by switching position[39m[90m                                                   [39m [90m0.90s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma case notified before the new flow is handed to i surveillance by unit residu[39m[90m                              [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit siasatan opens every case whether or not it was channelled[39m[90m                                             [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtwo reminders go to unit penyiasatan and the second closes the case[39m[90m                                         [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe home page lists each officers cases[39m[90m                                                                     [39m [90m0.69s[39m  
+  [32;1m✓[39;22m[90m [39m[90man approved foreign notification is closed and unit residu may channel it[39m[90m                                   [39m [90m0.50s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe case form has a sample fill for every field[39m[90m                                                             [39m [90m0.27s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemantauanLaporanMesyuaratTest[39m
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi reads the slides and makes them and the heads are told[39m[90m                                     [39m [90m0.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma states quarters add up and its centres count once[39m[90m                                                         [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90munit toksikologi takes a half of the year beside the whole year[39m[90m                                             [39m [90m1.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma half with no report says so and makes no slides[39m[90m                                                           [39m [90m0.78s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe poisoning and mrl reports fall in a half by their own dates[39m[90m                                             [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma year with no report says so and cannot be made[39m[90m                                                            [39m [90m0.33s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly the units that make the report are shown it[39m[90m                                                            [39m [90m0.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma report made since the last slides is a task on the home page[39m[90m                                              [39m [90m0.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe pages stand at their step on the map[39m[90m                                                                    [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90me info shows a confirmed case in general terms only[39m[90m                                                         [39m [90m0.24s[39m  
+  [32;1m✓[39;22m[90m [39m[90me info lists the newest case first and carries what the map and filters need[39m[90m                                [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90me info shows an approved recycling report in full and nothing unapproved[39m[90m                                    [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma position is read from the text a form keeps[39m[90m                                                               [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe recycling slides sum up meetings and courses for the nation and each state[39m[90m                              [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma year without meetings or courses shows zeros and no empty lists[39m[90m                                           [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma report sent before the course rows counts no course even with talks and campaigns in it[39m[90m                   [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe recycling slides download as a powerpoint file with one slide to a section[39m[90m                              [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe other meeting reports download as powerpoint too and a report that is not yours does not[39m[90m                [39m [90m0.55s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma year with no report has no powerpoint file[39m[90m                                                                [39m [90m0.56s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe page offers the powerpoint file beside the pdf[39m[90m                                                          [39m [90m0.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma long table goes on to another slide and odd characters do not break the file[39m[90m                              [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe demo seeder is safe to run twice[39m[90m                                                                        [39m [90m0.30s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemantauanPrmKetuaSeksyenTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe unit gives no period the ketua seksyen sets it and changes the team without returning the task[39m[90m          [39m [90m0.69s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe unit ticks the criteria and a product must meet every one it ticked[39m[90m                                     [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma returned task shows the unit why and the second round is decided again[39m[90m                                    [39m [90m0.93s[39m  
+  [32;1m✓[39;22m[90m [39m[90mtwo ketua seksyen certify the report one after the other and a return is certified again[39m[90m                    [39m [90m2.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma tidak patuh result confirmed by both goes to the meeting[39m[90m                                                  [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole loop with one reviewer account that switches role[39m[90m                                                 [39m [90m2.11s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemantauanPrmKetuaUnitImportTest[39m
+  [32;1m✓[39;22m[90m [39m[90mketua unit import has i monitoring in the sidebar with the prm card and every link opens[39m[90m                    [39m [90m1.07s[39m  
+  [32;1m✓[39;22m[90m [39m[90mketua unit import reads a prm record and its report and cannot act on either[39m[90m                                [39m [90m1.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90mketua unit import is told when a task is given and when its result is certified and not in between[39m[90m          [39m [90m0.60s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemantauanPrmSenaraiPasukanTest[39m
+  [32;1m✓[39;22m[90m [39m[90munit pemantauan ticks some of the screened products and only those go on[39m[90m                                    [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ticked products are removed together only with a reason[39m[90m                                                 [39m [90m5.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly the unit has the list and may tick add or swap[39m[90m                                                         [39m [90m1.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma product the system did not pick is added and one is swapped for another[39m[90m                                   [39m [90m0.85s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma task may name several kinds of monitoring and an old single answer still reads[39m[90m                            [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma list of names typed in a box is read apart[39m[90m                                                                [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe form filled by hand takes several ticks too[39m[90m                                                             [39m [90m0.50s[39m  
+  [32;1m✓[39;22m[90m [39m[90mketua bahagian changes the proposed team and the new lead gets the task[39m[90m                                     [39m [90m1.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcertifying with no change keeps the team and says nothing of a change[39m[90m                                       [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mketua bahagian rejects the task so it does not go on[39m[90m                                                        [39m [90m1.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe plan takes the uploaded borang pelan perancangan[39m[90m                                                        [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma plan may be the form alone[39m[90m                                                                                [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe round trip with separate accounts from the list to the plan and a second round[39m[90m                          [39m [90m2.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe round trip with one reviewer account that switches role[39m[90m                                                 [39m [90m2.06s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemantauanPrmTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe system screens products once and unit pemantauan may start it[39m[90m                                           [39m [90m0.56s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma product goes from the list to a certified task to a plan[39m[90m                                                  [39m [90m0.59s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma certified report closes the prm or raises the product to the meeting[39m[90m                                      [39m [90m1.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma task made by hand is still reviewed the old way[39m[90m                                                           [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe home page lists what waits on each officer[39m[90m                                                              [39m [90m0.67s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ketua seksyen of penilaian teknikal may certify a report[39m[90m                                                [39m [90m0.16s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PembatalanSumberTest[39m
+  [32;1m✓[39;22m[90m [39m[90monly the registration officers open a cancellation and only from the four sources[39m[90m                           [39m [90m0.83s[39m  
+  [32;1m✓[39;22m[90m [39m[90mnon compliance goes through two rounds of the lembaga with the show cause between them[39m[90m                      [39m [90m2.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe lembaga may stop at its order and the registration stays[39m[90m                                                [39m [90m0.89s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma voluntary request and a ban go straight to the lembaga with no show cause[39m[90m                                 [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma banned product keeps its registration for 12 months and then import and renewal stop[39m[90m                      [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole non compliance loop by one reviewer account that changes role including the second round[39m[90m          [39m [90m1.55s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemeriksaanAksesTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma role without the permission gets 403 on every inspection write[39m[90m                                            [39m [90m3.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe pegawai pemeriksaan schedules starts and cancels their own inspection and each status change is logged[39m[90m  [39m [90m1.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach step is saved as the officer moves on and a reload returns to it[39m[90m                                       [39m [90m0.79s[39m  
+  [32;1m✓[39;22m[90m [39m[90man inspection closes only when every item is answered and not applicable counts[39m[90m                             [39m [90m1.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe case file keeps its one rule and a status change is one audit entry[39m[90m                                     [39m [90m1.72s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemeriksaanKosongkanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe draft of the wizard goes and the inspection stays in progress[39m[90m                                           [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mit is refused to a role without the permission and once the inspection is not in progress[39m[90m                   [39m [90m1.08s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PemilihSenaraiTest[39m
+  [32;1m✓[39;22m[90m [39m[90meach mypesticide name is read once as a species with its common names[39m[90m                                       [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma long list of common names keeps only the whole names that fit the column[39m[90m                                  [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe seeder adds the list keeps every id and what doa wrote and changes nothing when run again[39m[90m               [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe pickers get every pest with its category and every crop and area with its kind[39m[90m                          [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mborang a saringan and e variasi are given the same lists[39m[90m                                                    [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mbab 4 offers the crops and no area and every crop the malaysia lock names is in the list[39m[90m                    [39m [90m0.15s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe english main crops lock the study country to malaysia by exact name[39m[90m                                     [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma pest the list lacks is never added by typing and the picker links to the pest screening[39m[90m                   [39m [90m0.23s[39m  
+  [32;1m✓[39;22m[90m [39m[90mdata rujukan offers mypesticides categories for a pest[39m[90m                                                      [39m [90m0.26s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PendaftaranKelasTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe fee list the label colours and e perawis name the classes the same way[39m[90m                                  [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe class unit toksikologi sets reads as the fee list names it[39m[90m                                              [39m [90m0.34s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma decision saved as kelas 1a or 1b reads kelas ia or kelas ib[39m[90m                                               [39m [90m0.43s[39m  
+  [32;1m✓[39;22m[90m [39m[90man e perawis application saved with kelas 1a or 1b reads kelas ia or kelas ib[39m[90m                               [39m [90m0.27s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PendaftaranSemulaTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe window opens 12 months before the registration ends and closes 6 months before[39m[90m                          [39m [90m0.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company is reminded on its home from a year before and not while a renewal is on its way[39m[90m                [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90man approved registration shows where the window stands and the two ways on[39m[90m                                  [39m [90m0.63s[39m  
+  [32;1m✓[39;22m[90m [39m[90mborang a asks the self declaration and the label answer of a renewal only[39m[90m                                  [39m [90m10.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma renewal outside the window is taken with a warning that names the dates[39m[90m                                   [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe label charge is added once to the second invoice of a renewal whose label changes[39m[90m                       [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma query still open with a unit holds the label charge back[39m[90m                                                  [39m [90m0.26s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PendakwaanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe ketua unit pendakwaan reviews the file with the checklist and a kuiri goes back to the io and the tpr a[39m[90m…[39m [90m3.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe filter opens on the tprs answer and nfa skips the court and goes to the disposal documents which the ke[39m[90m…[39m [90m2.17s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe registration is one form with the link to e kehakiman and the system makes no summons[39m[90m                   [39m [90m1.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma summons the system made before stays readable[39m[90m                                                             [39m [90m1.48s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ketua unit picks a po from e warta with the workload and the pengarah confirms and the letter is made[39m[90m   [39m [90m3.10s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe court results repeat for every date the disposal goes to the io then the store headquarters uploads the[39m[90m…[39m [90m3.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe po letter follows does template with the mentions date time and place[39m[90m                                   [39m [90m1.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe yearly court report has does thirteen columns and only who prosecutes reads it[39m[90m                          [39m [90m2.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe tpr account opens a file only once it has the certificate and only the one its paper named[39m[90m              [39m [90m1.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe map shows the new steps of p4 and p5 in order and every one has a screen[39m[90m                                [39m [90m1.07s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole loop by one reviewer account switching role including the kuiri and the second round[39m[90m              [39m [90m2.68s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PengesahanLabelTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe penilai label proposes a kuiri to the ku and the company hears nothing yet[39m[90m                              [39m [90m1.41s[39m  
+  [32;1m✓[39;22m[90m [39m[90mwhile the proposal waits the penilai label only reads[39m[90m                                                       [39m [90m2.00s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ku sends the kuiri to the company and the first one gives no lrmp[39m[90m                                       [39m [90m1.81s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ku returns the proposal with a comment the penilai label reads[39m[90m                                          [39m [90m2.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ku confirms the approval and the application goes on as before[39m[90m                                          [39m [90m1.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe super admin may act as the ku and no one else may[39m[90m                                                       [39m [90m1.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe ku finds the proposals newest first in the inbox and on papan ketua[39m[90m                                     [39m [90m1.83s[39m  
+  [32;1m✓[39;22m[90m [39m[90man application already at penilaian label keeps working[39m[90m                                                     [39m [90m1.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe demo record waits for the ku and the seeder runs again safely[39m[90m                                           [39m [90m1.01s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PepijatSenaraiTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe companies list carries each companys own status[39m[90m                                                         [39m [90m0.35s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PerkilanganAktivitiTest[39m
+  [32;1m✓[39;22m[90m [39m[90mperkilangan is a category that opens no bab 7 study and does not ask for 7 7 or 7 8[39m[90m                         [39m [90m6.61s[39m  
+  [32;1m✓[39;22m[90m [39m[90mperkara 12 takes more than one activity and each condition reads the list[39m[90m                                  [39m [90m10.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma draft that holds perkara 12 as one choice reads as one tick[39m[90m                                               [39m [90m0.33s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PertimbanganSemulaTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma rejected application offers the company the right to ask with its deadline[39m[90m                                [39m [90m1.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma scanned pdf among the documents is kept with a warning[39m[90m                                                    [39m [90m0.88s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole round from the request to an approval and the fee[39m[90m                                                 [39m [90m2.95s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma second rejection is final and cannot be asked again[39m[90m                                                       [39m [90m1.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe 14 days end with the 14th day[39m[90m                                                                           [39m [90m1.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90monly a rejection by the lembaga can be reconsidered and only by its own company[39m[90m                             [39m [90m1.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe loop walked by one reviewer account switching role[39m[90m                                                      [39m [90m4.16s[39m  
+'command' is not recognized as an internal or external command,
+operable program or batch file.
+'command' is not recognized as an internal or external command,
+operable program or batch file.
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\PetaAliranTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe map needs a login and lists every module with screens per step[39m[90m                                          [39m [90m1.15s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma step carries the time limit the spec gives it and an open question asks for the rest[39m[90m                      [39m [90m1.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe map lists the links between processes and every link says where it comes from[39m[90m                           [39m [90m0.99s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery module of the map carries its phase from the module registry[39m[90m                                          [39m [90m0.97s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe full map marks the processes that have a step for the reader[39m[90m                                            [39m [90m1.76s[39m  
+  [32;1m✓[39;22m[90m [39m[90man application page is placed at its stage[39m[90m                                                                  [39m [90m1.01s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma draft waiting for its application fee stands at step 5 until it is paid[39m[90m                                   [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma spec form record moves along its process by status[39m[90m                                                        [39m [90m0.38s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma location reads as words for a feedback brief[39m[90m                                                              [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe full map gaps follow from the links and name their questions[39m[90m                                            [39m [90m0.81s[39m  
+  [32;1m✓[39;22m[90m [39m[90me variasi p3 names the e label type and its branch to the label steps of p4[39m[90m                                 [39m [90m0.80s[39m  
+  [33;1m-[39;22m[90m [39m[90mthe full map circles hold every link once and no line crosses[39m[90m [39m[33m→ node is not installed[39m[90m                       [39m [90m0.37s[39m  
+  [33;1m-[39;22m[90m [39m[90mevery process is drawn with its steps and every hand over drops from its step[39m[90m [39m[33m→ node is not installed[39m[90m       [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery reference in a step names where it came from[39m[90m                                                          [39m [90m0.34s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PetaBorangTest[39m
+  [32;1m✓[39;22m[90m [39m[90ma peta sits on a text answer and names only answers of its own form[39m[90m                                         [39m [90m0.69s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma column of a row list takes true on a text cell only[39m[90m                                                       [39m [90m0.53s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe location answers outside imonitoring ask for the map[39m[90m                                                    [39m [90m0.28s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe page is given the peta of each field[39m[90m                                                                    [39m [90m0.19s[39m  
+  [32;1m✓[39;22m[90m [39m[90mwhat a pick writes is kept as it is typed[39m[90m                                                                   [39m [90m0.38s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PetiTugasanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe home sends the peti in the contract shape and my tasks keeps only its own keys[39m[90m                          [39m [90m0.90s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe total is the old lists total less the read only notices for every kind of reader[39m[90m                        [39m [90m2.40s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma technical part moves between the evaluator and the ketua unit including the second round[39m[90m                  [39m [90m3.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma read only notice moves to pantau[39m[90m                                                                          [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90man account that only observes gets no rows[39m[90m                                                                  [39m [90m0.80s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe presenter runs a fixed number of queries[39m[90m                                                                [39m [90m0.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmore than 500 rows are cut to 500 and still counted[39m[90m                                                         [39m [90m0.76s[39m  
+  [32;1m✓[39;22m[90m [39m[90mlate rows come first and a record twice with the same task is one row[39m[90m                                       [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery task text has its english line[39m[90m                                                                        [39m [90m0.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthree parts of one record with the same task stay three rows[39m[90m                                                [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma technical row of an application without form data opens the application[39m[90m                                   [39m [90m1.07s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma broken list falls back to one row and the rest still shows[39m[90m                                                [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery chain step has its task type and words[39m[90m                                                                [39m [90m0.26s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\PortalSmokeTest[39m
+  [31;1m⨯[39;22m[90m [39m[90mofficer pages render[39m[90m                                                                                        [39m [90m0.16s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mindustri pages render[39m[90m                                                                                       [39m [90m0.17s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mpublic pages render[39m[90m                                                                                         [39m [90m0.22s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ProdukRekodTest[39m
+  [32;1m✓[39;22m[90m [39m[90man officer reads a product with what the old register holds[39m[90m                                                 [39m [90m0.36s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\ProfilEjenTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe owner sees the agents and an agent sees her companies[39m[90m                                                   [39m [90m0.28s[39m  
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\PublicDirectoryTest[39m
+  [32;1m✓[39;22m[90m [39m[90mdirectory lists active licences only[39m[90m                                                                        [39m [90m0.13s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mdirectory premis tab renders[39m[90m                                                                                [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mwarta lists gazetted ingredients only[39m[90m                                                                       [39m [90m0.20s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mpublic nav links are live[39m[90m                                                                                   [39m [90m0.16s[39m  
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\PublicSearchTest[39m
+  [32;1m✓[39;22m[90m [39m[90mhome page loads[39m[90m                                                                                             [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mproduct search loads[39m[90m                                                                                        [39m [90m0.17s[39m  
+  [32;1m✓[39;22m[90m [39m[90mcalculator loads[39m[90m                                                                                            [39m [90m0.18s[39m  
+  [33;1m-[39;22m[90m [39m[90mactive product is searchable[39m[90m [39m[33m→ No active products seeded[39m[90m                                                    [39m [90m0.14s[39m  
+  [33;1m-[39;22m[90m [39m[90minactive product detail returns 404[39m[90m [39m[33m→ No pending products[39m[90m                                                   [39m [90m0.13s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PustakaSeniBinaTest[39m
+  [32;1m✓[39;22m[90m [39m[90monly a super admin opens the library[39m[90m                                                                        [39m [90m0.48s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe library reads the seven d09 systems and every e lesen point[39m[90m                                             [39m [90m0.24s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\PwaTest[39m
+  [32;1m✓[39;22m[90m [39m[90mmanifest is served and valid[39m[90m                                                                                [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90moffline fallback page renders[39m[90m                                                                               [39m [90m0.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mlayouts reference manifest and register service worker[39m[90m                                                      [39m [90m0.27s[39m  
+  [32;1m✓[39;22m[90m [39m[90mmobile module page shows pwa submodule[39m[90m                                                                      [39m [90m0.42s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\RacunPembatalanTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe company asks to cancel from its approved application[39m[90m                                                    [39m [90m1.05s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe whole loop from the request to the cancelled product and e iklan told[39m[90m                                   [39m [90m2.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma kuiri goes back to the company and the second round reaches the officer again[39m[90m                             [39m [90m0.84s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma rejection by the lembaga keeps the registration[39m[90m                                                           [39m [90m0.79s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma site without the e iklan role still cancels the product[39m[90m                                                   [39m [90m0.68s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe loop walked by one reviewer account switching role[39m[90m                                                      [39m [90m0.97s[39m  
