@@ -1,0 +1,23 @@
+== 8. AC7 diff half: backend / routes / database / views ==
+backend paths in 64c153fa..5fb318e5:
+0
+blade files:
+0
+
+== 9. app.css is a pure append over the base ==
+base lines 8456 | head lines 8507
+first 8456 lines byte-identical: False
+bytes added after base: 3109
+
+== 10. nav model unchanged: config/mylrmp-modules.php ==
+ config/mylrmp-modules.php | 46 ++++++++++++++++++++++++----------------------
+ 1 file changed, 24 insertions(+), 22 deletions(-)
+64c153fa sha256 c78a0c60d9045ec2 | labels 0 | url 0 | can 41 | external 5
+5fb318e5 sha256 d2bdf0cfc7fbeed2 | labels 0 | url 0 | can 41 | external 5
+
+== 11. one primary KPI card ==
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+    d=json.load(open('company-measure.json',encoding='utf-8'))
+                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'company-measure.json'

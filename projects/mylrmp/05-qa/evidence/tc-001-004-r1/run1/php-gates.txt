@@ -1,0 +1,61 @@
+### php artisan test --filter=Navigasi
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\NavigasiTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery link a role is shown opens for that role[39m[90m                                                             [39m [90m40.81s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma page under a module the officer cannot open keeps only the tabs they can[39m[90m                                  [39m [90m0.31s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe module bar says what the module is for and groups its pages[39m[90m                                             [39m [90m0.24s[39m  
+  [33;1m-[39;22m[90m [39m[90ma card that opens a draft screen or another module stays off the sidebar[39m[90m [39m[33m→ No module card opens a draft scr[39m[90m…[39m [90m0.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer sidebar lists the modules a role may open with their pages grouped[39m[90m                              [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe e lesen module gives way to a link to each e lesen module[39m[90m                                               [39m [90m0.69s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma penilai teknikal of unit toksikologi has i monitoring in the sidebar with the poisoning case reports only[39m[90m [39m [90m1.51s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m6 passed[39;22m[90m (138 assertions)[39m
+  [90mDuration:[39m [39m45.67s[39m
+
+wall=48s
+
+### php artisan test --filter=EjenSyarikatTest
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\EjenSyarikatTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe owner adds an agent and the agent sends borang a for the company[39m[90m                                        [39m [90m5.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90man agent of two companies picks one and keeps the other when removed from one[39m[90m                               [39m [90m0.97s[39m  
+  [32;1m✓[39;22m[90m [39m[90man agent signs up asks for a company by ssm and its owner decides[39m[90m                                           [39m [90m1.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe sender follows who is signed in[39m[90m                                                                         [39m [90m1.83s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe agent page is for owners and asks for the letter[39m[90m                                                        [39m [90m0.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma new company sees what to do next including agents[39m[90m                                                         [39m [90m0.39s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company link backfill is safe to run again[39m[90m                                                              [39m [90m0.23s[39m  
+
+  [90mTests:[39m    [32;1m7 passed[39;22m[90m (465 assertions)[39m
+  [90mDuration:[39m [39m11.79s[39m
+
+wall=13s
+
+### php artisan test --filter=BingkaiTugasTest
+'command' is not recognized as an internal or external command,
+operable program or batch file.
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\BingkaiTugasTest[39m
+  [33;1m-[39;22m[90m [39m[90mevery part draws as designed[39m[90m [39m[33m→ node is not installed[39m[90m                                                        [39m [90m0.72s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe stylesheet ends with one empty anchor per screen in order[39m[90m                                               [39m [90m0.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery word the parts write has an english line[39m[90m                                                              [39m [90m0.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach part says how to use it and keeps its looks in the stylesheet[39m[90m                                          [39m [90m0.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old rail and the form dialog keep working for their users[39m[90m                                               [39m [90m0.17s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (49 assertions)[39m
+  [90mDuration:[39m [39m2.47s[39m
+
+wall=4s
+
+### php artisan test tests/Feature/AgihanTeknikalTest.php
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\AgihanTeknikalTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe system gives each unit to the evaluator with the fewest open parts and the oldest last assignment on a[39m[90m… [39m [90m3.95s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma unit with no evaluator waits for its ketua unit and an older application stays open to every evaluator[39m[90m    [39m [90m0.86s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery role takes its turn in both rounds with separate accounts[39m[90m                                             [39m [90m7.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone reviewer account that switches role takes the part from the demo account and walks the loop[39m[90m             [39m [90m6.32s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe super admin works on any part and a part taken over stays with the evaluators while a stage moved by ha[39m[90m…[39m [90m0.63s[39m  
+
+  [90mTests:[39m    [32;1m5 passed[39;22m[90m (224 assertions)[39m
+  [90mDuration:[39m [39m19.61s[39m
+
+wall=21s

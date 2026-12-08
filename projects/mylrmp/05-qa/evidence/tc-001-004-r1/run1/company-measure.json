@@ -1,0 +1,1742 @@
+{
+ "1440": {
+  "innerWidth": 1440,
+  "clientW": 1440,
+  "scrollW": 1440,
+  "bodyScrollW": 1440,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "269.5px 269.5px 269.5px 269.5px",
+  "trackCount": 4,
+  "rowW": 1126,
+  "rowH": 170.75,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 269.5,
+    "h": 170.75,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 269.5,
+    "h": 170.75,
+    "left": 563.5,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 269.5,
+    "h": 170.75,
+    "left": 849,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 269.5,
+    "h": 170.75,
+    "left": 1134.5,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 681.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 600,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 71.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "1241": {
+  "innerWidth": 1241,
+  "clientW": 1241,
+  "scrollW": 1241,
+  "bodyScrollW": 1241,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "219.75px 219.75px 219.75px 219.75px",
+  "trackCount": 4,
+  "rowW": 927,
+  "rowH": 191,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 219.75,
+    "h": 191,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 219.75,
+    "h": 191,
+    "left": 513.75,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 219.75,
+    "h": 191,
+    "left": 749.5,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 219.75,
+    "h": 191,
+    "left": 985.25,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 501.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 501.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "1240": {
+  "innerWidth": 1240,
+  "clientW": 1240,
+  "scrollW": 1240,
+  "bodyScrollW": 1240,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "455px 455px",
+  "trackCount": 2,
+  "rowW": 926,
+  "rowH": 314.5,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 455,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 455,
+    "h": 149.25,
+    "left": 749,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 455,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 455,
+    "h": 149.25,
+    "left": 749,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 500.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 500.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "1200": {
+  "innerWidth": 1200,
+  "clientW": 1200,
+  "scrollW": 1200,
+  "bodyScrollW": 1200,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "435px 435px",
+  "trackCount": 2,
+  "rowW": 886,
+  "rowH": 314.5,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 435,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 435,
+    "h": 149.25,
+    "left": 729,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 435,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 435,
+    "h": 149.25,
+    "left": 729,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 460.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 460.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "1150": {
+  "innerWidth": 1150,
+  "clientW": 1150,
+  "scrollW": 1150,
+  "bodyScrollW": 1150,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "410px 410px",
+  "trackCount": 2,
+  "rowW": 836,
+  "rowH": 314.5,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 410,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 410,
+    "h": 149.25,
+    "left": 704,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 410,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 410,
+    "h": 149.25,
+    "left": 704,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 410.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 410.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "1101": {
+  "innerWidth": 1101,
+  "clientW": 1101,
+  "scrollW": 1101,
+  "bodyScrollW": 1101,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "385.5px 385.5px",
+  "trackCount": 2,
+  "rowW": 787,
+  "rowH": 314.5,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 385.5,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 385.5,
+    "h": 149.25,
+    "left": 679.5,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 385.5,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 385.5,
+    "h": 149.25,
+    "left": 679.5,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 361.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 361.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "1100": {
+  "innerWidth": 1100,
+  "clientW": 1100,
+  "scrollW": 1100,
+  "bodyScrollW": 1100,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "385px 385px",
+  "trackCount": 2,
+  "rowW": 786,
+  "rowH": 314.5,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 385,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 385,
+    "h": 149.25,
+    "left": 679,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 385,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 385,
+    "h": 149.25,
+    "left": 679,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 360.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 360.89,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "960": {
+  "innerWidth": 960,
+  "clientW": 960,
+  "scrollW": 960,
+  "bodyScrollW": 960,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "315px 315px",
+  "trackCount": 2,
+  "rowW": 646,
+  "rowH": 336,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 315,
+    "h": 170.75,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 315,
+    "h": 170.75,
+    "left": 609,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 315,
+    "h": 149.25,
+    "left": 278,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 315,
+    "h": 149.25,
+    "left": 609,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "959": {
+  "innerWidth": 959,
+  "clientW": 959,
+  "scrollW": 959,
+  "bodyScrollW": 959,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "455.5px 455.5px",
+  "trackCount": 2,
+  "rowW": 927,
+  "rowH": 314.5,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 455.5,
+    "h": 149.25,
+    "left": 16,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 455.5,
+    "h": 149.25,
+    "left": 487.5,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 455.5,
+    "h": 149.25,
+    "left": 16,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 455.5,
+    "h": 149.25,
+    "left": 487.5,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "768": {
+  "innerWidth": 768,
+  "clientW": 768,
+  "scrollW": 768,
+  "bodyScrollW": 768,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "360px 360px",
+  "trackCount": 2,
+  "rowW": 736,
+  "rowH": 336,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 360,
+    "h": 170.75,
+    "left": 16,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 360,
+    "h": 170.75,
+    "left": 392,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 360,
+    "h": 149.25,
+    "left": 16,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 360,
+    "h": 149.25,
+    "left": 392,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 58,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 156.23,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 38,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "480": {
+  "innerWidth": 480,
+  "clientW": 480,
+  "scrollW": 480,
+  "bodyScrollW": 480,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "216px 216px",
+  "trackCount": 2,
+  "rowW": 448,
+  "rowH": 308.25,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 216,
+    "h": 167,
+    "left": 16,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 52,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 216,
+    "h": 167,
+    "left": 248,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 52,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 216,
+    "h": 125.25,
+    "left": 16,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 52,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 216,
+    "h": 125.25,
+    "left": 248,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 52,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 44,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 44,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ },
+ "390": {
+  "innerWidth": 390,
+  "clientW": 390,
+  "scrollW": 390,
+  "bodyScrollW": 390,
+  "hScroll": false,
+  "gridDisplay": "grid",
+  "gridGap": "16px",
+  "tracks": "171px 171px",
+  "trackCount": 2,
+  "rowW": 358,
+  "rowH": 328.5,
+  "cards": [
+   {
+    "cls": "kpi",
+    "w": 171,
+    "h": 167,
+    "left": 16,
+    "lblH": 37.5,
+    "lblLines": 2,
+    "lblText": "Jumlah Permohonan",
+    "valOffset": 68.5,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-blue kpi-utama",
+    "w": 171,
+    "h": 167,
+    "left": 203,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Dalam Proses",
+    "valOffset": 52,
+    "valFs": "16px",
+    "borderTop": "3px rgb(79, 70, 229)",
+    "hasFoot": true
+   },
+   {
+    "cls": "kpi accent-brand",
+    "w": 171,
+    "h": 145.5,
+    "left": 16,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Diluluskan",
+    "valOffset": 52,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": false
+   },
+   {
+    "cls": "kpi accent-red",
+    "w": 171,
+    "h": 145.5,
+    "left": 203,
+    "lblH": 21,
+    "lblLines": 1,
+    "lblText": "Ditolak",
+    "valOffset": 52,
+    "valFs": "16px",
+    "borderTop": "3px rgba(0, 0, 0, 0)",
+    "hasFoot": true
+   }
+  ],
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 44,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost notif-btn",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-primary",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 56.88,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "sidebarRows": 9,
+  "sidebarMinH": 44,
+  "sidebarMinW": 151,
+  "chipCount": 1,
+  "chipText": "PERLU TINDAKAN",
+  "utamaCount": 1
+ }
+}

@@ -1,0 +1,34 @@
+== static presence audit (files unchanged in this round: git diff 88b150a4..5fb318e5 shows only app.css + IndustriLayout.vue) ==
+
+--- TC-001 AC4 panels in Pages/Industri/Dashboard.vue ---
+Menunggu tindakan anda       1
+Dan :n lagi                  1
+CiriBaharu                   4
+SoalanPapan                  2
+SoalanPopup                  2
+Permohonan Terkini           1
+Tiada permohonan lagi        1
+onboarding                   0
+Semakan prototaip            0
+
+--- 'Permohonan Terkini' table column count ---
+7
+
+--- TC-002 rows/controls in Pages/Industri/PilihSyarikat.vue ---
+Sedang digunakan                   2
+Teruskan dengan syarikat ini       1
+Bertindak bagi syarikat ini        1
+Sedang bertukar                    1
+disabled                           1
+syarikat                           14
+
+--- TC-003 tiles in Pages/Officer/Dashboard.vue ---
+mod-tile occurrences: 12
+rvp-tile occurrences: 3
+
+--- files unchanged this round (byte identity HEAD vs 88b150a4) ---
+SAME  resources/js/Pages/Industri/Dashboard.vue (e64518793c38e7331e55c1263e6b114ea0ecc794)
+SAME  resources/js/Pages/Industri/PilihSyarikat.vue (3e8e6906b547699a1fe04526f2ebf957c4625bd5)
+SAME  resources/js/Pages/Officer/Dashboard.vue (cd05ba656aaa8cb42bd2fe193c3a9033c0266411)
+SAME  resources/js/Layouts/OfficerLayout.vue (9fb1b934a64ad5b5c8844120a87c3332a9427e8b)
+SAME  config/mylrmp-modules.php (e217e51fa2d13ea58285c964004e58d279033129)

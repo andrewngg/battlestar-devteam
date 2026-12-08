@@ -17,6 +17,11 @@ soul:
 rules:
   trigger: "CR approval + build artifact available."
   sla: "Test report within 4h of build hand-off."
+  signoff:
+    runs: 3
+    rule: "Sign-off needs THREE consecutive full runs on the same build, each with zero OPEN and zero CONDITION items. All three reports are kept as 05-qa/{task-id}-report-r1.md .. -r3.md. Any fail, flake, skipped gate or unexecuted check resets the sequence to run 1."
+    independence: "Each run re-executes every gate itself (php artisan test, php -l, npm run build / vue-tsc, rendered geometry at 390 and 480). A run that reuses another run's screenshots, JSON or test output is not a run."
+    evidence: "Per run: raw command output + geometry JSON + PNGs in 05-qa/evidence/{task-id}-r{n}/."
   output:
     dual_write: true
     cli_log: "projects/{slug}/log/cli/09-qa_{date}.log"

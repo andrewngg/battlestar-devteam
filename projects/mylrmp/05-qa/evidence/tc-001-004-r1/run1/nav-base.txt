@@ -1,0 +1,115 @@
+== BASE 64c153fa ==
+industri: leaves=55 links=55 distinct_link_pairs=55 dup_pairs=0
+industri: gates can!='' count=2 external=true=7
+-- signature (sorted) --
+Aduan | industri.spec.create | {"type":"iservices.aduan"} |  | false | i-Services | false
+Aplikasi Mudah Alih | mudah-alih.utama |  |  | true | Akaun | false
+Bayaran Dalam Talian | industri.payments.index |  |  | false | Akaun | false
+Ejen Syarikat | industri.ejen.index |  | urus-ejen | false | Akaun | false
+Inventori dan Stok Masuk | industri.stok.index |  |  | false | e-Premis | true
+Khidmat Nasihat | industri.spec.create | {"type":"iservices.konsultasi"} |  | false | i-Services | false
+Laporan Penggunaan R&D | industri.spec.create | {"type":"eimport.laporan_rnd"} |  | false | e-Import | true
+Laporan Penjualan | industri.stok.laporan |  |  | false | e-Premis | true
+Maklum balas prototaip | maklum-balas.index |  |  | false | Semakan prototaip | false
+Notifikasi Eksport | industri.spec.create | {"type":"eimport.notifikasi_rc"} |  | false | e-Import | true
+Notifikasi | industri.notifications.index |  |  | false | Rekod | false
+Papan Pemuka | industri.dashboard |  |  | false | (top) | false
+Pembaharuan Lesen Simpan dan Jual | industri.spec.create | {"type":"elesen.premis"} |  | false | e-Premis | true
+Pembatalan Sijil Iklan | industri.spec.create | {"type":"eiklan.pembatalan"} |  | false | e-Iklan | false
+Peperiksaan Dalam Talian | industri.exam.index |  |  | false | e-Exam | true
+Permit Standard / Sampel / R&D | industri.spec.create | {"type":"eimport.permit"} |  | false | e-Import | true
+Permohonan Iklan | industri.spec.create | {"type":"eiklan.baru"} |  | false | e-Iklan | false
+Permohonan Lain | industri.spec.index | {"module":"ecert"} |  | false | RACUN | false
+Permohonan Lesen | industri.spec.create | {"type":"elesen.pco"} |  | false | e-PCO | true
+Permohonan Peperiksaan | industri.spec.create | {"type":"elesen.exam"} |  | false | e-Exam | true
+Permohonan | industri.spec.create | {"type":"elesen.htp"} |  | false | e-HTP | true
+Perosak Baharu | industri.spec.create | {"type":"racun.perosak"} |  | false | RACUN | false
+Pertanyaan Awal Iklan | industri.spec.create | {"type":"eiklan.pertanyaan_awal"} |  | false | e-Iklan | false
+Pertanyaan Awal Produk Bioaktif | industri.spec.create | {"type":"eimport.pertanyaan"} |  | false | e-Import | true
+Pratonton Borang SRS | borang-srs.index |  |  | true | Akaun | false
+Profil Syarikat | industri.profile |  |  | false | Akaun | false
+Rekod Jualan Racun Terkawal | industri.spec.create | {"type":"elesen.jualan"} |  | false | e-Premis | true
+Rekod Pemeriksaan | industri.pemeriksaan.index |  |  | false | Rekod | false
+Semak Nama Dagangan | industri.baja.saringan |  |  | false | BAJA | false
+Semua Lesen | industri.licences.index |  |  | false | Rekod | false
+Semua Permohonan | industri.modapps.index |  |  | false | Rekod | false
+Senarai Lesen SJ | industri.licences.index | {"type":"sj"} |  | false | e-Premis | true
+Senarai Lesen | industri.licences.index | {"type":"pco"} |  | false | e-PCO | true
+Senarai Permit | industri.licences.index | {"type":"htp"} |  | false | e-HTP | true
+Senarai Permohonan | industri.applications.index |  |  | false | RACUN | false
+Senarai Permohonan | industri.spec.index | {"module":"baja"} |  | false | BAJA | false
+Senarai Permohonan | industri.spec.index | {"module":"eiklan"} |  | false | e-Iklan | false
+Senarai Permohonan | industri.spec.index | {"module":"eimport"} |  | false | e-Import | true
+Senarai Permohonan | industri.spec.index | {"module":"elesen","type":"elesen.htp"} |  | false | e-HTP | true
+Senarai Permohonan | industri.spec.index | {"module":"elesen","type":"elesen.pco"} |  | false | e-PCO | true
+Senarai Permohonan | industri.spec.index | {"module":"elesen","type":"elesen.premis"} |  | false | e-Premis | true
+Senarai Permohonan | industri.spec.index | {"module":"iservices"} |  | false | i-Services | false
+Soalan pengesahan | soalan.index |  |  | false | Semakan prototaip | false
+Sokongan Eksport & Pelepasan Kastam | industri.spec.create | {"type":"eimport.eksport"} |  | false | e-Import | true
+Temujanji Pelanggan | industri.konsultasi.index |  |  | false | Akaun | false
+e-Daftar | industri.applications.create |  | applications.create | false | RACUN | false
+e-Daftar | industri.spec.create | {"type":"baja.daftar"} |  | false | BAJA | false
+e-Exam | elesen.luar | {"modul":"eexam"} |  | true | e-Lesen LRMP | true
+e-HTP | elesen.luar | {"modul":"ehtp"} |  | true | e-Lesen LRMP | true
+e-Import | elesen.luar | {"modul":"eimport"} |  | true | e-Lesen LRMP | true
+e-PCO | elesen.luar | {"modul":"epco"} |  | true | e-Lesen LRMP | true
+e-Perawis | industri.spec.create | {"type":"racun.perawis"} |  | false | RACUN | false
+e-Premis | elesen.luar | {"modul":"epremis"} |  | true | e-Lesen LRMP | true
+e-Variasi | industri.spec.create | {"type":"baja.variasi"} |  | false | BAJA | false
+e-Variasi | industri.spec.create | {"type":"racun.variasi"} |  | false | RACUN | false
+-- link signature (sorted) --
+Aduan | industri.spec.create | {"type":"iservices.aduan"} |  | false
+Aplikasi Mudah Alih | mudah-alih.utama |  |  | true
+Bayaran Dalam Talian | industri.payments.index |  |  | false
+Ejen Syarikat | industri.ejen.index |  | urus-ejen | false
+Inventori dan Stok Masuk | industri.stok.index |  |  | false
+Khidmat Nasihat | industri.spec.create | {"type":"iservices.konsultasi"} |  | false
+Laporan Penggunaan R&D | industri.spec.create | {"type":"eimport.laporan_rnd"} |  | false
+Laporan Penjualan | industri.stok.laporan |  |  | false
+Maklum balas prototaip | maklum-balas.index |  |  | false
+Notifikasi Eksport | industri.spec.create | {"type":"eimport.notifikasi_rc"} |  | false
+Notifikasi | industri.notifications.index |  |  | false
+Papan Pemuka | industri.dashboard |  |  | false
+Pembaharuan Lesen Simpan dan Jual | industri.spec.create | {"type":"elesen.premis"} |  | false
+Pembatalan Sijil Iklan | industri.spec.create | {"type":"eiklan.pembatalan"} |  | false
+Peperiksaan Dalam Talian | industri.exam.index |  |  | false
+Permit Standard / Sampel / R&D | industri.spec.create | {"type":"eimport.permit"} |  | false
+Permohonan Iklan | industri.spec.create | {"type":"eiklan.baru"} |  | false
+Permohonan Lain | industri.spec.index | {"module":"ecert"} |  | false
+Permohonan Lesen | industri.spec.create | {"type":"elesen.pco"} |  | false
+Permohonan Peperiksaan | industri.spec.create | {"type":"elesen.exam"} |  | false
+Permohonan | industri.spec.create | {"type":"elesen.htp"} |  | false
+Perosak Baharu | industri.spec.create | {"type":"racun.perosak"} |  | false
+Pertanyaan Awal Iklan | industri.spec.create | {"type":"eiklan.pertanyaan_awal"} |  | false
+Pertanyaan Awal Produk Bioaktif | industri.spec.create | {"type":"eimport.pertanyaan"} |  | false
+Pratonton Borang SRS | borang-srs.index |  |  | true
+Profil Syarikat | industri.profile |  |  | false
+Rekod Jualan Racun Terkawal | industri.spec.create | {"type":"elesen.jualan"} |  | false
+Rekod Pemeriksaan | industri.pemeriksaan.index |  |  | false
+Semak Nama Dagangan | industri.baja.saringan |  |  | false
+Semua Lesen | industri.licences.index |  |  | false
+Semua Permohonan | industri.modapps.index |  |  | false
+Senarai Lesen SJ | industri.licences.index | {"type":"sj"} |  | false
+Senarai Lesen | industri.licences.index | {"type":"pco"} |  | false
+Senarai Permit | industri.licences.index | {"type":"htp"} |  | false
+Senarai Permohonan | industri.applications.index |  |  | false
+Senarai Permohonan | industri.spec.index | {"module":"baja"} |  | false
+Senarai Permohonan | industri.spec.index | {"module":"eiklan"} |  | false
+Senarai Permohonan | industri.spec.index | {"module":"eimport"} |  | false
+Senarai Permohonan | industri.spec.index | {"module":"elesen","type":"elesen.htp"} |  | false
+Senarai Permohonan | industri.spec.index | {"module":"elesen","type":"elesen.pco"} |  | false
+Senarai Permohonan | industri.spec.index | {"module":"elesen","type":"elesen.premis"} |  | false
+Senarai Permohonan | industri.spec.index | {"module":"iservices"} |  | false
+Soalan pengesahan | soalan.index |  |  | false
+Sokongan Eksport & Pelepasan Kastam | industri.spec.create | {"type":"eimport.eksport"} |  | false
+Temujanji Pelanggan | industri.konsultasi.index |  |  | false
+e-Daftar | industri.applications.create |  | applications.create | false
+e-Daftar | industri.spec.create | {"type":"baja.daftar"} |  | false
+e-Exam | elesen.luar | {"modul":"eexam"} |  | true
+e-HTP | elesen.luar | {"modul":"ehtp"} |  | true
+e-Import | elesen.luar | {"modul":"eimport"} |  | true
+e-PCO | elesen.luar | {"modul":"epco"} |  | true
+e-Perawis | industri.spec.create | {"type":"racun.perawis"} |  | false
+e-Premis | elesen.luar | {"modul":"epremis"} |  | true
+e-Variasi | industri.spec.create | {"type":"baja.variasi"} |  | false
+e-Variasi | industri.spec.create | {"type":"racun.variasi"} |  | false

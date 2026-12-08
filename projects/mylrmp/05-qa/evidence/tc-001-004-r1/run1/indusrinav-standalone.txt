@@ -1,0 +1,74 @@
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\IndustriNavTest[39m
+  [31;1m⨯[39;22m[90m [39m[90meach e lesen module opens there from its own link[39m[90m                                                           [39m [90m1.89s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mwithout e lesen the portal s own licence screens come back[39m[90m                                                  [39m [90m0.25s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery registry leaf resolves to a real route[39m[90m                                                                [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90mexactly one leaf is active per page[39m[90m                                                                         [39m [90m0.42s[39m  
+  [32;1m✓[39;22m[90m [39m[90munfiltered leaf is not active on a filtered page[39m[90m                                                            [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mnav is not shared with guests[39m[90m                                                                               [39m [90m0.16s[39m  
+  [31m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────[39m  
+  [41;1m FAILED [49;22m [1mTests\Feature\IndustriNavTest[22m [90m>[39m each e lesen module opens there from its own link                            
+[39;1m  Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+ Array &0 [
+     0 => 'RACUN',
+-    1 => 'e-Lesen LRMP',
+-    2 => 'e-Iklan',
++    1 => 'e-Iklan',
++    2 => 'e-Lesen LRMP',
+     3 => 'i-Services',
+     4 => 'BAJA',
+ ][39;22m
+
+  at [32mtests\Feature\IndustriNavTest.php[39m:[32m68[39m
+     64▕         $nav = $this->navFrom('/industri', $this->licensee());
+     65▕ 
+     66▕         // e-Exam is one of e-Lesen's modules, so it goes with the rest. Each opens its own module there (user, 5 Nov 2026).
+     67▕         // e-Import went the same way on 9 Nov 2026 (K-1190): its own group is gone and its link joins the others.
+  ➜  68▕         $this->assertSame(['RACUN', 'e-Lesen LRMP', 'e-Iklan', 'i-Services', 'BAJA'], $this->kumpulan($nav));
+     69▕         $pautan = collect($this->leaves($nav))->where('group', 'e-Lesen LRMP')->values();
+     70▕         $this->assertSame(['e-Premis', 'e-HTP', 'e-Exam', 'e-PCO', 'e-Import'], $pautan->pluck('label')->all());
+     71▕         $this->assertTrue($pautan->every(fn ($l) => $l['external']));
+     72▕         $this->assertSame(route('elesen.luar', ['modul' => 'epremis']), $pautan[0]['url']);
+
+  [33m1   [39m[39;1mtests\Feature\IndustriNavTest.php[39;22m:[39;1m68[39;22m
+
+  [31m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────[39m  
+  [41;1m FAILED [49;22m [1mTests\Feature\IndustriNavTest[22m [90m>[39m without e lesen the portal s own licence screens come back                   
+[39;1m  Failed asserting that two arrays are identical.
+--- Expected
++++ Actual
+@@ @@
+     1 => 'e-Premis',
+     2 => 'e-HTP',
+     3 => 'e-PCO',
+-    4 => 'e-Import',
+-    5 => 'e-Iklan',
+-    6 => 'e-Exam',
+-    7 => 'i-Services',
++    4 => 'e-Iklan',
++    5 => 'e-Exam',
++    6 => 'i-Services',
++    7 => 'e-Import',
+     8 => 'BAJA',
+ ][39;22m
+
+  at [32mtests\Feature\IndustriNavTest.php[39m:[32m88[39m
+     84▕     {
+     85▕         config(['mylrmp-modules.elesen_luar' => null]);
+     86▕         $nav = $this->navFrom('/industri', $this->licensee());
+     87▕ 
+  ➜  88▕         $this->assertSame(['RACUN', 'e-Premis', 'e-HTP', 'e-PCO', 'e-Import', 'e-Iklan', 'e-Exam', 'i-Services', 'BAJA'], $this->kumpulan($nav));
+     89▕         $this->assertNull(collect($this->leaves($nav))->firstWhere('label', 'e-Lesen LRMP'));
+     90▕         $this->get('/e-lesen')->assertNotFound();
+     91▕         $this->get('/e-lesen/epremis')->assertNotFound();
+     92▕     }
+
+  [33m1   [39m[39;1mtests\Feature\IndustriNavTest.php[39;22m:[39;1m88[39;22m
+
+
+  [90mTests:[39m    [31;1m2 failed[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (42 assertions)[39m
+  [90mDuration:[39m [39m3.65s[39m
+

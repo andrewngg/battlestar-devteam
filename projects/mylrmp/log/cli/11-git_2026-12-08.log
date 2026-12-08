@@ -37,3 +37,14 @@
 2026-12-08T15:51:56.2845657+08:00 [11-git] [Git] D8: committed fbcc8a2 (team-rules Version tracking, D8 brief, watch-spec rev 2, 11-monitor, logs) and pushed TC-006/final-report-translations to the fork.
 [Git] PR #2: draft OPEN, head fbcc8a2 - validate PASSED 203, gh-doctor PASSED 12/13, no force-push.
 2026-12-08T15:51:56.2845657+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T15:52:40.2707664+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T15:52:40.2707664+08:00 ["[Git]"] "[Git]" task done - [Git] σ£¿ TC-006/final-report-translations Σ╕èµÅÉΣ║ñΣ║å D8 τëêµ£¼Φ╖ƒΦ╕¬Σ║ºτë⌐∩╝îΘ¬îΦ»üΘÇÜΦ┐ç∩╝îµÄ¿ΘÇüσê░ fork∩╝îσ╣╢µ¢┤µû░Σ║å draft PR #2 ΓÇö σ╖▓Σ║ñΣ╗ÿ∩╝îµùáσ╝║σ...
+2026-12-08T15:52:40.2962078+08:00 [11-git] "[Git]" task done - [Git] σ£¿ TC-006/final-report-translations Σ╕èµÅÉΣ║ñΣ║å D8 τëêµ£¼Φ╖ƒΦ╕¬Σ║ºτë⌐∩╝îΘ¬îΦ»üΘÇÜΦ┐ç∩╝îµÄ¿ΘÇüσê░ fork∩╝îσ╣╢µ¢┤µû░Σ║å draft PR #2 ΓÇö σ╖▓Σ║ñΣ╗ÿ∩╝îµùáσ╝║σ...
+2026-12-08T16:19:16.4012801+08:00 [11-git] [Git] shipped fix/tc001-kpi-960 - fix/tc001-kpi-960 pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T16:19:53.1056399+08:00 [11-git] [Git] fix/tc001-kpi-960: committed 5fb318e5 (2-up KPI 960-1240 + .rvp-* above the Skrin anchors) - BingkaiTugasTest 4 passed 1 skipped, D3 re-measure 4 cols at 1241 / 2 at 1240-960-480-390, no h-scroll.
+[Git] refs: task branch pushed and irfan_dev fast-forwarded 88b150a4..5fb318e5 (no force) - gh api confirms both heads equal; PR #796 stays MERGED, head move noted.
+[Git] Ship log: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log - hub push 404, message queued.
+2026-12-08T16:19:53.1056399+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T16:20:09.5860599+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T16:20:09.5860599+08:00 ["[Git]"] "[Git]" task done - [Git] committed 5fb318e5 (2-up KPI 960ΓÇô1240 + .rvp-* above Skrin anchors) on fix/tc001-kpi-960, fast-forwarded irfan_dev 88b150a4..5fb318e5 with both refs ver...
+2026-12-08T16:20:09.6504949+08:00 [11-git] "[Git]" task done - [Git] committed 5fb318e5 (2-up KPI 960ΓÇô1240 + .rvp-* above Skrin anchors) on fix/tc001-kpi-960, fast-forwarded irfan_dev 88b150a4..5fb318e5 with both refs ver...

@@ -1,0 +1,11 @@
+{
+ "industri_nav": {
+  "base_len": 50,
+  "head_len": 50,
+  "lost": [],
+  "gained": [],
+  "identical": true,
+  "base_unique": 43,
+  "head_unique": 43
+ }
+}

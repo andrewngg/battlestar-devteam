@@ -1,0 +1,15 @@
+== gate G2c-2: BingkaiTugasTest with node on PATH ==
+16:32:36
+'command' is not recognized as an internal or external command,
+operable program or batch file.
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\BingkaiTugasTest[39m
+  [33;1m-[39;22m[90m [39m[90mevery part draws as designed[39m[90m [39m[33m→ node is not installed[39m[90m                                                        [39m [90m0.46s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe stylesheet ends with one empty anchor per screen in order[39m[90m                                               [39m [90m0.09s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery word the parts write has an english line[39m[90m                                                              [39m [90m0.09s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach part says how to use it and keeps its looks in the stylesheet[39m[90m                                          [39m [90m0.09s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old rail and the form dialog keep working for their users[39m[90m                                               [39m [90m0.09s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (49 assertions)[39m
+  [90mDuration:[39m [39m1.66s[39m
+

@@ -1,0 +1,19 @@
+== gate G2c-3: the skipped node gate, executed directly ==
+Why: tests/Feature/BingkaiTugasTest.php:32 gates on shell_exec('command -v node'), which under
+Windows PHP runs through cmd.exe, where `command` does not exist -> the test always skips on this
+host, with or without node on PATH (proven: php-gates-c-node.txt, node v26.12.1 exported first).
+QA therefore executed the underlying gate itself, from base_path, same binary the test would use.
+
+node: v26.12.1
+cmd:  node tests/rujukan/bingkai.mjs      (cwd = C:/Users/Admin/work/mylrmp2)
+
+--- raw stdout ---
+Bingkai tugas: header, stepper, rail, bar, confirmation and tabs draw as designed; every item is a link or a button, a locked one stays readable, one chip, one main button.
+
+--- exit code ---
+0
+
+--- assertion the PHP test makes ---
+test asserts exit 0 AND stdout contains:
+"every item is a link or a button, a locked one stays readable, one chip, one main button"
+Both hold -> the gate the suite skips is executed and PASSES on build 5fb318e5.

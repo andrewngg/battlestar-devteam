@@ -149,7 +149,8 @@ Directory ownership:
 ## Definition of Done
 
 A task is done only when: acceptance criteria met, tests green, review approved,
-QA signed off, artefacts committed to the project directory, and the final status
-posted to the group with the three language versions of the final report (MS, EN, ZH)
-on disk, together with the owner's monitoring decision (a commissioned [Monitor] watch
-spec or a recorded waiver).
+**QA passed three consecutive clean runs** (each run re-executes every gate; zero OPEN,
+zero CONDITION; any fail or flake resets the count), artefacts committed to the project
+directory, and the final status posted to the group with the three language versions of the
+final report (MS, EN, ZH) on disk, together with the owner's monitoring decision (a
+commissioned [Monitor] watch spec or a recorded waiver).

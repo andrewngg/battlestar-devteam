@@ -1,0 +1,19 @@
+# QA r1 - finding F-2: BingkaiTugasTest:48 fails on the build, passes on the baseline
+# the test asserts app.css ENDS with '\n\n' + the 8 /* Skrin: ... */ anchors + '\n'
+# same logic run against both files (no Laravel, no DB):
+baseline 64c153fa: PASS  endsWith=true borangA_once=true  tail=
+build    88b150a4: FAIL  endsWith=false borangA_once=true  tail="tile .tile-stat:nth-child(1) .tile-stat-n { font-size: 26px; }\n}\n\/* === end .rvp-* === *\/\n"
+
+## where the anchors are, and what follows them
+last anchor line in the build's app.css: 8456:/* ═══ Skrin: Penilaian Label ═══ */
+total lines, build:    8505
+total lines, baseline: 8456
+
+## the banner that follows the anchors was introduced by d553b56c (this change)
+d553b56c feat(ui): company and officer dashboard revamp (TC-001..TC-003)
+
+## isolated run (deterministic, no DB state involved)
+
+  [90mTests:[39m    [31;1m1 failed[39;22m[90m,[39m[39m [39m[33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m3 passed[39;22m[90m (47 assertions)[39m
+  [90mDuration:[39m [39m1.66s[39m
+

@@ -1,0 +1,36 @@
+# QA r1 - gate 3: does the shipped bundle carry the source's KPI rule?
+# committed blob @88b150a4 == working-tree file (git diff empty):
+(empty above = the committed bundle and the file on disk are identical)
+
+## every .kpi-row rule in the shipped chunk
+.industri-shell .kpi-row{margin-bottom:var(--ruang-blok,28px);grid-template-columns:repeat(4,1fr);gap:16px;display:grid}
+.industri-shell .kpi-row{margin-bottom:var(--ruang-blok,20px);grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.portal-shell.industri-shell .kpi-row .kpi{border-top-width:3px;border-top-color:#0000}
+.portal-shell.industri-shell .kpi-row .kpi.kpi-utama{border-top-color:var(--el-biru);box-shadow:0 6px 16px -8px var(--shadow-blue,#32325d40), var(--el-bayang,var(--stripe-shadow-sm))}
+
+## count of the round-5 / R6 clamp in each artefact (expect 1 in the working-tree source, 0 elsewhere)
+source @HEAD 88b150a4 (committed)  : 0
+source working tree (uncommitted)  : 1
+shipped chunk (committed)          : 0
+
+## sfc line counts
+committed source lines: 758
+working tree  lines:    762
+
+## the uncommitted hunk (not in the build)
+diff --git a/resources/js/Layouts/IndustriLayout.vue b/resources/js/Layouts/IndustriLayout.vue
+index ef1236e9..b20f9b88 100644
+--- a/resources/js/Layouts/IndustriLayout.vue
++++ b/resources/js/Layouts/IndustriLayout.vue
+@@ -755,4 +755,8 @@ const iconFor = (name?: string | null): string => ICONS[name ?? ''] ?? ICONS.lis
+   /* Space budget: drop the search wrapper's reserved 16px at phone width. */
+   .industri-shell .topbar-cari { margin-right: 0; }
+ }
++/* 960-1240px: four KPI cards cannot hold a two-word Malay label beside the sidebar; CR R6 B1 - the sidebar leaves <230px cards above that, so go 2x2 early. */
++@media (max-width: 1240px) and (min-width: 960px) {
++  .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
++}
+ </style>
+
+## PR state
+/usr/bin/bash: line 36: gh: command not found

@@ -1,0 +1,31 @@
+== gate G2a: php artisan test --filter=Navigasi ==
+16:31:20
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\NavigasiTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery link a role is shown opens for that role[39m[90m                                                             [39m [90m32.49s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma page under a module the officer cannot open keeps only the tabs they can[39m[90m                                  [39m [90m0.30s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe module bar says what the module is for and groups its pages[39m[90m                                             [39m [90m0.24s[39m  
+  [33;1m-[39;22m[90m [39m[90ma card that opens a draft screen or another module stays off the sidebar[39m[90m [39m[33m→ No module card opens a draft scr[39m[90m…[39m [90m0.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer sidebar lists the modules a role may open with their pages grouped[39m[90m                              [39m [90m0.36s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe e lesen module gives way to a link to each e lesen module[39m[90m                                               [39m [90m0.74s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma penilai teknikal of unit toksikologi has i monitoring in the sidebar with the poisoning case reports only[39m[90m [39m [90m1.93s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m6 passed[39;22m[90m (138 assertions)[39m
+  [90mDuration:[39m [39m37.15s[39m
+
+
+== gate G2b: php artisan test --filter=EjenSyarikatTest ==
+16:31:58
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\EjenSyarikatTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe owner adds an agent and the agent sends borang a for the company[39m[90m                                        [39m [90m5.02s[39m  
+  [32;1m✓[39;22m[90m [39m[90man agent of two companies picks one and keeps the other when removed from one[39m[90m                               [39m [90m0.62s[39m  
+  [32;1m✓[39;22m[90m [39m[90man agent signs up asks for a company by ssm and its owner decides[39m[90m                                           [39m [90m0.70s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe sender follows who is signed in[39m[90m                                                                         [39m [90m1.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe agent page is for owners and asks for the letter[39m[90m                                                        [39m [90m0.22s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma new company sees what to do next including agents[39m[90m                                                         [39m [90m0.21s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe company link backfill is safe to run again[39m[90m                                                              [39m [90m0.11s[39m  
+
+  [90mTests:[39m    [32;1m7 passed[39;22m[90m (465 assertions)[39m
+  [90mDuration:[39m [39m9.14s[39m
+

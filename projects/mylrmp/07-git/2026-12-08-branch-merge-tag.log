@@ -68,3 +68,20 @@
 2026-12-08T15:51:21.1976735+08:00 [Git] excluded on purpose: config/hub.yaml (node-local identity) and scripts/launch-role.ps1 (out of scope); Dev uncommitted files under projects/mylrmp/03-dev/ left for their own task
 2026-12-08T15:51:21.1976735+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations @ fbcc8a2; verified draft=true state=OPEN; remote fork ref = fbcc8a2
 2026-12-08T15:51:21.1976735+08:00 [Git] no force-push, no merge, no history rewrite; PR remains draft for human merge
+2026-12-08T16:19:16.3583330+08:00 [Git] ship branch=fix/tc001-kpi-960 sha=5fb318e5ffd6695480ea3561bc69bc5dad846e53 remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T16:19:16.3583330+08:00 [Git] commits ahead of origin/irfan_dev = 1
+2026-12-08T16:19:50+08:00 [Git] TASK QA run-1 fixes ship - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks (model=direct base=developer-unijaya/mylrmp2:irfan_dev)
+2026-12-08T16:19:50+08:00 [Git] verify: php artisan test --filter=BingkaiTugasTest -> 4 passed 1 skipped (49 assertions); the skipped case is the Vue harness, node is not on PATH for shell_exec's 'command -v node' on this node
+2026-12-08T16:19:50+08:00 [Git] verify D3 (qa-evidence/d3-remeasure.json): 1241 -> 4 equal cols 217.25x4; 1240/1200/1101/1100/1024/960 -> 2 equal cols; 480/390 -> 2 equal cols; docW == vw at every width, no horizontal scroll
+2026-12-08T16:19:50+08:00 [Git] build: public/build rebuilt 16:17:39 after app.css 16:17:16 and IndustriLayout.vue 16:03:20; manifest 344 entries / 363 refs / 0 missing; compiled IndustriLayout CSS carries @media (width<=1240px) and (width>=960px) repeat(2,minmax(0,1fr))
+2026-12-08T16:19:50+08:00 [Git] pre-commit state: 2 source files + public/build; app.css = .rvp-* block moved above the first 'Skrin:' anchor (ends-with contract), IndustriLayout.vue = +4 lines 2-up KPI 960-1240px
+2026-12-08T16:19:50+08:00 [Git] commit 5fb318e5 on fix/tc001-kpi-960: fix(ui): 2-up KPI band 960-1240px + .rvp-* banner above screen anchors (QA run-1 F-2/D3) - 303 files, +1655/-1650
+2026-12-08T16:19:50+08:00 [Git] scope: resources/css/app.css, resources/js/Layouts/IndustriLayout.vue, public/build (tracked by design, D8 s4); qa-evidence/ left untracked in the clone (QA dossier, not a delivery path)
+2026-12-08T16:19:50+08:00 [Git] push task branch: scripts/gh-ship.ps1 -Branch fix/tc001-kpi-960 -NoPR -Project mylrmp -> origin; remote ref verified = 5fb318e5
+2026-12-08T16:19:50+08:00 [Git] FF precheck: origin/irfan_dev..HEAD = 1, HEAD..origin/irfan_dev = 0, git merge-base --is-ancestor origin/irfan_dev HEAD = true - fast-forward safe
+2026-12-08T16:19:50+08:00 [Git] push: GIT_TERMINAL_PROMPT=0 git push origin HEAD:irfan_dev -> 88b150a4..5fb318e5 (fast-forward, no force)
+2026-12-08T16:19:50+08:00 [Git] gh api verify: branches/irfan_dev = 5fb318e5; branches/fix/tc001-kpi-960 = 5fb318e5 (equal); commits/irfan_dev message = the committed fix message
+2026-12-08T16:19:50+08:00 [Git] history: 88b150a4..5fb318e5 = 1 commit, 0 merge commits, parent = 88b150a4 - linear, no rebase, no amend
+2026-12-08T16:19:50+08:00 [Git] PR #796: MERGED (mergeCommit 88b150a4), head ref TC-001-003/gui-revamp untouched - no PR change needed; head move of the tracking branch to 5fb318e5 noted, the merged PR now compares nothing new
+2026-12-08T16:19:50+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/pending-20261208-161916.json for the next agent turn
+2026-12-08T16:19:50+08:00 [Git] no force-push, no merge command, no tag, main/master untouched

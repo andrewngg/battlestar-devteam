@@ -1,0 +1,6 @@
+build: C:/Users/Admin/work/mylrmp2
+head: ref: refs/heads/fix/tc001-kpi-960
+app css: public/build/assets/app-DhgFMB-F.css 629936 bytes sha256 45d70e22bf196b3e
+layout css: public/build/assets/IndustriLayout-BIHhN6A6.css 14553 bytes sha256 f0092749195f19be
+clamp in shipped layout css: True
+company harness: 6055 bytes | officer harness: 12133 bytes

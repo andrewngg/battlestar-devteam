@@ -1,0 +1,14 @@
+== build identity ==
+HEAD: 5fb318e5ffd6695480ea3561bc69bc5dad846e53
+origin/irfan_dev: 5fb318e5ffd6695480ea3561bc69bc5dad846e53
+branch: fix/tc001-kpi-960
+describe: 5fb318e5 fix(ui): 2-up KPI band 960-1240px + .rvp-* banner above screen anchors (QA run-1 F-2/D3)
+status:
+?? qa-evidence/
+
+== php -v ==
+PHP 8.3.37 (cli) (built: Nov 18 2026 00:57:04) (ZTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+
+== php -l config/mylrmp-modules.php ==
+No syntax errors detected in config/mylrmp-modules.php

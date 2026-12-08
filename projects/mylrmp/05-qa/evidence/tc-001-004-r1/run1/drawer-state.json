@@ -1,0 +1,140 @@
+{
+ "company_959": {
+  "closed": {
+   "left": -242,
+   "w": 242,
+   "transform": "matrix(1, 0, 0, 1, -242, 0)",
+   "backdrop": false,
+   "scrollW": 959,
+   "clientW": 959
+  },
+  "open": {
+   "left": 0,
+   "w": 242,
+   "visible": true,
+   "zIndex": "60",
+   "backdropW": 959,
+   "backdropH": 880,
+   "backdropDisplay": "block",
+   "backdropZ": "55",
+   "backdropBg": "rgba(6, 27, 49, 0.45)",
+   "scrollW": 959,
+   "clientW": 959
+  }
+ },
+ "company_768": {
+  "closed": {
+   "left": -242,
+   "w": 242,
+   "transform": "matrix(1, 0, 0, 1, -242, 0)",
+   "backdrop": false,
+   "scrollW": 768,
+   "clientW": 768
+  },
+  "open": {
+   "left": 0,
+   "w": 242,
+   "visible": true,
+   "zIndex": "60",
+   "backdropW": 768,
+   "backdropH": 880,
+   "backdropDisplay": "block",
+   "backdropZ": "55",
+   "backdropBg": "rgba(6, 27, 49, 0.45)",
+   "scrollW": 768,
+   "clientW": 768
+  }
+ },
+ "company_480": {
+  "closed": {
+   "left": -242,
+   "w": 242,
+   "transform": "matrix(1, 0, 0, 1, -242, 0)",
+   "backdrop": false,
+   "scrollW": 480,
+   "clientW": 480
+  },
+  "open": {
+   "left": 0,
+   "w": 242,
+   "visible": true,
+   "zIndex": "60",
+   "backdropW": 480,
+   "backdropH": 880,
+   "backdropDisplay": "block",
+   "backdropZ": "55",
+   "backdropBg": "rgba(6, 27, 49, 0.45)",
+   "scrollW": 480,
+   "clientW": 480
+  }
+ },
+ "officer_959": {
+  "closed": {
+   "left": -264,
+   "w": 264,
+   "transform": "matrix(1, 0, 0, 1, -264, 0)",
+   "backdrop": false,
+   "scrollW": 959,
+   "clientW": 959
+  },
+  "open": {
+   "left": 0,
+   "w": 264,
+   "visible": true,
+   "zIndex": "60",
+   "backdropW": 959,
+   "backdropH": 880,
+   "backdropDisplay": "block",
+   "backdropZ": "55",
+   "backdropBg": "rgba(6, 27, 49, 0.45)",
+   "scrollW": 959,
+   "clientW": 959
+  }
+ },
+ "officer_768": {
+  "closed": {
+   "left": -264,
+   "w": 264,
+   "transform": "matrix(1, 0, 0, 1, -264, 0)",
+   "backdrop": false,
+   "scrollW": 768,
+   "clientW": 768
+  },
+  "open": {
+   "left": 0,
+   "w": 264,
+   "visible": true,
+   "zIndex": "60",
+   "backdropW": 768,
+   "backdropH": 880,
+   "backdropDisplay": "block",
+   "backdropZ": "55",
+   "backdropBg": "rgba(6, 27, 49, 0.45)",
+   "scrollW": 768,
+   "clientW": 768
+  }
+ },
+ "officer_480": {
+  "closed": {
+   "left": -264,
+   "w": 264,
+   "transform": "matrix(1, 0, 0, 1, -264, 0)",
+   "backdrop": false,
+   "scrollW": 480,
+   "clientW": 480
+  },
+  "open": {
+   "left": 0,
+   "w": 264,
+   "visible": true,
+   "zIndex": "60",
+   "backdropW": 480,
+   "backdropH": 880,
+   "backdropDisplay": "block",
+   "backdropZ": "55",
+   "backdropBg": "rgba(6, 27, 49, 0.45)",
+   "scrollW": 480,
+   "clientW": 480
+  }
+ }
+}
