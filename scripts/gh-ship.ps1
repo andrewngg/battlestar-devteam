@@ -209,17 +209,27 @@ if ($shouldPr) {
         ) -join "`n"
     }
 
+    # Existing-PR lookup: `gh pr list --head owner:branch` returns nothing for
+    # fork PRs, so filter by plain branch name and match the head repo owner here.
     $prevEAP = $ErrorActionPreference
     $ErrorActionPreference = "Continue"
-    $existing = (& $gh pr list --repo $upstream --head $headRef --state open --json url --jq ".[0].url" 2>$null | Out-String).Trim()
+    $listJson = (& $gh pr list --repo $upstream --head $Branch --state open --json url,headRefName,headRepositoryOwner 2>$null | Out-String).Trim()
     $ErrorActionPreference = $prevEAP
+    $existing = ""
+    if ($listJson) {
+        $prs = $listJson | ConvertFrom-Json
+        foreach ($p in @($prs)) {
+            if ($p.headRefName -ne $Branch) { continue }
+            if ($pushModel -eq "direct" -or $p.headRepositoryOwner.login -eq $login) { $existing = $p.url; break }
+        }
+    }
 
     if ($existing) {
         $prUrl = $existing
         Write-Step "PR already open: $prUrl"
     }
     elseif ($DryRun) {
-        Write-Step "would run: gh pr create --repo $upstream --base $baseBranch --head ${login}:$Branch --title `"$Title`""
+        Write-Step "would run: gh pr create --repo $upstream --base $baseBranch --head $headRef --title `"$Title`""
         $prUrl = "(dry-run)"
     }
     else {
@@ -238,10 +248,22 @@ if ($shouldPr) {
         $createExit = $LASTEXITCODE
         $ErrorActionPreference = $prevEAP
 
-        if ($createExit -ne 0) { throw ("gh pr create failed (exit $createExit):`n" + $createOut) }
-        $prUrl = ($createOut -split "`n" | Where-Object { $_ -match "^https://" } | Select-Object -Last 1)
-        if (-not $prUrl) { $prUrl = $createOut }
-        Write-Step "PR opened: $prUrl"
+        if ($createExit -ne 0) {
+            # Tolerate a lost race: reuse the PR gh refused to duplicate.
+            $dup = [regex]::Match($createOut, "https://github\.com/\S+/pull/\d+")
+            if (($createOut -match "already exists") -and $dup.Success) {
+                $prUrl = $dup.Value
+                Write-Step "PR already exists, reusing: $prUrl"
+            }
+            else {
+                throw ("gh pr create failed (exit $createExit):`n" + $createOut)
+            }
+        }
+        else {
+            $prUrl = ($createOut -split "`n" | Where-Object { $_ -match "^https://" } | Select-Object -Last 1)
+            if (-not $prUrl) { $prUrl = $createOut }
+            Write-Step "PR opened: $prUrl"
+        }
     }
 
     # verify from the remote, never from the command's own narration
