@@ -167,3 +167,13 @@ EN hand-off note: projects/mylrmp/10-trans-zh/TC-006-handoff.en.md - T1-T5 PASS,
 2026-12-08T14:58:44.5821948+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T15:00:10.6273797+08:00 [Git] committed 0536d9c and shipped TC-006/final-report-translations - project_close rule + 3-language final report; PR #2 draft open, no force-push.
 2026-12-08T15:00:10.6273797+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:01:04.8561658+08:00 "[Git]" task done - [Git] committed TC-006 closure artefacts on `TC-006/final-report-translations` and shipped draft PR #2 to the fork ΓÇö shipped, no force-push, hub message queue...
+2026-12-08T15:01:04.8561658+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:30:46.2668894+08:00 [Leader] Commissioned [Monitor] watch for mylrmp handover: spec 00-brief/watch-spec-mylrmp.md, GitHub only (PR #796 + issues), hourly cron 4a684a1e9695 Mon-Fri 09-18 +08, quiet 18-09 + weekends.
+Owner answer YES recorded in 00-brief/D7-handover-monitoring.md; repo issues disabled, so issues are a conditional surface.
+Monitoring gate satisfied - PR #796 still draft, gates C1/C2/C5 unwaived, project not closed.
+2026-12-08T15:30:46.2668894+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:31:18.1788936+08:00 [Monitor] -> [Leader] 2026-12-08T15:31:05+08:00 cron pr#796 baseline tick OK: state=OPEN, isDraft=true, head=3a40ec1ab4a87cc6914f39b44758f743ade0558e (TC-001-003/gui-revamp -> irfan_dev, unchanged), reviewDecision empty, reviews=0, comments=0, mergeable=MERGEABLE, mergeStateStatus=CLEAN, statusChecks=none, issues=disabled (hasIssuesEnabled=false); artifacts 11-monitor/2026-12-08-inbound.md + -alerts.md (empty) + watch-state.json written, 0 alerts - proposed action: none.
+2026-12-08T15:31:18.1788936+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:31:31.8490882+08:00 "[Monitor]" task done - Cron 4a684a1e9695 verified scheduled (0 9-18 * * 1-5, Asia/Kuala_Lumpur, next 2026-12-08T16:00:00+08:00, continuity on) - no change made. Nothing acted on: no P...
+2026-12-08T15:31:31.8490882+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
