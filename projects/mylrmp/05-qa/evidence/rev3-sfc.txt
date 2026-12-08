@@ -1,0 +1,11 @@
+Rev 3 - Vue SFC compile (vue/compiler-sfc 3.5.40)
+tree: C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev
+command: NODE_PATH=C:/Users/Admin/work/mylrmp2/node_modules node sfc-check.cjs
+checks: parse + compileScript + compileTemplate + compileStyle(scoped id)
+
+PASS resources/js/Layouts/IndustriLayout.vue  parse=OK script=OK template=OK style=OK styles=1
+PASS resources/js/Layouts/OfficerLayout.vue  parse=OK script=OK template=OK style=SKIP styles=0
+PASS resources/js/Pages/Industri/Dashboard.vue  parse=OK script=OK template=OK style=SKIP styles=0
+PASS resources/js/Pages/Industri/PilihSyarikat.vue  parse=OK script=OK template=OK style=OK styles=1
+PASS resources/js/Pages/Officer/Dashboard.vue  parse=OK script=OK template=OK style=SKIP styles=0
+ALL_SFC_PASS

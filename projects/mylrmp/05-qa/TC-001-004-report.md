@@ -1,266 +1,266 @@
-# TC-001..TC-004 · QA report — PR #796 GUI revamp — **Revision 2** (static verification only)
+# TC-001..TC-004 · QA report — PR #796 GUI revamp — **Revision 3** (rendered AC3 re-audit)
 
 - Role: [QA] · 2026-12-08 · node `workforce-win11`
-- **Revision 2** supersedes Rev 1 (13:28). Trigger: CR r4 **APPROVE** of the widened Q3
-  amendment round, re-audited here. Changed in this revision: TC-001 AC6 and TC-003 AC6
-  re-graded, **[D2] re-checked and closed**, verdict and conditions re-issued.
-- Delivery tree: `C:/Users/Admin/work/mylrmp2`, branch `TC-001-003/gui-revamp`,
-  HEAD `4fd2bec8` + the **uncommitted 3-file round** (`resources/css/app.css`,
-  `IndustriLayout.vue`, `OfficerLayout.vue`). Base: `origin/irfan_dev` = `64c153fa`.
-  Nothing was staged, committed or checked out by QA; no server, no `php`, no `npm`,
-  no browser. QA wrote only under `projects/mylrmp/05-qa/`.
-- Inputs: `01-spec/TC-00{1,2,3}-acceptance.md`, `02-design/TC-001-003-amendment-q3.md`
-  (binding §2/§3.1/§3.2), `00-brief/ruling-pr7-r3-m1-amendment-scope.md` (D3),
-  `00-brief/TC-005-q3-amendment-closeout.md`, `04-cr/pr-7-review-r4.md` (APPROVE),
-  `03-dev/changeset.md` + `03-dev/checks/` (re-run, not read).
-- PR #796 (`gh pr view 796`): `OPEN`, `isDraft: true`, base `irfan_dev`, head `4fd2bec8`.
+- **Revision 3 supersedes Revision 2 (14:17).** Trigger: [Dev] fix rounds 3 and 4 after the
+  rendered audit's two AC3 findings, re-measured here.
+- Delivery tree: `C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev`, byte-identical
+  to the clone `C:/Users/Admin/work/mylrmp2` on all 7 delivered files. Branch
+  `TC-001-003/gui-revamp`, HEAD **`88b150a4`** (parent `a93306ba`: rounds 3+4; parent `3a40ec1a`).
+  `88b150a4` changes `public/build` only — `git diff a93306ba 88b150a4 -- resources/ config/` = 0
+  paths — so the source bytes measured here are the shipped bytes.
+- **The PR was open and draft when this audit began and was merged into `irfan_dev` during it:**
+  PR #796 `state: MERGED`, `mergedAt 2026-12-08T07:45:47Z`, merge commit `88b150a4`,
+  `origin/irfan_dev == origin/TC-001-003/gui-revamp == 88b150a4`. The AC3 defect below is
+  therefore on `irfan_dev`, not only on a draft branch. Escalated to the group + @devops.
+- Baseline for the scope check: `C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev`
+  (the pre-revamp `irfan_dev` `64c153fa`), because `origin/irfan_dev` now contains the change set.
+- Inputs: `01-spec/TC-00{1,2,3}-acceptance.md`, `02-design/TC-001-003-amendment-q3.md`,
+  `00-brief/ruling-pr7-r3-m1-amendment-scope.md`, `04-cr/pr-7-review-r4.md`,
+  `04-cr/pr-7-review-r5.md` (APPROVE, F1/F2/F3), `03-dev/README.md` (fix rounds 3+4),
+  `03-dev/changeset.md` (stale, see N-5).
+- QA wrote only under `projects/mylrmp/05-qa/`. No server, no `php`, no `npm` build, no auth.
+  The browser evidence is a **static harness** (Chromium, real `app.css` + the real
+  `IndustriLayout.vue` `<style>` block and markup shape), not the running application.
 
-## VERDICT: **CONDITIONAL PASS — sign-off conditions are environment gates only**
+## Change log (Rev 2 → Rev 3)
 
-Of 24 acceptance criteria: **17 PASS on static evidence**, **7 CONDITION** (source holds, a
-named clause needs C1/C2/C5), **0 OPEN**. Both defects that blocked Rev 1 are closed:
+1. **TC-001 AC3: CONDITION → FAIL.** Measured in Chromium at 1440/960/480. 1440 and 480 pass;
+   **960 fails**: unequal card widths and value rows 11px apart. New blocker **D3**, with the
+   numbers, root cause and the reason Rev 2 missed it (§2).
+2. **TC-001 AC6 / TC-003 AC6 re-verified PASS (static)** after rounds 3-4; the Q3 amendment
+   enumeration is intact (11/11 + 5/5 industri, 12/12 + 5/5 officer) (§3).
+3. **Scope re-run:** exactly 7 paths vs baseline, 0 Blade, `app.css` pure append, official tree ==
+   clone. **Vue SFC compile 5/5 PASS** with `@vue/compiler-sfc` 3.5.40 (§4).
+4. **D1 stays closed; D2 stays closed as a method.** The D2 artefacts are now stale after rounds
+   3-4 (`changeset.md` hashes/lines and both patch files describe the pre-round tree) — **N-5**,
+   documentation only (§5).
+5. **Chip moved to `.kpi-foot`:** no new blocking defect, no aria regression; two observations
+   (footer squeeze at 960, 36px link hit area at 480) (§6).
+6. **Verdict: FAIL — sign-off withheld.** 17 PASS (static) · 6 CONDITION · 1 FAIL · 0 OPEN.
 
-- **[D1] 480 px tap targets (TC-001 AC6, TC-003 AC6) — CLOSED.** Both amended blocks carry
-  the complete audited enumeration (11/11 industri topbar, 12/12 officer topbar, 5/5 sidebar
-  in both portals), with `min-width` **and** `min-height` 44px `!important` inside
-  `@media (max-width: 480px)`, and `.rvp-sidebar` on the officer `<nav>`. No source-level
-  contradiction remains; both ACs re-graded **OPEN → PASS (static)**.
-- **[D2] provenance artefacts — CLOSED.** Both patches are byte-identical to
-  `git diff origin/irfan_dev` (sha256 `3c2c1096…`, 27735 B each), identical to each other,
-  and reverse-apply on the tree with exit 0. One documentation residue is recorded as N-b
-  (no artefact impact).
+## VERDICT: **FAIL — TC-001 AC3 does not hold at 960px; sign-off withheld**
 
-**Why CONDITIONAL PASS and not PASS:** AC6's own pass definition is *"0 violations in the
-DOM audit"*, and five further ACs (TC-001 AC2–AC5, TC-003 AC3) are per-route rendered
-checks; TC-002 AC3/AC5 need a live POST/redirect and rendered rows. Static inspection cannot produce those even with
-perfect source evidence, and this node has no browser. The source gap that made AC6 **OPEN**
-is gone; what remains is the environment. That is the precise difference, and it is why the
-sign-off is conditional on C1/C2/C5 rather than withheld on a code defect.
+The two defects the rendered audit found (F1 border specificity, F2 chip baseline shift) are
+fixed: at 1440 and 480 the four `.kpi-val` rows share one offset and one size, the primary card
+carries the only indigo 3px edge, and "Diluluskan" is green again. **At 960 the criteria it is
+graded against — "equal width/height, aligned baselines" — demonstrably fail:**
 
-Grading used below: **PASS (static)** = the criterion's claim is established from source/diff;
-**CONDITION** = source evidence holds but a named clause needs an environment this node lacks;
-**OPEN** = a static check already contradicts the criterion. No row is OPEN.
+| width | card widths (px) | `.kpi-lbl` heights | `.kpi-val` top (px) | offset from card top | value size | AC3 |
+|---|---|---|---|---|---|---|
+| 1440 | 265.50 × 4 | 21, 21, 21, 21 | 98, 98, 98, 98 | **58, 58, 58, 58** | 42px | **PASS** |
+| 960 | **147.52 / 144.13 / 149.33 / 141.03** | **32, 32**, 21, 21 | **101, 101**, 90, 90 | **69, 69, 58, 58** | 42px | **FAIL** |
+| 480 | 211 × 4 | 21, 21, 21, 21 | 80, 80 / 257, 257 | **52 × 4** | 32px | **PASS** |
 
----
+- Colours are correct at all three widths: primary value `rgb(67, 56, 202)`, "Diluluskan"
+  `rgb(0, 104, 55)`, primary card `border-top: 3px solid rgb(79, 70, 229)`.
+- No horizontal overflow: `documentElement.scrollWidth == clientWidth` at 1440/960/480.
+- Evidence: `evidence/rev3-kpi-measure.json` (raw), `rev3-kpi-measure.txt` (table),
+  `rev3-kpi-1440.png`, `rev3-kpi-960.png`, `rev3-kpi-480.png`, `rev3-analysis.txt`.
 
-## 1. Change-set scope — **PASS**
+## 1. What fix rounds 3-4 fixed (verified)
 
-`git diff --name-status origin/irfan_dev` lists exactly the 7 approved paths; the round
-itself is exactly 3 modified files, 0 staged, 0 untracked (`git status --porcelain -uall`):
+| Finding | Fix in the tree | QA re-measure |
+|---|---|---|
+| F1 (blocking) — primary 3px top edge lost to the `app.css` `border` shorthand (0,4,0) | Selector raised to `.portal-shell.industri-shell .kpi-row .kpi.kpi-utama` (0,5,0) + `border-top-width`/`border-top-color` split (`IndustriLayout.vue:723-730`) | Primary computes `3px solid rgb(79,70,229)`; other three compute `3px solid rgba(0,0,0,0)`; the 2px border-box shift is gone (all offsets 58 at 1440, 52 at 480) |
+| F2 (blocking) — chip in `.kpi-lbl` pushed the primary value down 23px at 960/480 | Chip moved to the first child of `.kpi-foot` (`Dashboard.vue:157-175`); `.kpi-lbl` `flex-wrap: nowrap` + `min-height: 21px` (`IndustriLayout.vue:713`) | No chip in a label; at 960/480 the primary label height equals the other labels (21px where the text fits); no 23px shift remains |
+| F3 (semantic) — "Diluluskan" and the brand dot remapped to indigo | The two remaps and three no-op rules deleted | "Diluluskan" value computes `rgb(0,104,55)`; primary stays `rgb(67,56,202)` |
 
-```
-M config/mylrmp-modules.php
-M resources/css/app.css
-M resources/js/Layouts/IndustriLayout.vue
-M resources/js/Layouts/OfficerLayout.vue
-M resources/js/Pages/Industri/Dashboard.vue
-M resources/js/Pages/Industri/PilihSyarikat.vue
-M resources/js/Pages/Officer/Dashboard.vue
-```
+## 2. D3 — TC-001 AC3 fails at 960px (blocking, on `irfan_dev`)
 
-- 188 insertions / 36 deletions vs base. `app.css` is a single insertion-only hunk
-  (`@@ -8454,3 +8454,52 @@`, 49 `+`, 0 `-`): the baseline 480 block (`app.css:7828-7834`) is
-  byte-identical to `origin/irfan_dev`.
-- 0 paths under `app/`, `routes/`, `database/`, `resources/views/`; the only `.php` file in
-  the diff is `config/mylrmp-modules.php`, confined to `industri_nav`.
-- `sidebarPortal.ts` and `HandleInertiaRequests.php` untouched (0-name diff), so the
-  `officerNav` / `industri_nav` prop shapes are unchanged (TC-001 AC7, TC-002 AC6, TC-003 AC7).
-- `git diff --name-status origin/irfan_dev...HEAD` still shows the 7 paths at the committed
-  size (162/35) because the round is uncommitted; it becomes 188/36 when [Git] commits.
-  That is ship gate G1, not a delivery defect.
-- Evidence: `evidence/scope.txt`, `evidence/rev2-d2-patches.txt` §5.
+**Root cause.** The KPI 2-column rule and the sidebar drawer rule share the same boundary, and it
+is on the wrong side of 960:
 
-## 2. Restored Blade files — **PASS** (re-verified; no new Blade syntax possible)
+- `IndustriLayout.vue:507` — `.industri-shell .kpi-row { display:grid; grid-template-columns: repeat(4,1fr); }`
+- `IndustriLayout.vue:695` — `@media (max-width: 959px)` switches to 2 columns.
+- `app.css:867` — `@media (max-width: 959px)` is also where `.sidebar` becomes an off-canvas drawer.
 
-Blob-hash equality against `origin/irfan_dev`, not "modified back":
+At **960**: `matchMedia('(max-width:959px)')` is false, so the sidebar **stays in flow** (measured
+248px) **and** the KPI row stays at **4 columns**. `main-content` is 712px; padding 32/36 leaves a
+630px row. `repeat(4,1fr)` is `minmax(auto,1fr)`, so the auto minimum is each card's min-content
+width — the four tracks come out unequal (147.52 / 144.13 / 149.33 / 141.03) rather than 4 × 157.5.
 
-| file | origin blob | worktree blob | |
+Card content is then 101.52px (card 1) and 98.13px (card 2). The label "JUMLAH PERMOHONAN" at
+12.5px/700/1px letter-spacing measures **163.58px**; "DALAM PROSES" plus the 8px dot also exceeds
+the card. Both wrap to two lines: the label box grows 21px → 32px. `.kpi-lbl { min-height: 21px }`
+is a floor, not a cap, so the value row moves down 11px. Cards 1/2 values sit at y=101, cards 3/4 at
+y=90 — offset 69 vs 58. The same squeeze wraps the primary footer to 89px (chip 30px, link 54px).
+
+**Why Revision 2 missed it.** Rev 2 graded AC3 `CONDITION` from source only and deferred the
+rendered check to C5. The rendered audits that followed — the earlier one and **CR R5's own
+re-measure** — used a harness without the shell: `%TEMP%/kpi-harness/r5-notrans.html` is
+`.portal-shell > .main > .kpi-row` and contains **no `.sidebar` and no `.main-content`** (0
+occurrences of either). Its card widths are therefore `341.5px` at 1440 and `221.5px` at 960
+(`04-cr/pr-7-review-r5.md:59`); the delivered shell computes `265.5px` and `141-149px` at the same
+viewports. At 221.5px the 163.58px label fits on one line, so R5 measured `58/58/58/58` at 960 and
+declared F2 closed. The real 960 shell keeps the 242px sidebar in flow (the drawer rule ends at
+959) and has a 4px `main-content` scrollbar, leaving 101-103px of card content. The residual label
+wrap is only visible when the measurement reproduces the shell, not just the KPI row. That is the
+gap in Rev 2's method, and it is why Rev 3 rebuilds the harness with the sidebar, `body{margin:0}`,
+the real `main-content` padding and a tall filler that forces the scrollbar. CR R5's APPROVE is
+valid for F1/F2/F3 as measured; it does not cover D3.
+
+**Blast radius.** 960 is exactly the breakpoint edge; the 4-column layout with a 242px sidebar
+persists upward until the cards can hold a 163.58px label (roughly ≥1076px viewport). A 1024px
+measurement in the same harness shows the same failure (offsets 69 vs 58, label heights 32/21), so
+1024-1075 laptop/tablet widths are affected too. 1280 and 1440 pass.
+
+**Remedy (Dev/Design; QA does not prescribe the design choice):**
+
+- **(a, smallest)** move the KPI 2-column breakpoint from `max-width: 959px` to `max-width: 1023px`
+  — it then matches the sidebar drawer boundary and the officer shell's 1023 breakpoints, and the
+  89px footer squeeze disappears with it; or
+- **(b)** reserve two label lines for every card in the affected band
+  (`.kpi-lbl { min-height: 32px }` inside a 960-1075 media query); or
+- **(c)** `repeat(4, minmax(0, 1fr))` **plus** a label that cannot wrap (`nowrap` + ellipsis).
+  Equal tracks alone do not fix the wrap or the 11px shift.
+
+Re-measure 1440 / 960 / 480 and the 1024-1280 band after the fix. AC3's "values equal to the
+controller props" clause is unchanged by this report (bindings `total`, `dalamProses`, `approved`,
+`rejected` are untouched); the row fails on geometry regardless.
+
+## 3. TC-001 AC6 / TC-003 AC6 — PASS (static), re-verified after rounds 3-4
+
+Rounds 3-4 touch only the TC-001 KPI block (`IndustriLayout.vue` hunks `@@ -704,20 +704,13 @@`
+and `@@ -725,8 +718,16 @@`) and `Dashboard.vue`; the AC6 rules are untouched. Independent
+brace-matching parse of the delivered files:
+
+| Block | n | missing / extra / dup | min-width 44 `!important` | min-height 44 `!important` |
+|---|---|---|---|---|
+| industri sidebar `IndustriLayout.vue:739-744` | 5 | none | yes | yes |
+| industri topbar `IndustriLayout.vue:747-754` | 11 | none | yes | yes |
+| officer sidebar `app.css:8490-8496` | 5 | none | yes | yes |
+| officer topbar `app.css:8500` | 12 | none | yes | yes |
+
+- Only `min-width`/`min-height` are forced (8 `!important` declarations across the four rules);
+  no colour, type, padding or layout property is forced.
+- `.rvp-sidebar` is on the officer `<nav class="sidebar rvp-sidebar">` (`OfficerLayout.vue:152`);
+  `.rvp-topbar` on the officer `<header class="topbar rvp-topbar">`.
+- Evidence: `evidence/rev3-ac6-audit.txt`.
+
+## 4. Scope, additivity, provenance — PASS
+
+- `diff -rq -x node_modules -x .git` baseline vs delivery = **exactly 7 paths**; **0 Blade**;
+  no `app/`, `routes/`, `database/`, `resources/views/` path.
+- `app.css`: baseline 744,395 bytes → delivery 747,503 bytes (+3,108); the delivery prefix is
+  byte-identical to the baseline (`True`) and the append starts at the TC-003 `.rvp-*` banner —
+  **pure append**, 49 insertions / 0 deletions.
+- Official tree == git clone (`cmp`) for all 7 delivered files: **SAME ×7**.
+- 7 files vs `64c153fa`: **186 insertions / 35 deletions** (24/22, 49/0, 57/3, 3/3, 13/2, 31/2, 9/3).
+- Vue SFC compile, `@vue/compiler-sfc` 3.5.40, parse + `compileScript` + `compileTemplate` +
+  `compileStyle`: **PASS 5/5** (`IndustriLayout`, `OfficerLayout`, `Industri/Dashboard`,
+  `PilihSyarikat`, `Officer/Dashboard`). Evidence: `evidence/rev3-sfc.txt`.
+- PR #796 is **MERGED** (`88b150a4`, 07:45:47Z); the AC3 defect is on `irfan_dev`.
+- Evidence: `evidence/rev3-scope.txt`.
+
+## 5. Provenance residue — D2 closed as a method, artefacts stale (N-5)
+
+The D2 conclusion (patches generated from `git diff`, not hand-edited) still holds, but rounds 3-4
+changed two files after `changeset.md` was generated at 14:06, so the artefacts no longer describe
+the delivered tree:
+
+| file | current sha256 prefix / lines | changeset.md |
+|---|---|---|
+| `IndustriLayout.vue` | `a02131d6` / 758 | `43a65e8e` / 757 — **stale** |
+| `Industri/Dashboard.vue` | `22ee04dc` / 251 | `77f8d6b0` / 253 — **stale** |
+
+The other five hashes match. The two `*.patch` files and the 188/36 stat are also pre-round-3.
+**Documentation only** — the delivered bytes are the tree measured here. [Dev] should regenerate
+`changeset.md` + both patches from `64c153fa..88b150a4`; **[Git] must not quote the stale
+hashes/stat in the PR body or a release note.**
+
+## 6. New defect check — chip moved to `.kpi-foot` — PASS with observations
+
+- **No aria regression.** The chip is a `<span class="kpi-chip">` whose icon is `aria-hidden` and
+  whose text "PERLU TINDAKAN" is exposed; the link keeps its text and its arrow icon is
+  `aria-hidden`. Reading order is chip → link, which reads correctly.
+- **Footer wrap at 480:** footer 56px; chip 15px on its own line, link 36px (two lines) below.
+  No overflow. Acceptable.
+- **Footer at 960:** chip 30px (wraps "PERLU / TINDAKAN") and link 54px (three lines), footer 89px.
+  This is a symptom of the same 4-column squeeze as D3 and clears when the breakpoint is fixed.
+- **N-4 (observation, not an AC6 failure):** `.kpi-pautan` is 36px high at 480 and 18px at 1440.
+  AC6's scope is the sidebar and topbar only, so this is out of scope; but it is the card's only
+  new interactive control and a 44px floor would match the amendment's intent. Design call.
+
+## 7. Acceptance matrix (24 ACs: 17 PASS static · 6 CONDITION · 1 FAIL · 0 OPEN)
+
+| Task | AC | Verdict | Evidence (Rev 3 unless stated) |
 |---|---|---|---|
-| `resources/views/layouts/industri.blade.php` | `b11b8318` | `b11b8318` | MATCH |
-| `resources/views/components/layouts/industri.blade.php` | `cf6133bc` | `cf6133bc` | MATCH |
-| `resources/views/industri/dashboard.blade.php` | `c54a2bf1` | `c54a2bf1` | MATCH |
-| `resources/views/officer/dashboard.blade.php` | `42f0b39c` | `42f0b39c` | MATCH |
-| `resources/views/components/layouts/officer.blade.php` | `9524afa6` | `9524afa6` | MATCH |
+| TC-001 | AC1 nav completeness | **PASS (static)** | Rev 2 §3: 473/473 normalised lines, keys 10/10, labels 56/56, 25 gates, 38 tuples, Design Q2 order. `evidence/nav-audit.txt` |
+| TC-001 | AC2 active state | CONDITION (C5) | Nav template untouched; per-route proof needs the app |
+| TC-001 | **AC3 KPI cards** | **FAIL** | §2: 960px widths 147.52/144.13/149.33/141.03, label wrap 21→32, offsets 69/69/58/58. 1440 and 480 pass. `rev3-kpi-*` |
+| TC-001 | AC4 no content removed | CONDITION (C5) | Only card 2 label/footer changed; presence per fixture is a DOM check |
+| TC-001 | AC5 mobile | CONDITION (C5) | Source: 2 columns ≤959, `minmax(0,1fr)`; the 480 harness shows 2 × 211 and no h-scroll. Drawer + real staging still C5 |
+| TC-001 | AC6 touch targets | **PASS (static)** | §3: 11/11 topbar + 5/5 sidebar, both `min-*` 44px `!important` |
+| TC-001 | AC7 backend untouched | **PASS (static)** | 0 paths under `app/Http`, `routes/`, `database/`; `industri_nav` only. PHP suite C1 |
+| TC-001 | AC8 process | **PASS** | CR r5 APPROVE on file (F1/F2/F3); D3 was measured after it; this report is pass/fail per AC |
+| TC-002 | AC1 listing completeness | **PASS (static)** | Row template + `Sedang digunakan` pill unchanged; additive `pl-baris-emas` |
+| TC-002 | AC2 selection affordance | **PASS (static)** | One button per row, disabled while posting, spinner on the clicked row; observed state is C5 |
+| TC-002 | AC3 selection e2e | CONDITION (C5) | POST + redirect + flash need the app |
+| TC-002 | AC4 sidebar matches nav model | **PASS (static)** | Shared nav model; no item added for `pilih-syarikat` |
+| TC-002 | AC5 mobile | CONDITION (C5) | Stacked rows, full-width 44px buttons, transparent 3px current-row border; `scrollWidth` on staging is C5 |
+| TC-002 | AC6 backend untouched | **PASS (static)** | No `app/`, `routes/`, `database/` path. PHP suite C1 |
+| TC-002 | AC7 process | **PASS** | as above |
+| TC-003 | AC1 sidebar completeness | **PASS (static)** | One additive class `rvp-sidebar`; no item/label/url removed |
+| TC-003 | AC2 grouping semantics | **PASS (static)** | `Kerja saya` / `Untuk rujukan` and the `baca` predicate untouched |
+| TC-003 | AC3 active state | CONDITION (C5) | `aria-current`/`active` bindings unchanged; per-route proof needs the app |
+| TC-003 | AC4 KPI tiles | **PASS (static)** | `.rvp-tile` uniform 16px / 64px, primary 28px > secondary 16px, muted 0.35 baseline |
+| TC-003 | AC5 no panel removed | **PASS (static)** | Only the e-Lesen tile M2 three-way branch changed |
+| TC-003 | AC6 mobile | **PASS (static)** | §3: 12/12 topbar + 5/5 sidebar, both `min-*` 44px `!important`, `.rvp-sidebar` on the nav |
+| TC-003 | AC7 backend & contract | **PASS (static)** | 7-path list has no backend path; `officerNav` producer untouched. PHP suite C1 |
+| TC-003 | AC8 additive & reversible | **PASS (static)** | `app.css` append is one `.rvp-*` banner; revert = delete banner + 7 class attributes |
+| TC-003 | AC9 process | **PASS** | as above |
 
-`resources/views/industri/pilih-syarikat.blade.php` is absent from both `origin/irfan_dev`
-and the tree, and `git diff origin/irfan_dev -- resources/views/` is empty. Because the files
-are byte-identical to what the base already ships, no Blade syntax can have been introduced;
-`php -l` / `view:cache` add nothing here (**C1** is a formality, recorded not waived).
+## 8. Conditions — environment gates, not failures
 
-## 3. TC-001 — `/industri` dashboard + sidebar (8 ACs: 4 PASS · 4 CONDITION · 0 OPEN)
-
-| AC | Verdict | Evidence |
-|---|---|---|
-| AC1 nav completeness | **PASS (static)** | Normalised, comment-stripped line multisets **473 vs 473**, 0 only-in-base, 0 only-in-current. Keys 10/10, labels 56/56, `external => true` 5/5, `can` gate multiset identical (25), (label,route) tuple set identical (38). Output order = Design Q2: `RACUN → e-Premis → e-HTP → e-PCO → e-Iklan → e-Exam → e-Lesen LRMP → i-Services → e-Import → BAJA`; Akaun: `Profil → Ejen → Bayaran → Temujanji → Pratonton SRS (external) → Aplikasi Mudah Alih (external)`. Pure reorder, 0 lost / 0 duplicated / 0 url-changed. `evidence/nav-audit.txt` |
-| AC2 active state | **CONDITION (C5)** | The only template change in the nav is `:title` + an `sr-only`/`nav-luar` span on external leaves (`IndustriLayout.vue:227–228, 243, 247`); active-state logic untouched. Per-route proof needs the routes running. |
-| AC3 KPI cards | **CONDITION (C5)** | Source: 4 cards (`Dashboard.vue:150, 154, 179, 183`), exactly one `.kpi-utama` on `Dalam Proses` (Design Q1), chip `PERLU TINDAKAN` only when `tindakan.length > 0` (`:157`), footer `Link` → `/industri/permohonan` (`:167`), primary rule `.industri-shell .kpi.kpi-utama { border-top: 3px solid var(--el-biru) }` (`IndustriLayout.vue:729`), value bindings unchanged (`total`, `dalamProses`, `approved`, `rejected`). Value-vs-prop equality needs the page running. |
-| AC4 no content removed | **CONDITION (C5)** | The `Dashboard.vue` diff touches only the second card's label row and footer; onboarding card, action list, CiriBaharu/Soalan slots, recent table and empty state are untouched (diff hunk count: 1). Presence per fixture is a DOM check. |
-| AC5 mobile | **CONDITION (C5)** | Source: KPI row 2 columns for `max-width: 959px` (`IndustriLayout.vue:695`), covers 480; the ≤480 block sets `.kpi` padding and `.kpi-val` 32px for all four cards equally (`:734–737`); drawer contract untouched (`sidebarPortal.ts` unchanged). Drawer open/close and `scrollWidth <= innerWidth` need a browser. |
-| AC6 touch targets | **PASS (static)** — was OPEN [D1] | Rule `IndustriLayout.vue:737–743` (sidebar, 5/5) and `:745–753` (topbar, 11/11), both inside the existing `@media (max-width: 480px)` at `:734`, each with `min-width: 44px !important` + `min-height: 44px !important`. Full amendment set present once, 0 missing / 0 extra / 0 duplicate: topbar includes `.topbar-cari`, `.hdr-cari`, `.status-talian`, `.topbar-right > .btn-primary`, `.topbar-right > .btn-ghost`, `.prof-akaun`; sidebar includes `.brand-anchor`, `.nav-a`, `.nav-parent`, `.nav-child`, `.sidebar-togol`. Every control Rev 1 flagged is now covered where it renders (CTA 36×40, `.hdr-soalan` 40 tall, `.topbar-logo` 34 in the officer list, `.prof-akaun` 40 wide); the `!important` min-* beats the baseline (0,5,0) 36×40 rules. `.topbar-back` is `display: none` at ≤767 (`IndustriLayout.vue:704`), so it is not rendered at 480. `evidence/rev2-ac6-audit.txt` |
-| AC7 backend untouched | **PASS (static)** | 0 paths under `app/Http`, `routes/`, `database/`; `config/mylrmp-modules.php` diff is confined to `industri_nav`. `php artisan test` is **C1**. |
-| AC8 process | **PASS** | CR r4 approval on file, this report names pass/fail per AC, dual-write below. |
-
-## 4. TC-002 — `/industri/pilih-syarikat` picker (7 ACs: 5 PASS · 2 CONDITION)
-
-| AC | Verdict | Evidence |
-|---|---|---|
-| AC1 listing completeness | **PASS (static)** | Row template unchanged: `.ej-nama` + `.ej-meta` (SSM-conditional) at `PilihSyarikat.vue:38–39`; `Sedang digunakan` pill kept at `:41`. Only additive class `pl-baris-emas` on the current `<li>` (`:36`). |
-| AC2 selection affordance | **PASS (static)** | One `<button>` per row (`:42`); wordings `Teruskan dengan syarikat ini` / `Bertindak bagi syarikat ini` / `Sedang bertukar…`; `:disabled="!!memilih"` on every row; spinner `pl-spinner` rendered only on the clicked row (`:43–45`); `aria-busy` kept. The observed state machine is **C5**. |
-| AC3 selection works e2e | **CONDITION (C5)** | `router.post('/industri/pilih-syarikat', { syarikat: s.id })` unchanged (`:16–20`), `onFinish` clears `memilih`; redirect/flash/revisit need the app running. |
-| AC4 sidebar matches nav model | **PASS (static)** | Shared `IndustriLayout.vue` nav model is the TC-001 one; `/industri/pilih-syarikat` is not in `industri_nav` (0 items active) and Design Q2 confirms no agent item was added. |
-| AC5 mobile | **CONDITION (C5)** | Source: ≤480 rows stack, buttons full width `min-height: 44px`, meta `overflow-wrap: anywhere` (`:73–77`); current-row accent is a 3px *transparent* border on every row with colour only on `.pl-baris-emas` (`:69–70`), so rows stay aligned (N1). `scrollWidth <= innerWidth` is a rendered measurement. |
-| AC6 backend untouched | **PASS (static)** | No `app/`, `routes/`, `database/` path; validation/`EjenSyarikat` flow not in the diff. `php artisan test` is **C1**. |
-| AC7 process | **PASS** | as above. |
-
-Also present and correct: empty state `v-else` on `syarikat.length === 0` with icon,
-`Tiada syarikat dalam senarai`, sub-text and `Mohon mewakili syarikat` →
-`/industri/mewakili` (`:50–59`, not dead-ended), and
-`prefers-reduced-motion: reduce { .pl-spinner { animation: none } }` (`:78`, N2).
-
-## 5. TC-003 — `/pegawai` dashboard + sidebar (9 ACs: 8 PASS · 1 CONDITION · 0 OPEN)
-
-| AC | Verdict | Evidence |
-|---|---|---|
-| AC1 sidebar completeness | **PASS (static)** | `OfficerLayout.vue` diff is one line: `rvp-sidebar` added to the outer `<nav class="sidebar">` at `:152`. No item, label, url, child or caption removed or reworded; `rvp-nav` stays on `.sidebar-body` (`:157`); the `officerNav` producer is untouched. |
-| AC2 grouping semantics | **PASS (static)** | `Kerja saya` / `Untuk rujukan` split and the `baca` predicate are template logic that the diff does not touch. |
-| AC3 active state | **CONDITION (C5)** | `:aria-current`/`active` bindings unchanged; per-route proof needs the app. |
-| AC4 KPI tiles | **PASS (static)** | `.rvp-tile` on the module tiles (`Officer/Dashboard.vue:193`), uniform `padding: 16px` + `min-height: 64px` flex centre, primary `28px` > secondary `16px` (`.rvp-tile .tile-stat:nth-child(...)`, `app.css:8473–8478`), `rvp-tile-link` on e-Lesen (`:232`). Muted behaviour is the **baseline** rule, unchanged: `.tile-stat.muted { opacity: 0.35 }` at `app.css:1344` (byte-identical to baseline) and the banner contains **no** `display: none`. |
-| AC5 no panel removed | **PASS (static)** | Only the e-Lesen tile changed (M2 three-way `v-if / v-else-if`: >1 children → per-child buttons, `=== 1` → single `rvp-buka` link, `0` → no control, `Officer/Dashboard.vue:241–250`). `mulakan`, `PetiTugasan`, `PetaOperasiLangsung`, `PapanKetua`, `Studio Dokumen`, `PapanKemajuan`, CiriBaharu/Soalan untouched. |
-| AC6 mobile | **PASS (static)** — was OPEN [D1] | `app.css:8490–8495` (sidebar, 5/5) and `:8500` (topbar, 12/12), both inside the ≤480 block at `:8487`, each with both `min-*` `!important`. `rvp-sidebar` is on the officer `<nav>` (`OfficerLayout.vue:152`); `rvp-topbar` is on the header (`:203`). Topbar includes `.hdr-cari` (B1), `.topbar-cari`, `.status-talian`, `.topbar-logo`, `.prof-akaun`, `.topbar-right > .btn-primary`, `.topbar-right > .btn-ghost`; sidebar includes all five. Rules sit inside the `.rvp-*` banner (`:8458`–`:8505`) and are `.rvp-`-prefixed. The `!important` floor beats the baseline (0,5,0) 36×40 sizing. `evidence/rev2-ac6-audit.txt` |
-| AC7 backend & contract | **PASS (static)** | 7-path list has no `app/Http`, `routes/`, `database/`, no `HandleInertiaRequests`; `officerNav` shape unchanged. `php artisan test` is **C1**. |
-| AC8 additive & reversible | **PASS (static)** | `app.css` diff vs base is one insertion-only hunk inside the `.rvp-*` banner; every existing `.portal-shell` rule byte-identical. Banner `/* === TC-003 R3 revamp namespace (.rvp-*) ===` at `8458` to `/* === end .rvp-* === */` at `8505`; every non-comment, non-brace line inside starts with `.rvp-`. No `.module-grid`, no `.prof-btn`, no `display: none`. Revert = delete the banner + drop 7 `rvp-*` class attributes. |
-| AC9 process | **PASS** | as above. |
-
-## 6. Q3 amendment coverage — the AC6 evidence in one place
-
-Method: independent brace-matching parser (not the 03-dev check); each rule located by marker,
-selector read to `{`, body brace-matched, `:is()` list split on top-level commas and diffed
-against the amendment's own list per portal.
-
-| Block | n | missing / extra / dup | min-width 44 `!important` | min-height 44 `!important` | Location |
-|---|---|---|---|---|---|
-| industri sidebar | 5 | none | yes | yes | `IndustriLayout.vue:737–743`, inside `@media (max-width: 480px)` `:734` |
-| industri topbar | 11 | none | yes | yes | `IndustriLayout.vue:745–753`, same block |
-| officer sidebar | 5 | none | yes | yes | `app.css:8490–8495`, inside `@media (max-width: 480px)` `:8487` |
-| officer topbar | 12 | none | yes | yes | `app.css:8500`, same block |
-
-- Every enumerated class resolves to a rendered element (component roots included:
-  `CarianPantas.vue:234` `.hdr-cari`, `AlatOku.vue:239`, `PetaAliran.vue:287`,
-  `SoalanButang.vue:20`, `StatusTalian.vue:33`, `MenuProfil.vue:49` `.prof-akaun`,
-  `LocengNotifikasi` root via `:class="kelas"` = `btn-ghost notif-btn` / `notif-btn`).
-- Ancestry holds: the industri rule is scoped `.industri-shell .topbar`, the officer rule
-  `.rvp-topbar` on `<header class="topbar rvp-topbar">`, the officer sidebar rule
-  `.rvp-sidebar` on the outer `<nav>`; every target is a descendant.
-- `.topbar-back` (the only other interactive control in the bar) is `display: none` at
-  `max-width: 767px` (`IndustriLayout.vue:704`), so it is not rendered at 480 and is
-  correctly outside the audited set. `.topbar-div`, `.topbar-title`, `.topbar-sistem`,
-  `.nav-sec` are non-interactive.
-- `!important` inventory: 8 declarations across the four rules, all `min-width`/`min-height`
-  (industri `:741`, `:742`, `:751`, `:752`; officer `app.css:8493`, `:8494`, `:8500`);
-  no colour, type, padding, display or layout property forced. No competing `!important`
-  min-* exists on these elements.
-- Space-budget lines present in both blocks (`IndustriLayout.vue:755`,
-  `app.css:8502`), no `!important`; at ≤480 the `max-width: 1023px` rule `app.css:7847`
-  is the applicable competitor (0,1,0) against the new (0,2,0) selector, so the new rule
-  wins — the `min-width: 1024px` 16px rule does not apply. CR r4 §2 M2 reached the same
-  cascade result; QA re-read the four rules.
-- **M3 (accepted for AC6):** the new `min-height: 44px !important` on `.sidebar-togol`
-  overrides the existing 48px floor on the industri footer toggle (`IndustriLayout.vue:744`),
-  so that one row renders 44 instead of 48 at ≤480 (‑4px, industri only). AC6 requires
-  ≥44, so it passes; the 4px difference is a Design-intent question for the rendered pass
-  (C5), not a code defect. CR r4 §6 M3 records the same.
-
-## 7. Changeset / provenance — hashes **PASS**, [D2] **CLOSED**
-
-- **Hashes:** all 7 `sha256` prefixes and line counts match `03-dev/changeset.md`:
-  `d2bdf0cf`/583, `567a07dc`/8505, `43a65e8e`/757, `e7ca0ae1`/266, `77f8d6b0`/253,
-  `62ad6ee2`/79, `fdfb24a5`/270. Rev 1 nit **N-a is closed** (`app.css` now declared 8505
-  and measures 8505).
-- **Patches (the D2 test):** `git diff origin/irfan_dev` → sha256
-  `3c2c109621cd57bf…`, 27735 B. Both `mylrmp-tc001-003.patch` and
-  `mylrmp-tc001-003-vue.patch` have the **same sha256 and size** (byte-identical, `diff -q`
-  exit 0), md5 `a4d426a6c97d2656416e98449995f2d3` — matches `changeset.md` and CR r4 §5.
-  `git apply --check --reverse` → **exit 0** for both; forward on the tree → exit 1 for both
-  (expected: the tree is the post-image). The stale pre-fix `-vue` revision Rev 1 flagged is
-  gone; `*.stat.txt` now carry the live counts (46/49/59/6/19/33/12, 188/36).
-- **Static check:** QA re-ran `node 03-dev/checks/static-check.mjs` on the tree →
-  `ALL CHECKS PASSED`, exit 0; `--rev 4fd2bec8` → 25 failures, exit 1 (negative control
-  fails exactly on `.hdr-cari`, `.status-talian`, the sidebar set and `rvp-sidebar`).
-- **Residue (N-b, documentation only):** the "Provenance artefacts (D2 resolved)" note at
-  the top of `03-dev/README.md` (`:12–18`) still cites the superseded round's md5
-  `a8a0c6a2…` and "164 insertions, 35 deletions"; the accurate record is the TC-005 section
-  at `:224–256`. The two legacy files `checks/static-check-tc001-003.mjs` /
-  `checks/static-checks-tc001-003.txt` are also unlabelled. Neither touches the delivered
-  bytes; they must not be quoted in the PR body. Evidence: `evidence/rev2-d2-patches.txt`.
-
-## 8. Conditions — gates this node cannot run (not failures, not waived)
-
-| # | Gate | Why it cannot run here | Consequence if it fails |
+| # | Gate | Why it cannot run here | What it would prove |
 |---|---|---|---|
-| C1 | `php -l config/mylrmp-modules.php`, `php artisan view:cache`, `php artisan test` | no PHP binary, no `vendor/` | TC-001 AC7, TC-002 AC6, TC-003 AC7 cannot be signed green; the Blade-byte argument stays an argument |
-| C2 | `npm ci`, `npm run build` (or `npx vue-tsc --noEmit`) | no `node_modules/` | SFC/template/type regressions would surface only in CI |
-| C5 | Rendered audit in a browser: 480/390 tap targets both portals, `scrollWidth <= innerWidth`, per-route active state/KPI values, TC-002 POST state machine | QA mandate is static-only; no server is started on this node | AC6's own DOM-audit clause and the 7 ACs graded CONDITION stay unproven |
+| C1 | `php -l config/mylrmp-modules.php`, `php artisan view:cache`, `php artisan test` | no PHP binary, no `vendor/` | TC-001 AC7, TC-002 AC6, TC-003 AC7 |
+| C2 | `npm ci`, `npm run build` (`npx vue-tsc --noEmit` if wired) | no build run on this node (the `88b150a4` build is [Dev]'s artefact, not QA's) | bundle/type regressions; SFC compile is already PASS in §4 |
+| C5 | Served-app audit: auth, `/industri`, `/industri/pilih-syarikat`, `/pegawai`; 480/390 tap-target DOM audit, `scrollWidth <= innerWidth`, active state, KPI values, TC-002 POST/redirect | QA's browser work here is a static harness; no server/auth on this node | AC6's own "0 violations in the DOM audit" clause and the 6 CONDITION rows |
 
-**What QA would run on a CI/browser host** (full command list in
-`evidence/rev2-runtime-gates.txt`):
-
-1. **C1, PHP host:** `composer install --no-interaction --prefer-dist`;
-   `php -l config/mylrmp-modules.php`; `php artisan view:cache` (compiles the 5 restored
-   Blade views); `php artisan test` (full suite, at minimum the industrial/pegawai features).
-   Expect 0 syntax errors, Blade compile OK, suite green.
-2. **C2, Node host:** `npm ci`; `npm run build` (Vite compiles all 7 changed files);
-   `npx vue-tsc --noEmit` if wired. Expect exit 0 for all three.
-3. **C5, browser host:** serve the app, log in as company and officer, open `/industri`,
-   `/industri/pilih-syarikat`, `/pegawai` at 1440/960/768/480/390; at **480 and 390** run the
-   amendment §6 snippet verbatim (all 16 selectors) and assert **0 elements under 44×44**
-   and `document.documentElement.scrollWidth <= window.innerWidth` on both portals.
-   On the same runs: active nav per route (TC-001 AC2, TC-003 AC3), KPI values equal props
-   (AC3), no panel/content lost (AC4), drawer open/close (AC5), company-row click → all row
-   buttons disabled, spinner only on the clicked row, POST `/industri/pilih-syarikat`,
-   redirect + flash (TC-002 AC3/AC5). Capture a PNG per AC/width plus the console text under
-   `05-qa/evidence/`. Measure `.sidebar-kaki .sidebar-togol` at 480 to confirm the M3 44px
-   result and ask Design whether the 48px footer row was intended.
+C5's KPI-geometry slice **has now been executed** in the static harness (§2) — that is what
+produced D3. The remaining C5 work is the real app, auth, routes and the full DOM audit.
 
 ## 9. Open items / hand-offs
 
-1. **[Git] G1 — commit the 3-file round as delivered** on `TC-001-003/gui-revamp` on top of
-   `4fd2bec8`; no amend, no rebase, no force-push; PR #796 stays draft, human merges. The
-   acceptance fingerprint is the 7 hashes in §7. This is a ship gate, not a QA condition.
-2. **N-b — `03-dev/README.md` top provenance note** still cites the pre-widening md5/stat.
-   Correct it (or date it as superseded) before [Git] quotes the README in the PR body; the
-   TC-005 section and `changeset.md` are accurate.
-3. **M3 — 44 vs 48px on the industri sidebar footer toggle**: confirm intent in the C5
-   rendered pass; if 48 was intended, the one-line remedy is
-   `.industri-shell .sidebar-kaki .sidebar-togol { min-height: 48px !important; }` at
-   `IndustriLayout.vue:744`. Does not fail AC6 either way.
-4. **Observation, no action** — Design Q7 rule 3 words the link-tile control as "Buka"; the
-   M2 fix labels it with the child's destination instead. CR approved this; recorded so it is
-   not re-litigated.
-5. **No blockers; nothing escalated.** D1 and D2 are closed; CR r4 approved the round.
+1. **D3 (blocking, shipped): TC-001 AC3 at 960px.** Fix round 5 required. Candidate fixes in §2.
+   On `irfan_dev` at `88b150a4`; QA sign-off withheld. Group + @devops alerted.
+2. **N-5 (documentation):** `03-dev/changeset.md` and both patch files are stale after rounds 3-4;
+   regenerate from `64c153fa..88b150a4` before quoting hashes/stat anywhere.
+3. **N-4 (observation):** `.kpi-pautan` hit area 36px at 480 — out of AC6 scope; Design call.
+4. **M3 (carried):** the `min-height: 44px !important` floor on `.sidebar-togol` overrides the
+   48px footer row at ≤480 (industri only). AC6 requires ≥44, so it passes; confirm intent in C5.
+5. **N-1 (observation):** cards 1/3/4 compute a 3px **transparent** top border (no 1px grey top
+   hairline; the other three sides stay 1px `rgb(228,231,236)`). This is what round 4 delivered and
+   it is what keeps the baselines equal. The task brief's "cards 1/3/4 1px" expectation does not
+   match the rule; no action unless Design wants a hairline (then use an inset shadow, not a 1px
+   border, or the 2px offset returns).
+6. D1 (tap targets) and D2 (patch provenance) remain closed; no other blockers.
 
 ## 10. Evidence index (`projects/mylrmp/05-qa/evidence/`)
 
 | File | Content |
 |---|---|
-| `scope.txt` | Rev 1 name-status/stat vs `origin/irfan_dev`, `status -uall`, backend-path grep, Blade blob equality, orphan view absence |
-| `nav-audit.txt` | 473/473 normalised line multisets, keys/labels/external/can counts, gate + tuple diffs, resulting order, PHP delimiter balance |
-| `ac-source-audit.txt` | Rev 1 KPI/AC source audit, topbar enumeration vs rendered controls, TC-002 signals, TC-003 `rvp-*` usage, muted `.35`, banner bounds |
-| `changeset-integrity.txt` | Rev 1 sha256 vs `changeset.md`, line counts, patch comparison, stale static-check record |
-| `patch-provenance.txt` | Rev 1 `git apply --check --reverse` exit codes per patch |
-| `runtime-gates.txt` | Rev 1 toolchain probe and static substitutes |
-| `rev2-ac6-audit.txt` | **Rev 2**: independent `:is()` parse of the four amended blocks (missing/extra/dup), `!important` inventory, element resolution + ancestry, hidden `.topbar-back`, cascade table, M3 |
-| `rev2-d2-patches.txt` | **Rev 2**: live-diff/patch sha256 + md5, reverse/forward apply exits, stat and hash tables vs changeset, tree shape, static-check green + negative control, N-b residue |
-| `rev2-runtime-gates.txt` | **Rev 2**: C1/C2/C5 probes and the exact command list a CI/browser host should run |
+| `rev3-kpi-measure.json` | Raw getBoundingClientRect/getComputedStyle output, 1440/960/480 (widths, heights, offsets, borders, colours, footer, chip, link) |
+| `rev3-kpi-measure.txt` | Readable table + per-width verdict + border note |
+| `rev3-kpi-1440.png`, `rev3-kpi-960.png`, `rev3-kpi-480.png` | Chromium screenshots of the harness at the three widths |
+| `rev3-analysis.txt` | D3 root cause with source line references, why Rev 2 missed it, remedy options |
+| `rev3-ac6-audit.txt` | Independent `:is()` parse of the four AC6 blocks, `!important` inventory, ancestry; scope re-run |
+| `rev3-scope.txt` | 7-path diff, 0 Blade, `app.css` prefix equality, official==clone, git/PR state, hashes vs changeset |
+| `rev3-sfc.txt` | `@vue/compiler-sfc` 3.5.40 parse/script/template/style results, 5/5 PASS |
+| `rev3-harness.html`, `rev3-harness-build.py` | The exact harness and its generator (loads the delivery `app.css` + the real layout `<style>`) |
+| `rev3-r5-harness.html` | CR R5's `r5-notrans.html` as measured (`.portal-shell > .main > .kpi-row`, no `.sidebar` / `.main-content`), kept to document the 960 gap |
+| `TC-001-004-report-rev2.md` | The superseded Revision 2, kept for the audit trail |
 
 ## 11. Sign-off
 
 ```
-[QA] CONDITIONAL PASS — TC-001..TC-004 / PR #796 (Rev 2, Q3 amendment re-audit)
-     24 ACs: 17 PASS (static) · 7 CONDITION (C1 PHP, C2 build, C5 rendered) · 0 OPEN
-     D1 CLOSED: TC-001 AC6 and TC-003 AC6 PASS (static) — 11/11 and 12/12 topbar,
-                5/5 sidebar in both portals, both min-* 44px !important, .rvp-sidebar on nav.
-     D2 CLOSED: both patches == git diff origin/irfan_dev (sha256 3c2c1096…), reverse-apply exit 0.
-     Sign-off is conditional on the three environment gates only; no code defect is open.
-     PR #796 stays draft until C1/C2/C5 are green and [Git] commits the 3-file round.
-     Signed: [QA] · 2026-12-08 · node workforce-win11 · static verification only, no server run.
+[QA] Rev 3 - FAIL, sign-off withheld (TC-001 AC3 FAIL, 3 conditions).
+     24 ACs: 17 PASS (static) · 6 CONDITION (C1 PHP, C2 build, C5 rendered) · 1 FAIL · 0 OPEN
+     D3: at 960px the 242px in-flow sidebar + 4-column repeat(4,1fr) leave unequal tracks
+         (147.52/144.13/149.33/141.03); card 1/2 labels wrap (21->32px) and their values
+         sit 11px lower (offset 69 vs 58). 1440 and 480 pass (58/58/58/58; 52/52/52/52).
+     State: PR #796 MERGED to irfan_dev at 07:45:47Z, merge commit 88b150a4.
+     Fix round 5 required; re-measure 1440/960/480 + the 1024-1280 band.
+     Signed: [QA] · 2026-12-08 · node workforce-win11 · static harness + source verification, no server run.
 ```
