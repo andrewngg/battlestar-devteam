@@ -1,0 +1,40 @@
+name: ci
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate repo structure and agent configs
+        shell: pwsh
+        run: ./scripts/validate.ps1 -Quiet
+
+  docs-language:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Enforce English-only docs and shared rules
+        shell: pwsh
+        run: |
+          $files = @(
+            Get-Item README.md,
+            Get-Item config/team-rules.md,
+            Get-Item config/hub.yaml
+          )
+          $bad = @()
+          foreach ($f in $files) {
+            $text = Get-Content -LiteralPath $f.FullName -Raw -Encoding UTF8
+            if ($text -match '[\u4e00-\u9fff]') { $bad += $f.FullName }
+          }
+          if ($bad.Count -gt 0) {
+            $bad | ForEach-Object { Write-Host "::error file=$_::Non-English characters in an English-only file" }
+            exit 1
+          }
+          Write-Host "language check passed"

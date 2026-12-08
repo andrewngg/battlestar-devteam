@@ -1,0 +1,41 @@
+﻿# BattleStar DevTeam - Hub + node configuration
+# Everything here is non-secret except join_code. Keep local overrides in
+# config/hub.local.yaml (gitignored).
+
+hub:
+  display_name: BattleStar DevTeam
+  url: http://localhost:8080
+  group_id: battlestar-devteam
+  join_code: CHANGE-ME
+  push_endpoint: /groups/{group_id}/messages
+  # How long a single push may block before it is treated as a failed delivery.
+  push_timeout_seconds: 10
+  # Messages that fail to push are queued in log/hub/ as pending-*.json.
+  offline_queue: true
+
+node:
+  # Unique per machine, e.g. leader-win11, dev-win11-lab.
+  identity: CHANGE-ME-NODE
+  hostname: win11-desktop
+  timezone: Asia/Kuala_Lumpur
+
+project:
+  root: projects
+  template: _template
+
+language:
+  # Hard default for all inter-agent communication and repo content.
+  default: en
+  # Translators override their working language in their own agent yaml.
+  translators:
+    trans-ms: ms
+    trans-en: en
+    trans-zh: zh
+
+output:
+  # Every deliverable is mirrored to CLI + Hub + project dir.
+  dual_write: true
+  cli_log: "projects/{slug}/log/cli/{agent}_{date}.log"
+  hub_log: "projects/{slug}/log/hub/{date}_group.log"
+  commit_on_write: true
+

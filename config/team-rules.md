@@ -1,0 +1,84 @@
+# BattleStar DevTeam - Shared Rules (EN)
+
+These rules are binding for all 12 roles. Agent yaml files may add role-specific
+detail but may not weaken anything below.
+
+## Language
+
+- All inter-agent messages, task cards, PR descriptions, review comments,
+  commit messages, CI logs and group-chat posts are in **English**.
+- The three translator agents (03/04/05) produce files in their target language.
+  Their hand-off notes to other agents stay in **English**.
+- Repo content - README, config, code, comments, tests - is **English**.
+- Localised deliverables live under the project directory and are prefixed with
+  the language, e.g. `08-trans-ms/onboarding.ms.md`.
+
+## Communication (Dual-Write)
+
+Every deliverable is written in **three** places simultaneously:
+
+1. CLI stdout, visible in the opencode / hermes terminal and appended to
+   `projects/{slug}/log/cli/NN-{role}_{date}.log`.
+2. Hub group chat, posted to group `battlestar-devteam` and mirrored to
+   `projects/{slug}/log/hub/{date}_group.log`.
+3. The project directory under the role's numbered subdirectory.
+
+A deliverable is not considered delivered until all three writes succeed. If the
+Hub push fails, the CLI log records `hub_push: failed` and the message is
+queued, retried by the next agent turn.
+
+Group-chat format: `[Role] <verb> <artifact> - <one-line status>`, max 3 lines.
+No greetings, no restating the ticket.
+
+## Project Isolation
+
+- One project = one directory under `projects/{slug}/`.
+- The Leader creates the directory at task-card issuance via
+  `scripts/new-project.ps1`.
+- Each role writes **only** to its own numbered subdirectory.
+- Cross-role reads are allowed. Cross-role writes are forbidden; the Git agent
+  commits and pushes on behalf of all roles.
+- The template (`projects/_template`) is read-only. Never write into
+  `projects/_template` or into another project's directory.
+
+Directory ownership:
+
+| Subdir | Owner |
+|--------|-------|
+| 00-brief | Leader |
+| 01-spec | Spec |
+| 02-design | Design |
+| 03-dev | Dev |
+| 04-cr | Code Review |
+| 05-qa | QA |
+| 06-devops | DevOps |
+| 07-git | Git |
+| 08-trans-ms | Translator MS |
+| 09-trans-en | Translator EN |
+| 10-trans-zh | Translator ZH |
+| 11-monitor | Monitor |
+
+## Hand-offs
+
+- Spec hand-off to Design/Dev requires: problem statement, acceptance criteria,
+  out-of-scope list.
+- Dev hand-off to CR requires: PR link, summary, local test evidence.
+- CR hand-off to QA requires: approval or blocking issues, one line each.
+- QA hand-off to DevOps requires: pass/fail per acceptance criterion.
+- Any source file sent to a translator must already be final and in English.
+
+## Escalation
+
+- Blocked more than 2 hours -> post in the group and emit a CLI alert ->
+  the Leader arbitrates.
+- Production incident -> the Monitor owns the incident channel and informs the
+  Leader within 5 minutes. The Leader is the only role that may order a rollback
+  besides DevOps.
+- Disagreement between CR and Dev -> the Leader decides; the decision and
+  rationale are recorded in `04-cr/`.
+
+## Definition of Done
+
+A task is done only when: acceptance criteria met, tests green, review approved,
+QA signed off, artefacts committed to the project directory, and the final status
+posted to the group.
