@@ -1,0 +1,93 @@
+# QA Rev 2 - AC6 (TC-001 / TC-003) static audit - Q3 amendment sections 3.1/3.2
+# node workforce-win11 - 2026-12-08 - static only, no server, no browser
+# tree C:/Users/Admin/work/mylrmp2 - branch TC-001-003/gui-revamp
+# HEAD 4fd2bec8 + the uncommitted 3-file round (app.css, IndustriLayout.vue, OfficerLayout.vue)
+#
+# Method: independent brace-matching parser (NOT the 03-dev static-check). Each rule is located
+# by marker, its selector is read up to '{', the body is brace-matched, the :is() list is split
+# on top-level commas, and the resulting set is diffed against the amendment's own list per
+# portal (02-design/TC-001-003-amendment-q3.md sections 2/3.1/3.2).
+
+block              n   missing extra dup   pins: min-width/min-height 44px !important   inside @media (max-width: 480px)   location
+industri sidebar   5   []      []    []    1 / 1                                          yes                                IndustriLayout.vue:737-743
+industri topbar   11   []      []    []    1 / 1                                          yes                                IndustriLayout.vue:745-753
+officer sidebar    5   []      []    []    1 / 1                                          yes                                app.css:8489-8495
+officer topbar    12   []      []    []    1 / 1                                          yes                                app.css:8499-8500
+
+Delivered sets (normalised):
+industri sidebar :is(.brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol)
+industri topbar  :is(.topbar-menu, .topbar-cari, .hdr-cari, .hdr-oku, .hdr-peta, .hdr-soalan,
+                     .status-talian, .notif-btn, .topbar-right > .btn-primary,
+                     .topbar-right > .btn-ghost, .prof-akaun)
+officer sidebar  :is(.brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol)
+officer topbar   :is(.topbar-menu, .topbar-cari, .hdr-cari, .notif-btn, .hdr-oku, .hdr-peta,
+                     .hdr-soalan, .status-talian, .topbar-logo, .prof-akaun,
+                     .topbar-right > .btn-primary, .topbar-right > .btn-ghost)
+
+Selector order inside :is() is irrelevant to matching; set equality is what the amendment
+requires (every listed selector present exactly once). missing/extra/dup are all empty.
+
+.tmp check: the four blocks are the only rules in either file where min-width/min-height is
+forced (grep "min-(width|height):.*!important"):
+  app.css:8493, :8494, :8500 (two declarations on one line)
+  IndustriLayout.vue:741, :742, :751, :752
+  -> 8 declarations, all min-width/min-height; no colour, type, padding, display or layout
+     property is forced. Exactly 2 per rule.
+
+Element resolution (every enumerated class exists on a rendered element):
+  .topbar-menu        button  IndustriLayout.vue:272, OfficerLayout.vue:204
+  .topbar-cari        div     IndustriLayout.vue:294, OfficerLayout.vue:217 (flex wrapper)
+  .hdr-cari           button  CarianPantas.vue:234 (inside .topbar-cari)
+  .hdr-oku            button  AlatOku.vue:239
+  .hdr-peta           button  PetaAliran.vue:287
+  .hdr-soalan         button  SoalanButang.vue:20
+  .status-talian      div     StatusTalian.vue:33 (position: fixed; inside .topbar-right)
+  .notif-btn          button  LocengNotifikasi root, class passed via :class="kelas":
+                              IndustriLayout.vue:301 "btn-ghost notif-btn", OfficerLayout.vue:224 "notif-btn"
+  .topbar-right > .btn-primary  Link  IndustriLayout.vue:307 (direct child of .topbar-right :296)
+  .topbar-right > .btn-ghost    same LocengNotifikasi root as .notif-btn (industri, direct child);
+                                officer has no .btn-ghost child -> harmless no-op, .notif-btn matches
+  .topbar-logo        Link    OfficerLayout.vue:207 (inside header.topbar.rvp-topbar :203)
+  .prof-akaun         button  MenuProfil.vue:49 (inside .topbar-right)
+  sidebar hooks: brand-anchor IndustriLayout.vue:188 / OfficerLayout.vue:155;
+                 nav-a .nav-parent IndustriLayout.vue:204 / OfficerLayout.vue:170;
+                 nav-a .nav-child IndustriLayout.vue:223 / OfficerLayout.vue:179-180;
+                 sidebar-togol IndustriLayout.vue:257 / OfficerLayout.vue:194
+
+Ancestry (the rule must actually reach the control):
+  industri rule is ".industri-shell .topbar :is(...)" - the div.topbar at IndustriLayout.vue:268
+  contains .topbar-cari (:294), .topbar-right (:296) and every component above.
+  officer rule is ".rvp-topbar :is(...)" - rvp-topbar is on header.topbar (OfficerLayout.vue:203);
+  .topbar-logo, .topbar-cari, .topbar-right and every component above are its descendants.
+  officer sidebar rule is ".rvp-sidebar :is(...)" - rvp-sidebar is on the outer nav
+  (OfficerLayout.vue:152); all five hooks are inside it.
+
+Completeness at 480 px - interactive controls NOT enumerated:
+  .topbar-back (IndustriLayout.vue:284) is display:none at max-width: 767px
+  (IndustriLayout.vue:704, inside "@media (max-width: 767px)"), so it is not rendered at
+  480/390 and is correctly outside the audited set. .topbar-div is a non-interactive divider.
+  .topbar-title / .topbar-sistem / .nav-sec are non-interactive. No other rendered
+  button/link exists in either sidebar or topbar.
+
+Cascade (why the floor now bites):
+  baseline <=480  app.css:7831 width/min-width 36px, :7814 height/min-height 40px
+                  selector .portal-shell:is(.pegawai-shell,.industri-shell) .topbar :is(...) - (0,5,0)
+  industri rule   .industri-shell .topbar :is(...) - (0,4,0), 44px !important
+  officer rule    .rvp-topbar :is(...) - (0,3,0), 44px !important
+  An !important min-* beats any non-important min-* regardless of specificity, so the used box
+  is max(declared width 36, min-width 44) = 44 wide and max(height 40, min-height 44) = 44 tall.
+  No other !important min-width/min-height exists on these elements (grep above), so there is
+  no competing important declaration.
+
+Existing larger floors checked (skill rule: an !important floor can LOWER a larger floor):
+  .sidebar-kaki .sidebar-togol: app.css:909 height 44px + IndustriLayout.vue:744
+  min-height 48px -> rendered 48 before this round. The new min-height: 44px !important wins,
+  so the used height becomes 44 (CR r4 M3: -4px, industri only, <=480 only). AC6 still passes
+  (44 >= 44); recorded as a Design-intent question for the rendered pass, not an AC6 failure.
+  .nav-a rail rows app.css:7724 40x40 -> 44x44 (grow, intended by amendment section 2 row 12).
+  .prof-akaun already min-height 44 (app.css:7851); min-width 44 added (40 -> 44). No other
+  enumerated control has a floor above 44 that this rule could lower.
+
+Result: TC-001 AC6 and TC-003 AC6 have no static contradiction left. Both are PASS (static).
+The rendered measurement (amendment section 6 JS at 390 and 480, both portals, plus
+scrollWidth <= innerWidth) remains gate C5 - no browser on this node.
