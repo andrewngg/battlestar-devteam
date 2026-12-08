@@ -69,6 +69,15 @@ numbered subdir; [Git] commits on behalf of all roles.
   full rationale and constraints: `00-brief/ruling-pr7-r3-m1-amendment-scope.md`. PR #796 stays
   draft; no amend, no force-push, no merge.
 
+- D4 — Closure and translation (2026-12-08 14:45): final English report written and **frozen** at
+  `00-brief/final-report.en.md` (sha256 `5bd83510…`, 18 897 B, 9 sections, 12 tables) as the single
+  source. Translations commissioned as **TC-006** — *not* TC-005 as first drafted, because TC-005
+  was already issued at 14:05 for the Q3 amendment close-out. Card
+  `00-brief/TC-006-final-report-translations.md`, one brief three owners:
+  [Trans-MS] → `08-trans-ms/final-report.ms.md`, [Trans-EN] → `09-trans-en/final-report.en.md`,
+  [Trans-ZH] → `10-trans-zh/final-report.zh.md`. Due 2026-12-09 12:00. **Project not closed**;
+  no project-closed status until all three files exist and pass the T1-T6 check.
+
 ## Risks / open questions
 - R1: Blade vs Inertia path ambiguity (gated by D1).
 - R2: Agent view — no Blade file confirmed for /industri/pilih-syarikat yet; [Spec]

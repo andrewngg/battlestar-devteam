@@ -15,3 +15,14 @@
 [Leader] Task card TC-005 issued: Q3 amendment close-out - owner Dev, due 2026-12-09 14:00, CR r4 within 2h, QA gate C5 at 390 and 480px both portals. Diff stays at 7 files, 0 new files.
 [Leader] PR #796 stays draft; no amend, no force-push, no merge. Ruling + card: projects/mylrmp/00-brief/ruling-pr7-r3-m1-amendment-scope.md, 00-brief/TC-005-q3-amendment-closeout.md.
 2026-12-08T14:03:43.8692708+08:00 [01-leader] artifact: projects/mylrmp/00-brief/
+2026-12-08T14:03:57.9201087+08:00 ["[Leader]"] launched backend=hermes exit=0
+2026-12-08T14:03:57.9201087+08:00 ["[Leader]"] "[Leader]" task done - C5 at 390 and 480px on both portals.
+2026-12-08T14:03:57.9412639+08:00 [01-leader] "[Leader]" task done - C5 at 390 and 480px on both portals.
+2026-12-08T14:45:26+08:00 [01-leader] PROJECT CLOSURE STEP 1 - final report frozen
+[Leader] Frozen English source: projects/mylrmp/00-brief/final-report.en.md (sha256 5bd83510cbcfa5f2c488cda11d53012030a1bb622c3227157d4a481b1accc7ee, 18897 B, 266 lines, 9 sections, 7 subsections, 12 tables). No edits after this write.
+[Leader] Report content: scope (3 portal views, live Inertia/Vue path); delivered change set 7 files / +188 -36 vs irfan_dev 64c153fa; decisions D1-D3 and rulings B1-B3, M1-M3/M5 (M4 not used), N1-N3, Q3 amendment 3.1/3.2 with 5/11/5/12 selector coverage; CR r4 APPROVE; QA Rev2 CONDITIONAL PASS 24 AC = 17 PASS static / 7 CONDITION / 0 OPEN; ship state branch TC-001-003/gui-revamp @ 3a40ec1a, PR #796 draft, base irfan_dev; residual gates C1 php / C2 build / C5 rendered 390-480px; risks M3 4px, rail 40->44, amendment section 5 margin premise, N-b doc residue, no deploy record.
+[Leader] Verified before writing: gh pr view 796 -> OPEN isDraft true base irfan_dev headRefOid 3a40ec1ab4a87cc6914f39b44758f743ade0558e changedFiles 7 +188 -36; git diff --name-status origin/irfan_dev...HEAD = exactly 7 paths, 0 under resources/views.
+[Leader] PROJECT CLOSURE STEP 2 - translation task card issued as TC-006 (TC-005 was already issued 14:05 for the Q3 amendment close-out; numbering recorded as D4 in 00-brief/mylrmp-gui-revamp.md).
+[Leader] TC-006 one brief, three owners, due 2026-12-09 12:00: [Trans-MS] -> 08-trans-ms/final-report.ms.md; [Trans-EN] -> 09-trans-en/final-report.en.md; [Trans-ZH] -> 10-trans-zh/final-report.zh.md. Invariants: 9 sections / 7 subsections / 12 tables / identical numbers, dates, hashes, links, selectors; no added facts; source never edited.
+[Leader] Project NOT closed. No project-closed status until T1-T6 pass: three files exist, complete, mutually consistent.
+[Leader] hub_push: queued (404, no group messages route) - retry next turn.
