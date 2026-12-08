@@ -5,7 +5,7 @@
   "repo": "developer-unijaya/mylrmp2",
   "watch_spec_rev": 2,
   "pr": 796,
-  "last_ok_tick": "2026-12-08T17:02:48+08:00",
+  "last_ok_tick": "2026-12-08T18:03:11+08:00",
   "last_ok_tick_channel": "cron",
   "last_tick_result": "ok",
   "state": "MERGED",
@@ -20,25 +20,27 @@
   "mergedWithoutCommand": true,
   "mergeCommitOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
   "prSuperseded": true,
-  "prSupersededReason": "irfan_dev contains the task-branch head (compare from 88b150a4 -> status=ahead, ahead_by=1, behind_by=0); the PR compares nothing.",
+  "prSupersededReason": "irfan_dev contains the task-branch head (compare from 88b150a4 -> status=ahead, ahead_by=3, behind_by=0); the PR compares nothing.",
   "taskBranchHead": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
   "taskBranchAdvancedThisRound": false,
   "tracking_branch": {
     "name": "irfan_dev",
-    "head": "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
-    "headShort": "5fb318e5",
-    "headDate": "2026-12-08T08:19:05Z",
-    "headSubject": "fix(ui): 2-up KPI band 960-1240px + .rvp-* banner above screen anchors (QA run-1 F-2/D3)",
-    "version": "V2",
-    "previousHead": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+    "head": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+    "headShort": "163e8b84",
+    "headDate": "2026-12-08T09:22:31Z",
+    "headSubject": "Revert \"fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles\"",
+    "version": "post-V2 (two commits: fix 763795fa + revert 163e8b84; net tree identical to V2)",
+    "previousHead": "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
     "containsTaskHead": true,
     "diverged": false
   },
-  "irfanDevHead": "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
+  "irfanDevHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
   "seenIrfanDevShas": [
     "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
     "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
-    "5fb318e5ffd6695480ea3561bc69bc5dad846e53"
+    "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
+    "763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa",
+    "163e8b84a0d141da4c0ff5a4655d4290b735f475"
   ],
   "liveSurface": "irfan_dev (tracking-branch head) - further pushes are the version events",
   "statusChecks": [],
@@ -55,30 +57,30 @@
     "hub:2026-12-08T16:36:43.7727821+08:00#09-qa"
   ],
   "reverifyTick": {
-    "at": "2026-12-08T17:04:07+08:00",
-    "delta_since": "2026-12-08T17:02:48+08:00",
+    "at": "2026-12-08T18:03:17+08:00",
+    "delta_since": "2026-12-08T18:03:11+08:00",
     "delta": "none",
     "triggers": [],
     "state_advanced": false,
-    "note": "Duplicate slot: dispatched in parallel with the 17:02:48 tick that owns the E12 report for 5fb318e5. Re-read all five surfaces read-only, found no change, raised no second alert. Only seenInboundRefs was extended (hub [Git] 16:19-16:20 and [QA] 16:36 items)."
+    "note": "Duplicate slot: dispatched in parallel with the boundary cron tick 18:02:58-18:03:11 that owns the E12 report for head 163e8b84 (and the E11 observation on the reverted fix 763795fa). Re-read all five surfaces read-only at 18:03:20-18:04:11, re-derived every handed-in value from gh, found the same facts; raised no second alert and did not re-report the SHA. Only this object was written; irfanDevHead/seenIrfanDevShas were left as the owning tick set them."
   },
   "hasIssuesEnabled": false,
   "issuesSurface": "disabled",
   "lastChecked": {
-    "at": "2026-12-08T17:02:48+08:00",
+    "at": "2026-12-08T18:03:11+08:00",
     "state": "MERGED",
     "isDraft": true,
     "headRefOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
     "reviews": 0,
     "comments": 1,
     "hasIssuesEnabled": false,
-    "irfanDevHead": "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
+    "irfanDevHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
     "irfanDevCompare": {
       "status": "ahead",
-      "ahead_by": 1,
+      "ahead_by": 2,
       "behind_by": 0
     },
-    "delta": "E12: irfan_dev 88b150a4 -> 5fb318e5 (V2); PR surfaces unchanged"
+    "delta": "E12: irfan_dev 5fb318e5 -> 163e8b84 (fix 763795fa 09:08:31Z then revert 163e8b84 09:22:31Z); net tree 0c1361cc identical to V2, compare files=0 (E11 observation). PR surfaces unchanged."
   },
   "watchedSurfaces": [
     "pr#796 (terminal - MERGED, superseded)",
@@ -102,5 +104,5 @@
   "baselineTickUtc": "2026-12-08T07:32:41Z",
   "baselineSnapshot": "projects/mylrmp/11-monitor/2026-12-08-baseline.md",
   "openSpecQuestion": "E5 says 'report once, then close the watch'; rev 2 plus the D8 tick instruction say the watch continues on irfan_dev. Watch kept OPEN on irfan_dev; the E5 close clause was held, not executed. [Leader] to record or amend in 00-brief/.",
-  "notes": "Dedupe ledger. An item is reported once, on the tick that first sees its id. Re-reading must be idempotent: same state in, zero messages out. State is NOT advanced on a failed tick (E10) - the next good tick reports the accumulated delta once. Post-merge the PR surfaces are terminal: only an irfan_dev head change (E12), divergence (E14) or an issues flip (E9) can fire again. Observed at 17:02 tick: V2 (5fb318e5) landed on irfan_dev only; the task branch was not fast-forwarded, so PR #796 still has no diff."
+  "notes": "Dedupe ledger. An item is reported once, on the tick that first sees its id. Re-reading must be idempotent: same state in, zero messages out. State is NOT advanced on a failed tick (E10) - the next good tick reports the accumulated delta once. Post-merge the PR surfaces are terminal: only an irfan_dev head change (E12), divergence (E14) or an issues flip (E9) can fire again. 18:03 tick: two commits landed on irfan_dev (763795fa 'fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles' at 09:08:31Z, then 163e8b84 reverting it at 09:22:31Z); the revert restores tree 0c1361cc = the V2 tree, so net delivered content is unchanged and the fix is not in the tree (E11 observation, escalate). Both commits are backend-only (no public/build, no resources/ paths) so no build-staleness question arises. Task branch still 88b150a4, PR #796 still superseded."
 }
