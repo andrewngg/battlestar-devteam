@@ -254,3 +254,58 @@ now implemented in full, plus CR B1/N1/N3.
 `php artisan test`, `npm run build` remain QA/CI gates.
 
 [Dev] TC-005 widened round applied (3 edits + N3, negative control recorded) - ready for CR r4 / QA C5.
+
+## Fix round 3 (F1/F2/F3 - measured AC3 regressions)
+
+Round 3 of the AC3 fix, after the reviewer measured two blockers (F1, F2) and
+one semantic regression (F3) in Chromium on the delivery tree. Branch
+`TC-001-003/gui-revamp` at `3a40ec1a`, **no commit**. Exactly two files changed;
+`app.css` and every other file untouched.
+
+| Finding | Cause | Fix |
+|---------|-------|-----|
+| F1 (AC3, blocking) | `.industri-shell .kpi.kpi-utama` (0,3,0) lost to app.css `.portal-shell:is(...) .kpi-row .kpi` (0,4,0) `border` shorthand; all four cards computed 1px `rgb(228,231,236)`. | Selector replaced by `.portal-shell.industri-shell .kpi-row .kpi.kpi-utama` (0,5,0) with the 3px indigo top edge and the raised two-layer shadow. |
+| F2 (AC3, blocking) | The chip lived in `.kpi-lbl`; `flex-wrap: wrap` let it wrap and grow that label row (39px vs 16px), shifting the value by 23px at 960/480. | Chip moved out of the label into `.kpi-foot`; `.kpi-lbl` gets `flex-wrap: nowrap` + `min-height: 21px` (one text line on every card). |
+| F3 (semantic, major) | Layout remaps forced `v-brand` and the brand accent dot to indigo `rgb(67,56,202)`; "Diluluskan" lost its green. | The two colour remaps (plus three computed no-ops) are deleted; `v-brand` falls back to `var(--brand)` `#006837` = `rgb(0,104,55)`, `v-blue` to the app.css indigo `#4338ca`. |
+
+Edits in `resources/js/Layouts/IndustriLayout.vue` (appended TC-001 block):
+
+- Deleted five rules: `.kpi-row .kpi` reset, the `accent-blue/accent-brand/accent-red` reset,
+  `.kpi-val.v-blue { color: var(--el-pautan) }`, `.kpi-val.v-brand { color: var(--el-biru-gelap) }`,
+  `.kpi.accent-brand .kpi-lbl::before { background: var(--el-biru-gelap) }`.
+- Replaced the primary-card rule with
+  `.portal-shell.industri-shell .kpi-row .kpi.kpi-utama { border-top: 3px solid var(--el-biru); box-shadow: 0 6px 16px -8px var(--shadow-blue, rgba(50,50,93,.25)), var(--el-bayang, var(--stripe-shadow-sm)); }`.
+- `.kpi-lbl`: `flex-wrap: nowrap` and `min-height: 21px`.
+- Banner comment `primary KPI emphasis + e-Lesen indigo alignment` -> `primary KPI emphasis`.
+
+Edit in `resources/js/Pages/Industri/Dashboard.vue`:
+
+- `<span class="kpi-chip">` (same icon, `PERLU TINDAKAN`, same `tindakan.length > 0`
+  condition) moved out of `.kpi-lbl` and made the first child of `.kpi-foot` inside
+  the existing `<template v-if>`, before the `.kpi-pautan` link. The label is a plain
+  `{{ t('Dalam Proses') }}` again. `.kpi-pautan` markup (count + arrow) unchanged.
+
+Expected after re-measure (reviewer): at 1440/960/480 the four `.kpi-val` tops share
+one offset (0px) and one font-size (42px, 32px at <=480); exactly one card has the
+3px indigo top border and raised shadow, the other three stay 1px grey; "Diluluskan"
+is `rgb(0,104,55)` while the primary value stays `rgb(67,56,202)`.
+
+VERIFY (command + output, full log `checks/fix-round3-verification.txt`):
+
+- `node` `@vue/compiler-sfc` parse + compileTemplate + compileStyle on both SFCs:
+  `SFC_OK` for `IndustriLayout.vue` and `Dashboard.vue`.
+- Specificity: app.css override `(0,4,0)` vs new `.portal-shell.industri-shell .kpi-row .kpi.kpi-utama` `(0,5,0)`.
+- `grep` for the five removed rules, the old banner wording and the chip-in-label
+  pattern: `NO_MATCH_OK`; markup dump shows the chip as the first `.kpi-foot` child.
+- `cmp` of both changed files between the delivery tree
+  (`C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev`) and the clone
+  (`C:/Users/Admin/work/mylrmp2`): `LAYOUT_SAME`, `DASH_SAME`.
+- `git -C C:/Users/Admin/work/mylrmp2 status --porcelain`: the two SFCs modified;
+  `public/build/manifest.json` and `public/build/assets/` were already dirty before
+  this round and are not part of it.
+- `git diff --stat` for the two files: `2 files changed, 11 insertions(+), 19 deletions(-)`.
+
+**Not run:** browser re-measure (no server/browser on this node, per card); the
+reviewer re-measures. No `php`, no `npm` install/build, no commit.
+
+[Dev] fix round 3 applied (F1, F2, F3) - measured baselines restored, ready for re-review.

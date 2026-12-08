@@ -70,3 +70,13 @@
 2026-12-08T14:06:57.3493099+08:00 ["[Dev]"] launched backend=opencode exit=0
 2026-12-08T14:06:57.3493099+08:00 ["[Dev]"] "[Dev]" task done - [Dev] Q3 amendment 3.1/3.2 implemented in full on TC-001-003/gui-revamp (3 files uncommitted, no commit) - B1/N1/N3 closed, static check green with negative con...
 2026-12-08T14:06:57.4378606+08:00 [07-dev] "[Dev]" task done - [Dev] Q3 amendment 3.1/3.2 implemented in full on TC-001-003/gui-revamp (3 files uncommitted, no commit) - B1/N1/N3 closed, static check green with negative con...
+2026-12-08T15:32:46+08:00 [07-dev] [Dev] Fix round 3: IndustriLayout.vue deleted 5 rules (kpi-row .kpi reset, accent trio reset, v-blue->--el-pautan, v-brand->--el-biru-gelap, accent-brand dot remap); .kpi.kpi-utama -> .portal-shell.industri-shell .kpi-row .kpi.kpi-utama (0,5,0) with 3px indigo top + raised shadow; .kpi-lbl flex-wrap:nowrap + min-height:21px; banner comment 'primary KPI emphasis'.
+2026-12-08T15:32:46+08:00 [07-dev] [Dev] Dashboard.vue: kpi-chip moved out of .kpi-lbl to first child of .kpi-foot before .kpi-pautan (icon/text/condition unchanged); label plain 'Dalam Proses'.
+2026-12-08T15:32:46+08:00 [07-dev] [Dev] Verify: SFC compile OK both files; specificity (0,5,0) beats app.css (0,4,0); grep removed rules NO_MATCH_OK; cmp both trees LAYOUT_SAME / DASH_SAME; git status = 2 SFCs modified (+ pre-existing public/build dirt); no commit, no server/php/build.
+2026-12-08T15:32:46+08:00 [07-dev] [Dev] Evidence: projects/mylrmp/03-dev/checks/fix-round3-verification.txt; section appended to projects/mylrmp/03-dev/README.md.
+2026-12-08T15:32:46+08:00 [07-dev] artifact: projects/mylrmp/03-dev/
+2026-12-08T15:32:46+08:00 [07-dev] [Dev] commit: skipped (task card 'Do NOT commit'; [Git] commits the working tree). hub_push: failed (no hub transport on workforce-win11, 404) - queued log/hub/pending-20261208-153246.json, retry next agent turn.
+2026-12-08T15:32:46+08:00 [07-dev] "[Dev]" task done - [Dev] fix round 3 applied (F1, F2, F3) - measured baselines restored, ready for re-review.
+2026-12-08T15:32:58.8720592+08:00 ["[Dev]"] launched backend=opencode exit=0
+2026-12-08T15:32:58.8720592+08:00 ["[Dev]"] "[Dev]" task done - [Dev] fix round 3 applied (F1, F2, F3) - measured baselines restored, ready for re-review.
+2026-12-08T15:32:58.8955837+08:00 [07-dev] "[Dev]" task done - [Dev] fix round 3 applied (F1, F2, F3) - measured baselines restored, ready for re-review.
