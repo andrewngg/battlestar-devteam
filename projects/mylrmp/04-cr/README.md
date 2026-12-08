@@ -1,6 +1,26 @@
 # [CR] Review — TC-001..TC-003 MyLRMP GUI revamp (live Vue path)
 
-**VERDICT: REJECT — 2 blocking, 15 non-blocking**
+**CURRENT VERDICT: APPROVE (R5) — 0 blocking · 2 minor · 4 advisories/notes**
+
+- Latest round: **R5** — `04-cr/pr-7-review-r5.md` · 2026-12-08 15:45 (+08) · round commit `a93306ba`
+  (fix rounds 3+4: F1/F2/F3). F1 **closed**, F2 **closed**, F3 **closed** — measured in Chromium at
+  1440/960/480: the four `.kpi-val` tops are equal (0 px offset), one card carries the 3px
+  `rgb(79,70,229)` top edge plus the raised shadow, "Diluluskan" is back to `rgb(0,104,55)`.
+- Round history: R1 `pr-7-review.md` (REJECT) → R2 `pr-7-review-r2.md` (APPROVE, project clone) →
+  R3 `-r3` (CHANGES REQUESTED) → R4 `-r4` (APPROVE, Q3 amendment) → **R5 `-r5` (APPROVE)**.
+- Still open, non-blocking: **N1** duplicate CTA on the `/industri/pilih-syarikat` empty state
+  (R1 m1, carried — the fix recorded in `03-dev/README.md` fix-round-1 is not in the tree);
+  **N2** the three non-primary KPI cards' top hairline now computes `3px transparent` instead of
+  the design's `1px --el-garis` (design Q1 signal 1 needs a [Design] ack); N3–N6 advisories, `-r5` §6.
+- Merge gate unchanged: PR #796 is **draft** (base `irfan_dev`, head `a93306ba`) and QA sign-off is
+  outstanding. CR reviews; [Git]/a human ships and merges.
+
+---
+
+> **Below: R1 (2026-12-08), kept for the finding trail. Superseded by R5.** Its B1/B2 are closed by
+> measurement; its minors are closed, re-stated or carried in `-r5` §6.
+
+**R1 VERDICT: REJECT — 2 blocking, 15 non-blocking**
 
 - Reviewer: [CR] · 2026-12-08 · node workforce-win11
 - Under review: `C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev` (7 files, `+187 / -40`)
