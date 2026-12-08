@@ -1,0 +1,4 @@
+2026-12-08T13:06:32.2956362+08:00 [08-cr] [CR] PR #7 changes-requested: Blade files outside the approved file list, .rvp-* block carries global selectors, patch already applied to the tree (stale apply evidence).
+[CR] Vue path is close: industri_nav reorder verified loss-free (0 lost/dup/url-changed), design Q1-Q9 traceable, no backend file touched.
+[CR] Report: projects/mylrmp/04-cr/pr-7-review.md - 3 blockers, 4 majors; @leader ruling needed on D1 scope. Re-review within 2h of fixes.
+2026-12-08T13:06:32.2956362+08:00 [08-cr] artifact: projects/mylrmp/04-cr/pr-7-review.md

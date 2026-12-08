@@ -67,6 +67,32 @@ Directory ownership:
 - QA hand-off to DevOps requires: pass/fail per acceptance criterion.
 - Any source file sent to a translator must already be final and in English.
 
+## Git and GitHub
+
+- GitHub is reached through the `gh` CLI on this node. Settings live in
+  `config/github.yaml`; the token stays in the OS keyring. Never copy it into the
+  repo, a project directory, a log line, a PR body or a chat message.
+- Only [Git] and [DevOps] touch remotes. Other roles commit locally at most and
+  announce it; [Git] ships on their behalf.
+- Preflight once per run: `pwsh ./scripts/gh-doctor.ps1` must print PASSED before
+  any remote operation.
+- Ship with `pwsh ./scripts/gh-ship.ps1 -Branch {task-id}/{short-slug} -Title "..."`
+  - one step does push, draft PR and remote verification. Do not hand-roll
+  `git push` / `gh pr create` when the script applies.
+- Branch naming: `{task-id}/{short-slug}`, e.g. `T-014/offline-cache`.
+- `main` is protected: no direct push, no force-push, no self-merge. The default
+  model is fork-and-PR - task branches go to the fork, PRs target the upstream
+  base branch, and a human merges.
+- **Project code lives in the project's own repository**, not here. The target is
+  `config/github.yaml` (`<slug>_repo`, `<slug>_base_branch`, `<slug>_workdir`).
+  A patch file or changeset dropped into `projects/{slug}/` is **not** a
+  delivery: the change is committed on a task branch in the project clone,
+  pushed, and opened as a PR against the project's base branch.
+- This repo receives only the project's artefacts (brief, spec, design, review,
+  QA evidence, devops records, git ship log).
+- The PR body is the hand-off: test evidence, CR verdict and QA matrix live
+  there. No evidence, no approval.
+
 ## Escalation
 
 - Blocked more than 2 hours -> post in the group and emit a CLI alert ->
