@@ -61,3 +61,10 @@
 2026-12-08T15:46:27.6900406+08:00 [Git] PR #796: GitHub auto-marked MERGED at 2026-12-08T07:45:47Z (events merged+closed) with mergeCommit.oid = 88b150a4 (the head commit) as a side effect of the ff push to its base branch; no merge command was issued, no merge commit exists
 2026-12-08T15:46:27.6900406+08:00 [Git] PR #796 recorded as SUPERSEDED (compares nothing); closed by GitHub, not by the team; a merged PR cannot be reopened; comment posted https://github.com/developer-unijaya/mylrmp2/pull/796#issuecomment-7509981582
 2026-12-08T15:46:27.6900406+08:00 [Git] no force-push, no rebase, no merge command, no PR close by [Git], no tag, main untouched
+2026-12-08T15:51:21.1976735+08:00 [Git] ship branch=TC-006/final-report-translations sha=fbcc8a27d9624d2266db0020ade03201c4084def remote=fork repo=andrewunijaya-ship-it/battlestar-devteam pr=https://github.com/andrewngg/battlestar-devteam/pull/2
+2026-12-08T15:51:21.1976735+08:00 [Git] commits ahead of origin/main = 30
+2026-12-08T15:51:21.1976735+08:00 [Git] TASK D8 version-tracking artefacts - preflight pwsh ./scripts/validate.ps1: PASSED 203; pwsh ./scripts/gh-doctor.ps1: PASSED 12; pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13
+2026-12-08T15:51:21.1976735+08:00 [Git] commit fbcc8a2 feat(team): version tracking on irfan_dev (D8) + monitor watches the tracking branch - 31 files: config/team-rules.md (## Version tracking), logs (cli/hub/07-git), hub queue; D8 brief, watch-spec rev 2 and 11-monitor already carried by aeb1602 and 55634f7 on this branch
+2026-12-08T15:51:21.1976735+08:00 [Git] excluded on purpose: config/hub.yaml (node-local identity) and scripts/launch-role.ps1 (out of scope); Dev uncommitted files under projects/mylrmp/03-dev/ left for their own task
+2026-12-08T15:51:21.1976735+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations @ fbcc8a2; verified draft=true state=OPEN; remote fork ref = fbcc8a2
+2026-12-08T15:51:21.1976735+08:00 [Git] no force-push, no merge, no history rewrite; PR remains draft for human merge

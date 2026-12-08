@@ -231,3 +231,10 @@ Reason: at 960px the 242px sidebar stays in flow and 4 unequal KPI tracks (147.5
 2026-12-08T15:49:47.1883239+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T15:50:09.9343886+08:00 "[Monitor]" task done - 2. Spec E5 says "MERGED ΓåÆ close the watch"; rev 2 says a superseded PR is not a close condition. I kept the watch OPEN on `irfan_dev` and flagged the conflict...
 2026-12-08T15:50:09.9343886+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:51:44.8263229+08:00 [Dev] fix round 5 applied - 2x2 KPI row 960-1100px, ready for re-review.
+2026-12-08T15:51:44.8263229+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:51:52.7130730+08:00 "[Dev]" task done - [Dev] fix round 5 applied - 2x2 KPI row 960-1100px, ready for re-review.
+2026-12-08T15:51:52.7130730+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:51:56.2845657+08:00 [Git] D8: committed fbcc8a2 (team-rules Version tracking, D8 brief, watch-spec rev 2, 11-monitor, logs) and pushed TC-006/final-report-translations to the fork.
+[Git] PR #2: draft OPEN, head fbcc8a2 - validate PASSED 203, gh-doctor PASSED 12/13, no force-push.
+2026-12-08T15:51:56.2845657+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
