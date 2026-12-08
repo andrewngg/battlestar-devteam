@@ -1,0 +1,96 @@
+Rev 4 - D3 analysis: what fix round 5 fixed and what it did not
+Tree: delivery C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev (== clone C:/Users/Admin/work/mylrmp2
+      working tree, IndustriLayout.vue sha256 18ae8430 / 762 lines)
+Method: static harness (rev4-harness.html), Chromium, CDP viewport override, same DOM/method as Rev 3.
+
+1. THE ROUND 5 RULE (the whole change)
+   IndustriLayout.vue:758-761, appended at the end of the <style> block:
+     /* 960-1100px: four KPI cards cannot hold a two-word Malay label beside the sidebar; go 2x2 early. */
+     @media (max-width: 1100px) and (min-width: 960px) {
+       .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+     }
+   git diff: 1 file, +4 lines, no deletions, nothing else touched.
+
+2. WHAT IT FIXES (measured)
+   960px: 4 -> 2 columns. Cards 307.00px x4 (grid-template-columns 307px 307px), row 630px,
+          sidebar still 248px in flow, scrollWidth 960 == innerWidth 960.
+          .kpi-lbl 21px on all four; .kpi-val tops 90/90 (row 1) and 273/273 (row 2);
+          value offsets 58/58/58/58. The Rev 3 failure signature (147.52/144.13/149.33/141.03 tracks,
+          32/32/21/21 labels, offsets 69/69/58/58) is gone.
+   1100px: 2 columns, 377.00px x4, offsets 58 x4 - the boundary is inclusive as intended.
+   1024, 959, 768, 480 unchanged and still PASS. 1440 unchanged and still PASS (265.50 x4, 58 x4).
+
+3. WHAT IT DOES NOT FIX - the residual 1101..1217 band
+   The rule stops at 1100. Above it the row returns to `repeat(4, 1fr)` (IndustriLayout.vue:507) while
+   the sidebar stays in flow until 959, so the same squeeze that caused D3 at 960 simply moves up.
+
+       viewport | card w  | content w | label 163.58px fits? | label height | value offsets
+       1101     | 180.75  | 134.75    | no                    | 32 (card 1)  | 69/58/58/58  FAIL
+       1150     | 193.00  | 147.00    | no                    | 32           | 69/58/58/58  FAIL
+       1200     | 205.50  | 159.50    | no                    | 32           | 69/58/58/58  FAIL
+       1216     | 209.50  | 163.50    | no (163.50 < 163.58)  | 32           | 69/58/58/58  FAIL
+       1218     | 210.00  | 164.00    | yes                   | 21           | 58/58/58/58  PASS
+       1240     | 215.50  | 169.50    | yes                   | 21           | 58/58/58/58  PASS
+       1280     | 225.50  | 179.50    | yes                   | 21           | 58/58/58/58  PASS
+       1440     | 265.50  | 219.50    | yes                   | 21           | 58/58/58/58  PASS
+
+   Card content = card width - 46px (22px padding each side + 1px border each side).
+   Pass needs content >= 163.58px  ->  card >= 209.58px  ->  viewport >= ~1217px.
+   Measured onset of the pass band: 1218px. Widths 1101-1217 (117px of viewport) still fail AC3:
+   card 1's label wraps 21 -> 32px and its value row drops 11px (offset 69 vs 58), while track widths
+   are now equal (the minmax(0,1fr)-style even distribution is not the issue; the wrap is).
+   This band is real-world: a maximised browser on a 1280-wide display, 125%/150% display scaling,
+   split-screen and tablet landscape all land inside it.
+
+   Rev 3 had already stated the failure persisted "up to roughly 1076-1280"; the correct statement,
+   measured now, is: the 4-up layout only holds AC3 from 1218px up.
+
+4. 390px - a second, pre-existing AC3-shaped failure (not introduced by round 5)
+   At 390px the <=959 rule gives 2 columns of 166px -> content 132px. Card 1's label
+   "JUMLAH PERMOHONAN" (163.58px single line) wraps: label 32px, value offset 63 vs 52 on card 2 -
+   11px misalignment, cards 161 vs 161 / 141 vs 141 high, no horizontal overflow (scrollWidth 390).
+   480px passes (content 177px). 390px is a design usability bound (02-design/README.md:38,
+   02-design/TC-001/README.md:123) and a C5 gate width, not one of AC3's audited widths
+   (1440/960/768/480), so it is recorded as observation N-6 rather than a new blocking defect.
+
+5. SHIPPING GAP - the fix is not in any buildable artefact
+   - The rule lives in a Vue SFC <style> block, so it reaches a browser only through public/build.
+   - public/build/assets/IndustriLayout-CA0ylcNu.css is from 15:42:37; IndustriLayout.vue was edited
+     at 15:50:56. The chunk contains exactly two .kpi-row rules (4-up base, <=959 2-up) and
+     0 occurrences of "1100px".
+   - Re-measured with that shipped chunk instead of the SFC style (rev4-harness-shipped.html):
+       960px: 147.52 / 145.58 / 149.33 / 145.58, labels 32/32/21/21, offsets 69/69/58/58  (Rev 3 state)
+       1101px: 182.25 x4, card 1 label 32 -> 69
+     i.e. the deployed bundle still shows the D3 defect at 960.
+   - The branch fix/tc001-kpi-960 exists only locally (git ls-remote --heads origin 'fix/*' -> only
+     fix/borang-srs-jajaran); no PR for it; origin/irfan_dev is still 88b150a4.
+   Consequence: the 960 pass above is a property of the delivered SOURCE bytes, not of anything a user
+   can load. `npm run build` (condition C2) now has to run and be verified before D3 can be called
+   closed in the field.
+
+6. REMEDY for the residual band (QA measures, does not choose the design)
+   CR R6 (04-cr/pr-7-review-r6.md, filed 16:00) independently reproduced the same band as B1
+   (1101-1210, threshold 1211 on its font metrics vs 1217/1218 here) and asks for
+   `max-width: 1240px` (1279 for font headroom). 1240 measured PASS here (card 215.50, content
+   169.50), so CR's bound clears QA's edge with margin.
+   (a) smallest, and consistent with the round-5 intent: raise the 2-up band to `max-width: 1217px`
+       (or 1216 for safety) and delete the now-redundant 959 duplicate, i.e. one 2-up band
+       0-1217px. Concern: at 1218-1439 the 4-up layout is only 4px from the wrap threshold at 1218,
+       so a longer label or a larger base font pushes the band back up.
+   (b) robust: stop deriving the layout from the viewport and let the row decide -
+       `grid-template-columns: repeat(auto-fit, minmax(210px, 1fr))` on .kpi-row, so the number of
+       columns follows the space the sidebar leaves instead of the window width.
+   (c) cheap stop-gap if (a)/(b) cannot ship now: `.kpi-lbl { min-height: 32px }` inside the 4-up band
+       so all four cards reserve two label lines and the value rows realign (the wrap stays visible
+       but the baselines match). Not a fix, only an alignment fix.
+   Whatever is chosen: re-measure 390 / 480 / 768 / 959 / 960 / 1100 / 1101 / 1217 / 1218 / 1440, and
+   rebuild public/build before hand-off.
+
+7. Observations carried over (unchanged by round 5)
+   N-7: the new 960-1100 band does not repeat the <=959 block's `gap: 16px; margin-bottom:
+        var(--ruang-blok, 20px)`. Gap is inherited from the base rule (16px, identical), but the row's
+        bottom margin stays at the desktop value: 24px measured at 960-1100 vs 16px at <=959.
+        8px of extra vertical space, cosmetic, no AC.
+   N-1: cards 1/3/4 keep a 3px transparent top border (the reserved edge) - unchanged, keeps baselines equal.
+   N-4: .kpi-pautan hit area 36px high at 480 - out of AC6 scope (Design call).
+   M3:  the 44px !important floor on .sidebar-togol overrides the 48px footer row at <=480 (industri only).

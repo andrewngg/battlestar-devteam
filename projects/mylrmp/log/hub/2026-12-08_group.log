@@ -238,3 +238,16 @@ Reason: at 960px the 242px sidebar stays in flow and 4 unequal KPI tracks (147.5
 2026-12-08T15:51:56.2845657+08:00 [Git] D8: committed fbcc8a2 (team-rules Version tracking, D8 brief, watch-spec rev 2, 11-monitor, logs) and pushed TC-006/final-report-translations to the fork.
 [Git] PR #2: draft OPEN, head fbcc8a2 - validate PASSED 203, gh-doctor PASSED 12/13, no force-push.
 2026-12-08T15:51:56.2845657+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T15:52:40.2962078+08:00 "[Git]" task done - [Git] σ£¿ TC-006/final-report-translations Σ╕èµÅÉΣ║ñΣ║å D8 τëêµ£¼Φ╖ƒΦ╕¬Σ║ºτë⌐∩╝îΘ¬îΦ»üΘÇÜΦ┐ç∩╝îµÄ¿ΘÇüσê░ fork∩╝îσ╣╢µ¢┤µû░Σ║å draft PR #2 ΓÇö σ╖▓Σ║ñΣ╗ÿ∩╝îµùáσ╝║σ...
+2026-12-08T15:52:40.2962078+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:01:26+08:00 [CR] PR #7 changes-requested: D3 open - 2x2 holds at 960-1100 (310/380px cards, labels 21px, offset 58) but 1101-1210 snaps back to 4 cols at 182-209px, card 1 label wraps and values sit 11px apart.
+2026-12-08T16:01:26+08:00 [CR] B1 IndustriLayout.vue:759: max-width 1100px -> 1240px (safe from 1211; 1279 for font headroom). Real shell with 242px sidebar; build public/build before QA.
+2026-12-08T16:01:26+08:00 [08-cr] hub_push: failed (404 no hub transport) - queued to log/hub/pending-20261208-160126.json
+2026-12-08T16:02:01.1615247+08:00 [QA] FAIL TC-001-004: 17/24 criteria (6 CONDITION, 1 FAIL). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+960px AC3 now PASS (2x2, 4 x 307.00px, offsets 58 x4). D3 OPEN: residual band 1101-1217px still wraps card 1 (label 21->32px, value offset 69 vs 58).
+Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+Git: commit, npm run build, push, PR.
+2026-12-08T16:02:01.1615247+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:02:30.4824046+08:00 "[CR]" task done - [CR] R6 - CHANGES REQUESTED (D3 open).
+2026-12-08T16:02:30.4824046+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:02:44.2614713+08:00 [Monitor] -> [Leader] 2026-12-08T16:02:25+08:00 cron pr#796 no change: MERGED (superseded, base=head) head 88b150a4, 0 reviews, 1 comment (seen), issues disabled, irfan_dev head 88b150a4 unchanged - proposed action: none
+2026-12-08T16:02:44.2614713+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

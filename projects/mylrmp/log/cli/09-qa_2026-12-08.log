@@ -58,3 +58,7 @@ Reason: at 960px the 242px sidebar stays in flow and 4 unequal KPI tracks (147.5
 2026-12-08T15:49:47.1565651+08:00 ["[QA]"] launched backend=hermes exit=0
 2026-12-08T15:49:47.1565651+08:00 ["[QA]"] "[QA]" task done - [QA] Rev 3 - FAIL, sign-off withheld (TC-001 AC3 FAIL, 3 conditions).
 2026-12-08T15:49:47.1883239+08:00 [09-qa] "[QA]" task done - [QA] Rev 3 - FAIL, sign-off withheld (TC-001 AC3 FAIL, 3 conditions).
+2026-12-08T16:02:01.1615247+08:00 [09-qa] [QA] FAIL TC-001-004: 17/24 criteria (6 CONDITION, 1 FAIL). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+960px AC3 now PASS (2x2, 4 x 307.00px, offsets 58 x4). D3 OPEN: residual band 1101-1217px still wraps card 1 (label 21->32px, value offset 69 vs 58).
+Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+Git: commit, npm run build, push, PR.
+2026-12-08T16:02:01.1615247+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md + evidence/rev4-*

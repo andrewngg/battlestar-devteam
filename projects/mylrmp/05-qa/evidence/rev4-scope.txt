@@ -1,0 +1,74 @@
+Rev 4 - git / PR / bundle provenance (QA re-audit, fix round 5)
+Clone: C:/Users/Admin/work/mylrmp2   Delivery: C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev
+
+1. Branch and HEAD
+  branch: fix/tc001-kpi-960
+  88b150a4 chore(build): rebuild public/build for a93306ba
+  a93306ba fix(ui): KPI row reserves one 3px top edge, chip sits under the value
+  3a40ec1a fix(ui): complete Q3 44px tap-target floor - topbar and sidebar, <=480px
+
+2. Working tree (round 5 is UNCOMMITTED)
+   M resources/js/Layouts/IndustriLayout.vue
+  diff --stat:  resources/js/Layouts/IndustriLayout.vue | 4 ++++
+  diff --stat:  1 file changed, 4 insertions(+)
+
+3. Round 5 diff (the only source change)
+  diff --git a/resources/js/Layouts/IndustriLayout.vue b/resources/js/Layouts/IndustriLayout.vue
+  index ef1236e9..daa3ea10 100644
+  --- a/resources/js/Layouts/IndustriLayout.vue
+  +++ b/resources/js/Layouts/IndustriLayout.vue
+  @@ -755,4 +755,8 @@ const iconFor = (name?: string | null): string => ICONS[name ?? ''] ?? ICONS.lis
+     /* Space budget: drop the search wrapper's reserved 16px at phone width. */
+     .industri-shell .topbar-cari { margin-right: 0; }
+   }
+  +/* 960-1100px: four KPI cards cannot hold a two-word Malay label beside the sidebar; go 2x2 early. */
+  +@media (max-width: 1100px) and (min-width: 960px) {
+  +  .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  +}
+   </style>
+
+4. Is the branch on the remote? (git ls-remote --heads origin 'fix/*')
+  42ffa7754cfea621d6e237ea560ca6725ddc65d3	refs/heads/fix/borang-srs-jajaran
+  -> fix/tc001-kpi-960 absent from origin: the fix exists only in this clone + the delivery tree.
+
+5. origin/irfan_dev
+  origin/irfan_dev = 88b150a4
+  88b150a4 chore(build): rebuild public/build for a93306ba
+
+
+6. PR state (gh, repo developer-unijaya/mylrmp2)
+[{"baseRefName":"irfan_dev","headRefName":"TC-001-003/gui-revamp","isDraft":true,"mergedAt":"2026-12-08T07:45:47Z","number":796,"state":"MERGED","title":"feat(ui): company and officer dashboard revamp (TC-001..TC-003)"},{"baseRefName":"irfan_dev","headRefName":"chore/pnpm","isDraft":false,"mergedAt":null,"number":795,"state":"OPEN","title":"chore: switch from npm to pnpm"},{"baseRefName":"irfan_dev","headRefName":"feat/super-admin-satu-klik","isDraft":false,"mergedAt":"2026-12-01T03:58:02Z","number":794,"state":"MERGED","title":"Log masuk: Super Admin satu klik pada prototaip"}]
+
+7. Build artifact staleness - the round-5 rule lives in a Vue SFC <style> block, so it reaches the
+   browser only if public/build was rebuilt after the edit.
+  2026-12-08 15:42:37.355000100  public/build/assets/IndustriLayout-CA0ylcNu.css
+  2026-12-08 15:50:56.106166500  resources/js/Layouts/IndustriLayout.vue
+  kpi-row rules present in the built chunk:
+    kpi-row{margin-bottom:var(--ruang-blok,28px);grid-template-columns:repeat(4,1fr);gap:16px;display:grid}
+    kpi-row{margin-bottom:var(--ruang-blok,20px);grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  occurrences of 1100px in the built IndustriLayout chunk: 0
+  -> the built bundle carries no 960-1100 rule; at 960 it still renders 4 unequal tracks.
+
+8. Shipped-bundle geometry re-measured (evidence/rev4-harness-shipped.html = app.css + the built chunk, same DOM):
+  960px: sidebar=242 cols=147.516px 145.578px 149.328px 145.578px -> c1 w=147.52 lblH=32 off=69, c2 w=145.58 lblH=32 off=69, c3 w=149.33 lblH=21 off=58, c4 w=145.58 lblH=21 off=58
+  1101px: sidebar=242 cols=182.25px 182.25px 182.25px 182.25px -> c1 w=182.25 lblH=32 off=69, c2 w=182.25 lblH=21 off=58, c3 w=182.25 lblH=21 off=58, c4 w=182.25 lblH=21 off=58
+  1440px: sidebar=242 cols=267px 267px 267px 267px -> c1 w=267 lblH=21 off=58, c2 w=267 lblH=21 off=58, c3 w=267 lblH=21 off=58, c4 w=267 lblH=21 off=58
+
+9. Delivery tree == clone working tree, 7 files
+  SAME  config/mylrmp-modules.php
+  SAME  resources/css/app.css
+  SAME  resources/js/Layouts/IndustriLayout.vue
+  SAME  resources/js/Layouts/OfficerLayout.vue
+  SAME  resources/js/Pages/Industri/Dashboard.vue
+  SAME  resources/js/Pages/Industri/PilihSyarikat.vue
+  SAME  resources/js/Pages/Officer/Dashboard.vue
+
+10. numstat vs pristine baseline 64c153fa (7 delivered files)
+  24	22	config/mylrmp-modules.php
+  49	0	resources/css/app.css
+  61	3	resources/js/Layouts/IndustriLayout.vue
+  3	3	resources/js/Layouts/OfficerLayout.vue
+  13	2	resources/js/Pages/Industri/Dashboard.vue
+  31	2	resources/js/Pages/Industri/PilihSyarikat.vue
+  9	3	resources/js/Pages/Officer/Dashboard.vue
+  total: 7 files changed, 190 insertions(+), 35 deletions(-)
