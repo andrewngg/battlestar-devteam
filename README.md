@@ -72,6 +72,22 @@ Every other role writes **only** into its own numbered subdirectory.
 - **Escalation**: blocked more than 2 hours → group post + CLI alert → Leader
   arbitrates.
 
+## GitHub
+
+The two repo-touching roles ([Git], [DevOps]) work GitHub through the `gh` CLI;
+`config/github.yaml` holds the account, fork/upstream and PR policy.
+
+```powershell
+.\scripts\gh-doctor.ps1                                   # preflight: auth, identity, access
+.\scripts\gh-ship.ps1 -Branch T-014/offline-cache -Title "feat(cache): offline reads" -Project fsi-apk
+```
+
+`gh-ship.ps1` pushes the task branch, opens a draft PR against
+`andrewngg/battlestar-devteam:main`, verifies it from the API, writes the
+`07-git/{date}-branch-merge-tag.log` artefact and dual-writes the line. Default
+model is fork-and-PR; a human merges. Hard rules are in `config/team-rules.md`
+("Git and GitHub").
+
 ## Validate
 
 ```powershell

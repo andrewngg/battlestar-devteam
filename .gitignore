@@ -16,5 +16,8 @@ config/hub.local.yaml
 *.log
 !projects/**/log/**/*.log
 
+# Role-card scratch produced by launch-role.ps1
+.launch/
+
 # Installer artifacts
 .install-stamp
