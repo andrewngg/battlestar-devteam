@@ -89,3 +89,7 @@
 2026-12-08T13:37:01.5807726+08:00 [07-dev] hub_push: failed (The remote server returned an error: (404) Not Found.)
 2026-12-08T13:37:03.5808460+08:00 [Dev] SFC compile PASS; deleted selectors absent, .kpi.kpi-utama kept; evidence 03-dev/checks/verify-fix-round-2.txt - ready for re-review.
 2026-12-08T13:37:03.5808460+08:00 [07-dev] hub_push: failed (The remote server returned an error: (404) Not Found.)
+2026-12-08T13:37:24.6993327+08:00 "[Dev]" task done - [Dev] fix round 2 applied - scope restored, ready for re-review.
+2026-12-08T13:37:24.6993327+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:54:23.5564011+08:00 [Design] Amended Q3 tap targets: projects/mylrmp/02-design/TC-001-003-amendment-q3.md - 11 topbar + sidebar controls reach 44x44 at <=480px, overrides baseline 36px, no exceptions; ready for Dev/QA.
+2026-12-08T13:54:23.5564011+08:00 [06-design] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
