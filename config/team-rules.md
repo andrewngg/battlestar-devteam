@@ -116,9 +116,27 @@ Directory ownership:
 - The Leader verifies the three files exist, are complete and consistent, then posts the
   project-closed status naming all three paths. No closure status before that check.
 
+## Monitoring and follow-up
+
+- At closure the Leader maps the follow-up surfaces that actually exist for the project, not a
+  fixed list: delivery PR state, draft/ready, reviews, review comments and conversation; issue
+  tickets; CI checks and merge-blocked reasons; branch protection; the deployed or preview URL
+  and the routes in scope; the owner's channels (work email, team messenger) when named; the
+  owner's own tracker. The Leader then asks the owner in writing whether they want [Monitor]
+  follow-up, with the surfaces and a cadence (and quiet hours). The answer - yes or no - is
+  recorded in 00-brief/.
+- When yes, the Leader commissions [Monitor] with a watch spec (surfaces, cadence, quiet hours,
+  escalation trigger). [Monitor] watches only those surfaces and adds none on its own.
+- [Monitor] reports to [Leader], never to the user or a third party: every incoming message or
+  event (PR comment, review, issue, CI failure, site alarm, messenger message) is reported in
+  the same turn, before any reply, closure or fix. The Leader decides the action and opens a
+  task card when the message needs work.
+- Raw inbound is kept in `11-monitor/{date}-inbound.md`; alerts in `11-monitor/{date}-alerts.md`.
+
 ## Definition of Done
 
 A task is done only when: acceptance criteria met, tests green, review approved,
 QA signed off, artefacts committed to the project directory, and the final status
 posted to the group with the three language versions of the final report (MS, EN, ZH)
-on disk.
+on disk, together with the owner's monitoring decision (a commissioned [Monitor] watch
+spec or a recorded waiver).

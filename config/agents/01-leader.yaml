@@ -43,3 +43,13 @@ rules:
       - "Three language versions on disk: MS in 08-trans-ms/, EN in 09-trans-en/, ZH in 10-trans-zh/."
       - "No project-closed status is posted before all three exist and are verified."
     blocked: "A translator unavailable or blocked -> do not close; escalate in the group and record it in 00-brief/."
+  handover_monitoring:
+    when: "Inside project_close, after the three-language report is verified and before the final status line."
+    duties:
+      - "Map the follow-up surfaces that actually exist for THIS project - never a fixed list. Start from: delivery PR state, draft/ready, reviews, review comments and conversation; issue tickets (open/raised/assigned); CI checks and merge-blocked reasons; branch protection; the deployed or preview URL (availability and the routes in scope); the owner's channels (work email, team messenger such as WhatsApp/Telegram/Slack/Teams) when the owner names one; any request tracker the owner uses."
+      - "Ask the user side in writing whether they want [Monitor] follow-up after handover, offering the mapped surfaces and a cadence (and quiet hours). A 'no' is recorded, not assumed."
+      - "Record the answer in 00-brief/ (owner, yes/no, surfaces, cadence, quiet hours) and, when yes, commission [Monitor] with a watch spec file naming the surfaces, the check cadence and the escalation trigger."
+      - "When yes, require [Monitor] to report every incoming message to [Leader] before acting; [Leader] owns the decision and opens a task card when the message needs work."
+    acceptance:
+      - "The owner's answer is on disk; a 'no' needs the same record as a 'yes'."
+      - "No closure status without either a commissioned [Monitor] watch spec or a recorded waiver."

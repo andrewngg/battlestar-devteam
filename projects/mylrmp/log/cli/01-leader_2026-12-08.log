@@ -45,3 +45,6 @@
 Owner answer YES recorded in 00-brief/D7-handover-monitoring.md; repo issues disabled, so issues are a conditional surface.
 Monitoring gate satisfied - PR #796 still draft, gates C1/C2/C5 unwaived, project not closed.
 2026-12-08T15:30:46.2668894+08:00 [01-leader] artifact: projects/mylrmp/00-brief/watch-spec-mylrmp.md
+2026-12-08T15:32:02.0552368+08:00 ["[Leader]"] launched backend=hermes exit=0
+2026-12-08T15:32:02.0552368+08:00 ["[Leader]"] "[Leader]" task done - [Leader] commissioned [Monitor] watch on PR #796 - spec, hourly cron 4a684a1e9695 and a verified baseline tick on disk.
+2026-12-08T15:32:02.0906564+08:00 [01-leader] "[Leader]" task done - [Leader] commissioned [Monitor] watch on PR #796 - spec, hourly cron 4a684a1e9695 and a verified baseline tick on disk.
