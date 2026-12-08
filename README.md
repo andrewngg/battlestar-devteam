@@ -82,11 +82,28 @@ The two repo-touching roles ([Git], [DevOps]) work GitHub through the `gh` CLI;
 .\scripts\gh-ship.ps1 -Branch T-014/offline-cache -Title "feat(cache): offline reads" -Project fsi-apk
 ```
 
-`gh-ship.ps1` pushes the task branch, opens a draft PR against
-`andrewngg/battlestar-devteam:main`, verifies it from the API, writes the
-`07-git/{date}-branch-merge-tag.log` artefact and dual-writes the line. Default
-model is fork-and-PR; a human merges. Hard rules are in `config/team-rules.md`
-("Git and GitHub").
+`gh-ship.ps1` pushes the task branch, opens a draft PR against the base branch,
+verifies it from the API, writes the `07-git/{date}-branch-merge-tag.log`
+artefact and dual-writes the line. Default model is fork-and-PR; a human merges.
+Hard rules are in `config/team-rules.md` ("Git and GitHub").
+
+Project code ships to the **project's** repository, resolved per project from
+`config/github.yaml`:
+
+```yaml
+projects:
+  mylrmp_repo: developer-unijaya/mylrmp2
+  mylrmp_base_branch: irfan_dev
+  mylrmp_workdir: C:/Users/Admin/work/mylrmp2
+  mylrmp_model: direct
+```
+
+```powershell
+.\scripts\gh-doctor.ps1 -Project mylrmp
+.\scripts\gh-ship.ps1 -Project mylrmp -Branch TC-001-003/gui-revamp -Title "feat(ui): company dashboard revamp"
+```
+
+The team repo only receives artefacts; code changes never land here.
 
 ## Validate
 

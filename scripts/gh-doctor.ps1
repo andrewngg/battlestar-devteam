@@ -11,6 +11,7 @@
 #>
 [CmdletBinding()]
 param(
+    [string]$Project = "",
     [switch]$Quiet
 )
 
@@ -60,6 +61,27 @@ $fork        = Get-Key "fork"
 $baseBranch  = Get-Key "base_branch" "main"
 $prMode      = Get-Key "mode" "draft-auto"
 
+# -Project checks a project's own delivery target instead of this repo's.
+$projectRepo = ""
+$projectWork = ""
+if ($Project) {
+    $pRepo = Get-Key ($Project + "_repo")
+    if ($pRepo) {
+        $projectRepo = $pRepo
+        $upstream    = $pRepo
+        $baseBranch  = Get-Key ($Project + "_base_branch") $baseBranch
+        $pushModel   = Get-Key ($Project + "_model") "direct"
+        $projectWork = (Get-Key ($Project + "_workdir")) -replace '/', '\'
+    }
+    else {
+        Check $false "config/github.yaml has a $Project target" "no ${Project}_repo key"
+    }
+}
+if ($projectWork) {
+    Check (Test-Path -LiteralPath $projectWork) "project workdir exists" $projectWork
+    if (Test-Path -LiteralPath $projectWork) { Set-Location -LiteralPath $projectWork }
+}
+
 # --- 1. gh binary -----------------------------------------------------------
 $gh = $null
 $cmd = Get-Command gh -ErrorAction SilentlyContinue
@@ -106,12 +128,20 @@ Check ($helpers -match "gh") "git credential helper routes through gh" $helpers
 
 # --- 4. remotes -------------------------------------------------------------
 $pushRepo = if ($pushModel -eq "direct") { $upstream } else { $fork }
-if ($pushModel -ne "direct") {
-    $forkUrl = (& git remote get-url $pushRemote 2>$null | Out-String).Trim()
-    Check ($forkUrl -match [regex]::Escape($fork)) "push remote '$pushRemote' -> $fork" $forkUrl
+if ($projectRepo) {
+    $origUrl = (& git remote get-url origin 2>$null | Out-String).Trim()
+    Check ($origUrl -match [regex]::Escape($projectRepo)) "project clone origin -> $projectRepo" $origUrl
+    $baseRef = (& git rev-parse --verify ("origin/" + $baseBranch) 2>$null | Out-String).Trim()
+    Check ([bool]$baseRef) "base branch origin/$baseBranch present" $(if ($baseRef) { $baseRef.Substring(0, 7) } else { "run: git fetch origin $baseBranch" })
 }
-$origUrl = (& git remote get-url origin 2>$null | Out-String).Trim()
-Check ($origUrl -match [regex]::Escape($upstream)) "origin -> $upstream" $origUrl
+else {
+    if ($pushModel -ne "direct") {
+        $forkUrl = (& git remote get-url $pushRemote 2>$null | Out-String).Trim()
+        Check ($forkUrl -match [regex]::Escape($fork)) "push remote '$pushRemote' -> $fork" $forkUrl
+    }
+    $origUrl = (& git remote get-url origin 2>$null | Out-String).Trim()
+    Check ($origUrl -match [regex]::Escape($upstream)) "origin -> $upstream" $origUrl
+}
 
 # --- 5. repo permissions ----------------------------------------------------
 $ErrorActionPreference = "Continue"

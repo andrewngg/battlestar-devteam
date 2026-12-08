@@ -75,11 +75,37 @@ $pushRemote = Get-Key "remote" "fork"
 $reviewers  = Get-Key "reviewers" ""
 if ($Direct) { $pushModel = "direct" }
 
+# --- per-project delivery target -------------------------------------------
+# A project's code ships to the project's own repository/branch, resolved from
+# <slug>_repo / <slug>_base_branch / <slug>_workdir / <slug>_model. Artefacts
+# still land in this repo (projects/{slug}/07-git/).
+if ($Project) {
+    $pRepo = Get-Key ($Project + "_repo")
+    if ($pRepo) {
+        $upstream   = $pRepo
+        $baseBranch = Get-Key ($Project + "_base_branch") $baseBranch
+        if (-not $Direct) { $pushModel = Get-Key ($Project + "_model") $pushModel }
+        $pWork = Get-Key ($Project + "_workdir")
+        if ($pWork) {
+            $pWork = $pWork -replace '/', '\'
+            if (-not (Test-Path -LiteralPath $pWork)) {
+                throw "project workdir not found: $pWork (clone " + $pRepo + " there first)"
+            }
+            Set-Location -LiteralPath $pWork
+            Write-Step "workdir: $pWork"
+        }
+    }
+    else {
+        Write-Step "no $Project entry in config/github.yaml - shipping from this repo"
+    }
+}
+
 if ($pushModel -eq "direct") { $pushRepo = $upstream; $targetRemote = "origin" }
 else { $pushRepo = $fork; $targetRemote = $pushRemote }
+$headRef = if ($pushModel -eq "direct") { $Branch } else { $login + ":" + $Branch }
 
 # --- guards -----------------------------------------------------------------
-if ($Branch -in @("main", "master", "HEAD")) { throw "refusing to ship a protected ref: $Branch" }
+if ($Branch -in @("main", "master", "HEAD", $baseBranch)) { throw "refusing to ship a protected ref: $Branch (base is $baseBranch)" }
 $headSha = (& git rev-parse --verify ("refs/heads/" + $Branch) 2>$null | Out-String).Trim()
 if (-not $headSha) { throw "local branch not found: $Branch (create and commit it first)" }
 
@@ -119,6 +145,12 @@ if ($pushModel -ne "direct") {
     }
     elseif ($url -notmatch [regex]::Escape($fork)) {
         throw "remote '$targetRemote' points at $url, expected $fork (fix config/github.yaml or the remote)"
+    }
+}
+else {
+    $origUrl = (& git remote get-url origin 2>$null | Out-String).Trim()
+    if ($origUrl -notmatch [regex]::Escape($upstream)) {
+        throw "origin points at $origUrl, expected $upstream - run this from the project's clone"
     }
 }
 
@@ -179,7 +211,7 @@ if ($shouldPr) {
 
     $prevEAP = $ErrorActionPreference
     $ErrorActionPreference = "Continue"
-    $existing = (& $gh pr list --repo $upstream --head ($login + ":" + $Branch) --state open --json url --jq ".[0].url" 2>$null | Out-String).Trim()
+    $existing = (& $gh pr list --repo $upstream --head $headRef --state open --json url --jq ".[0].url" 2>$null | Out-String).Trim()
     $ErrorActionPreference = $prevEAP
 
     if ($existing) {
@@ -194,7 +226,7 @@ if ($shouldPr) {
         $prArgs = @("pr", "create",
             "--repo", $upstream,
             "--base", $baseBranch,
-            "--head", ($login + ":" + $Branch),
+            "--head", $headRef,
             "--title", $Title,
             "--body", $Body)
         if (-not $Ready) { $prArgs += "--draft" }

@@ -81,8 +81,15 @@ Directory ownership:
   `git push` / `gh pr create` when the script applies.
 - Branch naming: `{task-id}/{short-slug}`, e.g. `T-014/offline-cache`.
 - `main` is protected: no direct push, no force-push, no self-merge. The default
-  model is fork-and-PR - task branches go to the fork, PRs target
-  `andrewngg/battlestar-devteam:main`, and a human merges.
+  model is fork-and-PR - task branches go to the fork, PRs target the upstream
+  base branch, and a human merges.
+- **Project code lives in the project's own repository**, not here. The target is
+  `config/github.yaml` (`<slug>_repo`, `<slug>_base_branch`, `<slug>_workdir`).
+  A patch file or changeset dropped into `projects/{slug}/` is **not** a
+  delivery: the change is committed on a task branch in the project clone,
+  pushed, and opened as a PR against the project's base branch.
+- This repo receives only the project's artefacts (brief, spec, design, review,
+  QA evidence, devops records, git ship log).
 - The PR body is the hand-off: test evidence, CR verdict and QA matrix live
   there. No evidence, no approval.
 

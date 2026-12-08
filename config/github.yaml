@@ -27,3 +27,11 @@ pr:
   mode: draft-auto
   labels: ""
   reviewers: ""
+
+# Per-project delivery targets. Code changes for a project ship to the project's
+# own repository and branch, never to this repo. Flat keys: <slug>_<field>.
+projects:
+  mylrmp_repo: developer-unijaya/mylrmp2
+  mylrmp_base_branch: irfan_dev
+  mylrmp_workdir: C:/Users/Admin/work/mylrmp2
+  mylrmp_model: direct

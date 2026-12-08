@@ -97,6 +97,9 @@ if ($ghCfg) {
     Check ($ghCfg -notmatch 'gh[pousr]_[A-Za-z0-9]{20,}') "github.yaml carries no token"
     Check ($ghCfg -match "(?m)^\s*model:\s*(fork-pr|direct)\s*$") "github.yaml: model is fork-pr or direct"
     Check ($ghCfg -match "(?m)^\s*mode:\s*(draft-auto|manual)\s*$") "github.yaml: pr mode is draft-auto or manual"
+    Check ($ghCfg -match "(?m)^projects:") "github.yaml: projects block"
+    Check ($ghCfg -match "(?m)^\s+\w+_repo:\s*\S+") "github.yaml: at least one project target"
+    Check ($ghCfg -match "(?m)^\s+\w+_base_branch:\s*\S+") "github.yaml: project base branch"
 }
 foreach ($rel in @("scripts\gh-doctor.ps1", "scripts\gh-ship.ps1")) {
     Check (Test-Path -LiteralPath (Join-Path $RepoRoot $rel)) $rel
