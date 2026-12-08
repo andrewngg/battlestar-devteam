@@ -1,0 +1,11 @@
+{
+  "role": "[Dev]",
+  "role_id": "07-dev",
+  "group": "battlestar-devteam",
+  "created_at": "2026-12-08T13:57:26+08:00",
+  "status": "pending",
+  "lines": [
+    "[Dev] Applied Q3 tap-target amendment to PR #796: IndustriLayout.vue:739 + app.css:8493 topbar :is() extended, 44px floor pinned with !important.",
+    "[Dev] Exactly 2 files, no commit; artefacts regenerated (patches identical md5 a8a0c6a2, static checks pass) - closes QA D1."
+  ]
+}

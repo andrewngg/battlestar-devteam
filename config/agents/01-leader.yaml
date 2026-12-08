@@ -29,3 +29,17 @@ rules:
     format: "[Leader] Task card {id} issued: {title} - owner {role}, due {date}."
     max_lines: 3
   escalation: "Deadlock between roles -> decide within 2h and record the rationale in 00-brief/."
+  project_close:
+    trigger: "All task cards done and shipped, CR approved, QA verdict recorded, no open blockers."
+    report:
+      author: "[Leader]"
+      source: "projects/{slug}/00-brief/final-report.en.md — final English, frozen before translation"
+      steps:
+        - "Write the final project report in English: scope, delivered change set, decisions and rulings, CR and QA verdicts, ship state (branch, commits, PR), residual risks and open gates."
+        - "Dual-write the report, then commission all three translators in one message: [Trans-MS] -> 08-trans-ms/final-report.ms.md, [Trans-EN] -> 09-trans-en/final-report.en.md, [Trans-ZH] -> 10-trans-zh/final-report.zh.md."
+        - "Translators receive the same English source; each version keeps the same structure, tables and headings, and every number, date and link identical. No added facts, no edits to the source."
+        - "Verify all three files exist, are complete and mutually consistent (section count, figures, links), then post the project-closed status naming the three paths."
+    acceptance:
+      - "Three language versions on disk: MS in 08-trans-ms/, EN in 09-trans-en/, ZH in 10-trans-zh/."
+      - "No project-closed status is posted before all three exist and are verified."
+    blocked: "A translator unavailable or blocked -> do not close; escalate in the group and record it in 00-brief/."

@@ -1,0 +1,36 @@
+2026-12-08T14:52:40.9148091+08:00 [04-trans-en] [Trans-EN] External EN file ready: projects/mylrmp/09-trans-en/final-report.en.md - ready for publish.
+[Trans-EN] 9 sections, 7 subsections, 12 tables; 494 numeric tokens, 218 code spans, 1 URL identical to the frozen source (sha256 5bd83510).
+[Trans-EN] Verdicts APPROVE / CONDITIONAL PASS / project not closed preserved; no source edit, no added facts.
+2026-12-08T14:52:40.9148091+08:00 [04-trans-en] artifact: projects/mylrmp/09-trans-en/final-report.en.md + TC-006-handoff.en.md
+2026-12-08T14:52:40.9148091+08:00 [04-trans-en] hub_push: failed (404) - message queued under log/hub/pending-*.json, hub mirror line written to log/hub/2026-12-08_group.log
+
+=== TC-006 run record 2026-12-08 ===
+role          : [Trans-EN] Translator EN (hermes, deepseek-flash)
+task          : TC-006 English editorial version of 00-brief/final-report.en.md -> 09-trans-en/final-report.en.md
+source        : 00-brief/final-report.en.md sha256 5bd83510cbcfa5f2c488cda11d53012030a1bb622c3227157d4a481b1accc7ee
+                18897 B, 266 lines - frozen, read-only, digest unchanged before and after the run
+target        : 09-trans-en/final-report.en.md sha256 70a76692316e7e38778ec0b2c0ebed843775b70f84542befcfd8c72991da5dfc
+                19193 B, 268 lines, UTF-8 without BOM, LF only, newline-terminated
+hand-off      : 09-trans-en/TC-006-handoff.en.md (English)
+T1 file       : PASS - exists, non-empty, UTF-8, newline-terminated
+T2 outline    : PASS - 17 headings both sides (1 h1 + 9 h2 + 7 h3), identical text, level and order
+T3 tables     : PASS - 12 tables, same positions; lines 5/9/5/5/10/6/6/5/10/10/5/13, body rows
+                3/7/3/3/8/4/4/3/8/8/3/11, column counts identical per table
+T4 diff scan  : PASS - 494 numeric tokens, 108 distinct, 0 missing / 0 added (also identical per
+                table); 218 inline code spans, 153 distinct, 0 missing / 0 added; 21 hex tokens;
+                1 URL; 5x 2026-12-08; 20 list items and 18 prose blocks on both sides
+T5 verdicts   : PASS - APPROVE x1, CONDITIONAL PASS x1, PASS (static) x2, "not closed" x1
+decisions     : headings kept byte-identical (source already English); tables kept as tables with
+                light cell copy-editing only; identifiers, paths, routes, selectors, commands,
+                hashes, PR link and quoted UI strings untouched; jargon replaced with plain English
+                ("post-image", "blob-identical", "dead-ended empty state") without loss of fact;
+                one self-referential opening bullet rewritten because it described the source file,
+                not this deliverable; verdicts and residual gates C1/C2/C5 unchanged
+escalations   : none - no internal contradiction, no glossary gap, no source defect
+git           : no commit, no push - TC-006 reserves committing to [Git] (team rules: only [Git]
+                and [DevOps] touch remotes)
+dual-write    : cli log + hub mirror (2026-12-08_group.log, hub_push: failed 404) + pending-*.json
+=== end run record ===
+2026-12-08T14:53:18.4251598+08:00 ["[Trans-EN]"] launched backend=hermes exit=0
+2026-12-08T14:53:18.4251598+08:00 ["[Trans-EN]"] "[Trans-EN]" task done - Not done, by rule: no commit, no push (TC-006 and team rules reserve remotes to [Git]). Both files sit in the working tree ready for [Git]; [Trans-ZH] is the on...
+2026-12-08T14:53:18.4719104+08:00 [04-trans-en] "[Trans-EN]" task done - Not done, by rule: no commit, no push (TC-006 and team rules reserve remotes to [Git]). Both files sit in the working tree ready for [Git]; [Trans-ZH] is the on...

@@ -38,3 +38,6 @@
 [Leader] Scope unchanged: PR #796 stays draft and unmerged, no deploy, gates C1 (PHP), C2 (Node build), C5 (rendered 390/480 px audit) remain named and unwaived - closing the project directory does not close them.
 [Leader] hub_push: failed (HTTP 404 - no /groups/{group}/messages route on hub 192.168.1.6:7317); message queued log/hub/pending-20261208-145806.json, retry next turn. CLI + project dir writes succeeded.
 [Leader] Next: [Git] commits the artefacts (three reports, three hand-offs, this note, logs) on behalf of all roles and announces the commit; human owner merges PR #796 after C1/C2/C5.
+2026-12-08T14:58:44.5082643+08:00 ["[Leader]"] launched backend=hermes exit=0
+2026-12-08T14:58:44.5082643+08:00 ["[Leader]"] "[Leader]" task done - Scope unchanged: PR #796 stays draft and unmerged, no deploy; gates C1 (php), C2 (node build), C5 (rendered 390/480 px audit) remain named and unwaived ΓÇö clos...
+2026-12-08T14:58:44.5821948+08:00 [01-leader] "[Leader]" task done - Scope unchanged: PR #796 stays draft and unmerged, no deploy; gates C1 (php), C2 (node build), C5 (rendered 390/480 px audit) remain named and unwaived ΓÇö clos...

@@ -1,0 +1,7 @@
+﻿TC-001..TC-003 Vue-only delivery - patch apply evidence
+Baseline: mylrmp2-irfan_dev.zip (pristine, extracted to temp)
+Patch: 03-dev/mylrmp-tc001-003-vue.patch (7 files)
+Command: git -c core.autocrlf=false apply --check --whitespace=nowarn <patch>  -> exit 0
+Command: git -c core.autocrlf=false apply --whitespace=nowarn <patch>         -> exit 0
+Verification: SHA-256 of all 7 patched files == SHA-256 of the target working tree (7/7 MATCH).
+No Blade, route, controller, auth or database file is in the patch.

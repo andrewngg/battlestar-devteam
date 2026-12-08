@@ -1,0 +1,148 @@
+== Files ==
+PASS  config/mylrmp-modules.php - 584 lines
+PASS  resources/css/app.css - 8506 lines
+PASS  resources/js/Layouts/IndustriLayout.vue - 758 lines
+PASS  resources/js/Layouts/OfficerLayout.vue - 267 lines
+PASS  resources/js/Pages/Industri/Dashboard.vue - 254 lines
+PASS  resources/js/Pages/Industri/PilihSyarikat.vue - 80 lines
+PASS  resources/js/Pages/Officer/Dashboard.vue - 271 lines
+
+== Vue SFC structure ==
+PASS  resources/js/Layouts/IndustriLayout.vue: <script> - 1/1
+PASS  resources/js/Layouts/IndustriLayout.vue: <template> - 1/1
+PASS  resources/js/Layouts/IndustriLayout.vue: <style> - 1/1
+PASS  resources/js/Layouts/IndustriLayout.vue: script setup
+PASS  resources/js/Layouts/OfficerLayout.vue: <script> - 1/1
+PASS  resources/js/Layouts/OfficerLayout.vue: <template> - 1/1
+PASS  resources/js/Layouts/OfficerLayout.vue: <style> - 0/0
+PASS  resources/js/Layouts/OfficerLayout.vue: script setup
+PASS  resources/js/Pages/Industri/Dashboard.vue: <script> - 1/1
+PASS  resources/js/Pages/Industri/Dashboard.vue: <template> - 1/1
+PASS  resources/js/Pages/Industri/Dashboard.vue: <style> - 0/0
+PASS  resources/js/Pages/Industri/Dashboard.vue: script setup
+PASS  resources/js/Pages/Industri/PilihSyarikat.vue: <script> - 1/1
+PASS  resources/js/Pages/Industri/PilihSyarikat.vue: <template> - 1/1
+PASS  resources/js/Pages/Industri/PilihSyarikat.vue: <style> - 1/1
+PASS  resources/js/Pages/Industri/PilihSyarikat.vue: script setup
+PASS  resources/js/Pages/Officer/Dashboard.vue: <script> - 1/1
+PASS  resources/js/Pages/Officer/Dashboard.vue: <template> - 1/1
+PASS  resources/js/Pages/Officer/Dashboard.vue: <style> - 0/0
+PASS  resources/js/Pages/Officer/Dashboard.vue: script setup
+
+== CSS brace balance and TC-004 CSS acceptance ==
+PASS  resources/css/app.css: braces - 6786/6786
+PASS  resources/css/app.css: .rvp banner
+PASS  banner present
+PASS  AC2: .module-grid absent from banner
+PASS  AC2: .prof-btn absent from banner
+PASS  AC2: topbar rule anchored on .rvp-topbar
+PASS  AC2: topbar rule covers .topbar-menu
+PASS  AC2: topbar rule covers .topbar-cari
+PASS  AC2: topbar rule covers .notif-btn
+PASS  AC2: topbar rule covers .hdr-oku
+PASS  AC2: topbar rule covers .hdr-peta
+PASS  AC2: topbar rule covers .hdr-soalan
+PASS  AC2: topbar rule covers .status-talian
+PASS  AC3: no .tile-stat.muted display:none
+PASS  AC3: baseline .tile-stat.muted opacity .35 kept
+
+== Q3 tap-target amendment: full enumeration (closes QA D1, AC6 at 480px) ==
+PASS  D1: industri sidebar rule present
+PASS  D1: industri sidebar covers .brand-anchor
+PASS  D1: industri sidebar covers .nav-a
+PASS  D1: industri sidebar covers .nav-parent
+PASS  D1: industri sidebar covers .nav-child
+PASS  D1: industri sidebar covers .sidebar-togol
+PASS  D1: industri sidebar floor is 44px !important
+PASS  D1: industri topbar rule present
+PASS  D1: industri topbar covers .topbar-menu
+PASS  D1: industri topbar covers .topbar-cari
+PASS  D1: industri topbar covers .hdr-cari
+PASS  D1: industri topbar covers .hdr-oku
+PASS  D1: industri topbar covers .hdr-peta
+PASS  D1: industri topbar covers .hdr-soalan
+PASS  D1: industri topbar covers .status-talian
+PASS  D1: industri topbar covers .notif-btn
+PASS  D1: industri topbar covers .topbar-right > .btn-primary
+PASS  D1: industri topbar covers .topbar-right > .btn-ghost
+PASS  D1: industri topbar covers .prof-akaun
+PASS  D1: industri topbar floor is 44px !important
+PASS  D1: industri .topbar-cari margin-right 0
+PASS  D1: rvp-sidebar rule present
+PASS  D1: rvp-sidebar covers .brand-anchor
+PASS  D1: rvp-sidebar covers .nav-a
+PASS  D1: rvp-sidebar covers .nav-parent
+PASS  D1: rvp-sidebar covers .nav-child
+PASS  D1: rvp-sidebar covers .sidebar-togol
+PASS  D1: rvp-sidebar floor is 44px !important
+PASS  D1: rvp-topbar rule present
+PASS  D1: rvp-topbar covers .topbar-menu
+PASS  D1: rvp-topbar covers .topbar-cari
+PASS  D1: rvp-topbar covers .hdr-cari
+PASS  D1: rvp-topbar covers .hdr-oku
+PASS  D1: rvp-topbar covers .hdr-peta
+PASS  D1: rvp-topbar covers .hdr-soalan
+PASS  D1: rvp-topbar covers .status-talian
+PASS  D1: rvp-topbar covers .notif-btn
+PASS  D1: rvp-topbar covers .topbar-right > .btn-primary
+PASS  D1: rvp-topbar covers .topbar-right > .btn-ghost
+PASS  D1: rvp-topbar covers .topbar-logo
+PASS  D1: rvp-topbar covers .prof-akaun
+PASS  D1: rvp-topbar floor is 44px !important
+PASS  D1: rvp-topbar .topbar-cari margin-right 0
+PASS  D1: officer <nav> carries rvp-sidebar
+PASS  D1: rvp-nav stays on .sidebar-body
+PASS  D1: existing .rvp-nav floor line byte-identical
+
+== PHP config bracket balance ==
+PASS  config/mylrmp-modules.php: brackets - [0] (0)
+PASS  config/mylrmp-modules.php: Q2 module order - RACUN|e-Premis|e-HTP|e-PCO|e-Iklan|e-Exam|e-Lesen LRMP|i-Services|e-Import|BAJA
+
+== TC-004 component acceptance ==
+PASS  M3: OfficerLayout header carries .rvp-topbar
+PASS  AC4: rail title keeps item.label
+PASS  AC4: new-tab hint in sr-only span
+PASS  AC5: 2+ children branch
+PASS  AC5: 1 child branch
+PASS  AC5: single child rendered as rvp-buka
+PASS  AC5: no separate Buka label row
+PASS  AC6/N1: transparent border on all rows
+PASS  AC6/N1: current row sets accent colour
+PASS  AC6/N2: reduced motion disables spinner
+
+== Scope: live path only, no backend files touched ==
+PASS  config/mylrmp-modules.php: not app/Http, routes, database
+PASS  resources/css/app.css: not app/Http, routes, database
+PASS  resources/js/Layouts/IndustriLayout.vue: not app/Http, routes, database
+PASS  resources/js/Layouts/OfficerLayout.vue: not app/Http, routes, database
+PASS  resources/js/Pages/Industri/Dashboard.vue: not app/Http, routes, database
+PASS  resources/js/Pages/Industri/PilihSyarikat.vue: not app/Http, routes, database
+PASS  resources/js/Pages/Officer/Dashboard.vue: not app/Http, routes, database
+PASS  AC1: no resources/views path in change set
+PASS  AC1: exactly 7 files in change set - 7
+
+== Trailing newline ==
+PASS  config/mylrmp-modules.php: ends with newline
+PASS  resources/css/app.css: ends with newline
+PASS  resources/js/Layouts/IndustriLayout.vue: ends with newline
+PASS  resources/js/Layouts/OfficerLayout.vue: ends with newline
+PASS  resources/js/Pages/Industri/Dashboard.vue: ends with newline
+PASS  resources/js/Pages/Industri/PilihSyarikat.vue: ends with newline
+PASS  resources/js/Pages/Officer/Dashboard.vue: ends with newline
+
+== Hashes (for the Git hand-off) ==
+d2bdf0cfc7fbeed2  config/mylrmp-modules.php
+567a07dcdf245a85  resources/css/app.css
+43a65e8e7c482fde  resources/js/Layouts/IndustriLayout.vue
+e7ca0ae16744671a  resources/js/Layouts/OfficerLayout.vue
+77f8d6b004c13487  resources/js/Pages/Industri/Dashboard.vue
+62ad6ee2158acefc  resources/js/Pages/Industri/PilihSyarikat.vue
+fdfb24a54f0c5c1d  resources/js/Pages/Officer/Dashboard.vue
+
+== Environment limits ==
+NOT RUN  php -l / php artisan view:cache / php artisan test - no PHP binary, no vendor/
+NOT RUN  vue-tsc / npm run build - no node_modules/
+Patch apply evidence: checks/patch-apply.txt (two-state, baseline origin/irfan_dev).
+No server was started.
+
+ALL CHECKS PASSED

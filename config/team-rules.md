@@ -103,8 +103,22 @@ Directory ownership:
 - Disagreement between CR and Dev -> the Leader decides; the decision and
   rationale are recorded in `04-cr/`.
 
+## Project closure
+
+- The Leader closes a project only after the last task card is done, reviewed and shipped.
+- On closure the Leader writes the final report in English and commissions **all three
+  translators** with that report as the single source:
+  [Trans-MS] -> `08-trans-ms/final-report.ms.md`,
+  [Trans-EN] -> `09-trans-en/final-report.en.md`,
+  [Trans-ZH] -> `10-trans-zh/final-report.zh.md`.
+- Each version keeps the same structure, tables and headings; every number, date and link is
+  identical in all three. Translators add no facts and never edit the source.
+- The Leader verifies the three files exist, are complete and consistent, then posts the
+  project-closed status naming all three paths. No closure status before that check.
+
 ## Definition of Done
 
 A task is done only when: acceptance criteria met, tests green, review approved,
 QA signed off, artefacts committed to the project directory, and the final status
-posted to the group.
+posted to the group with the three language versions of the final report (MS, EN, ZH)
+on disk.

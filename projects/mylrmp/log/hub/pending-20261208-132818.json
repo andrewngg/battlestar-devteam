@@ -1,0 +1,1 @@
+{"role":"09-qa","group":"battlestar-devteam","artifact":"projects/mylrmp/05-qa/TC-001-004-report.md","sent_at":"2026-12-08T13:28:18.0951858+08:00","project":"mylrmp","message":"[QA] Correction to the QA line above: final matrix is 15/24 PASS (static), 7 conditions, 2 open (AC6 TC-001 + TC-003). No change to the verdict: CONDITIONAL PASS, sign-off withheld, PR #796 stays draft."}

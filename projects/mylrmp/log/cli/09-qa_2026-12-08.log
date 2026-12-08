@@ -41,3 +41,13 @@ hand-off      : [QA] CONDITIONAL PASS TC-001-004 (PR #796) — 15/24 ACs verifie
 === end run record ===
 2026-12-08T13:28:18.0951858+08:00 [09-qa] [QA] Correction to the QA line above: final matrix is 15/24 PASS (static), 7 conditions, 2 open (AC6 TC-001 + TC-003). No change to the verdict: CONDITIONAL PASS, sign-off withheld, PR #796 stays draft.
 2026-12-08T13:28:18.0951858+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md
+2026-12-08T13:28:59.7944868+08:00 ["[QA]"] launched backend=hermes exit=0
+2026-12-08T13:28:59.7944868+08:00 ["[QA]"] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 15/24 criteria (7 conditions, 2 open ΓÇö AC6 480px tap targets); report `projects/mylrmp/05-qa/TC-001-004-report.md`; sign-off...
+2026-12-08T13:28:59.8272178+08:00 [09-qa] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 15/24 criteria (7 conditions, 2 open ΓÇö AC6 480px tap targets); report `projects/mylrmp/05-qa/TC-001-004-report.md`; sign-off...
+2026-12-08T14:17:03.2371171+08:00 [09-qa] [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 open.nReport: projects/mylrmp/05-qa/TC-001-004-report.md.
+2026-12-08T14:17:03.2371171+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md + evidence/rev2-*.txt
+2026-12-08T14:17:12.8415145+08:00 [09-qa] [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 open — D1 closed (AC6 both portals PASS static), D2 closed (patch == diff, reverse-apply 0). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+2026-12-08T14:17:12.8415145+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md + evidence/rev2-ac6-audit.txt, rev2-d2-patches.txt, rev2-runtime-gates.txt
+2026-12-08T14:17:40.8175325+08:00 ["[QA]"] launched backend=hermes exit=0
+2026-12-08T14:17:40.8175325+08:00 ["[QA]"] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 OPEN ΓÇö AC6 TC-001+TC-003 PASS static, D2 closed. Report: pro...
+2026-12-08T14:17:40.8614880+08:00 [09-qa] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 OPEN ΓÇö AC6 TC-001+TC-003 PASS static, D2 closed. Report: pro...

@@ -9,10 +9,13 @@
   **0** `.blade.php`, **0** routes, **0** controllers, **0** auth, **0** database.
 - No dev server, no build, no `npm`/`php` install, no Vite run. Static checks only.
 
-> **Superseded artefacts.** `03-dev/mylrmp-tc001-003.patch`, `changeset.md` and
-> `PR-07-dev.md` are the earlier both-path (Vue + Blade) delivery that CR rejected
-> on scope. They are kept for history only. The current artefact is
-> `03-dev/mylrmp-tc001-003-vue.patch` (7 files, 187 insertions, 40 deletions).
+> **Provenance artefacts (D2 resolved).** `03-dev/mylrmp-tc001-003.patch` and
+> `03-dev/mylrmp-tc001-003-vue.patch` are now **byte-identical** (md5
+> `a8a0c6a2a516696aad55d89d3cea686b`) and both equal the delivered 7-file diff
+> (164 insertions, 35 deletions) against `origin/irfan_dev`. The earlier
+> both-path (Vue + Blade) patch and the stale `-vue` revision are gone. `changeset.md`
+> and `PR-07-dev.md` are current. The Q3 tap-target amendment is recorded in
+> `changeset.md` and in the section at the end of this file.
 
 ## Change list by task
 
@@ -185,3 +188,69 @@ just these two files, so the fix does not exist only in the Downloads copy
 https://github.com/developer-unijaya/mylrmp2/pull/796 (OPEN, draft, base `irfan_dev`).
 
 [Dev] fix round 2 applied - scope restored, ready for re-review.
+
+## Q3 tap-target amendment - closes QA D1 (2026-12-08)
+
+- Source: `02-design/TC-001-003-amendment-q3.md` (binding, supersedes the Q3
+  tap-target enumeration and the AC6 block).
+- Tree: `C:/Users/Admin/work/mylrmp2`, branch `TC-001-003/gui-revamp`,
+  HEAD `4fd2bec8` + these two edits, uncommitted (task card: do not commit).
+- Scope: exactly two edits. No sidebar rule, no `rvp-sidebar` class, no route,
+  no controller, no backend, no template logic, no server.
+
+| # | File:line | Change |
+|---|---|---|
+| 1 | `resources/js/Layouts/IndustriLayout.vue:739` | Topbar `:is()` extended with `.hdr-soalan`, `.topbar-right > .btn-primary`, `.topbar-right > .btn-ghost`; 44 px `min-width`/`min-height` kept and pinned with `!important` (amendment §3.3) so the baseline 36x40 sizing is overridden. |
+| 2 | `resources/css/app.css:8493` | `.rvp-topbar` 44 px rule extended with `.topbar-logo`, `.prof-akaun`, `.topbar-right > .btn-primary`, `.topbar-right > .btn-ghost`; 44 px with `!important`. |
+
+Why `!important`: the baseline bar rules are (0,4,0) and the revamp rules are
+(0,3,0)/(0,2,0), so the 44 px text was inert without the pin (amendment §3.3).
+Only `min-width`/`min-height` are forced.
+
+### Verification
+
+| Command | Result |
+|---|---|
+| `node projects/mylrmp/03-dev/checks/static-check.mjs` | `ALL CHECKS PASSED`; new `D1:` assertions confirm both rules cover the added controls and use the `!important` 44 px floor. Log: `03-dev/checks/static-checks.txt`. |
+| `git diff --name-status origin/irfan_dev` | exactly 7 paths; only `app.css` and `IndustriLayout.vue` changed this round. |
+| `git apply --check` (baseline) | exit 0; reverse on tree exit 0; forward on tree exit 1. Log: `03-dev/checks/patch-apply.txt`. |
+| Patches | `mylrmp-tc001-003.patch` == `mylrmp-tc001-003-vue.patch`, md5 `a8a0c6a2a516696aad55d89d3cea686b`, 7 files, 164 insertions / 35 deletions. |
+
+**Not run:** rendered 480 px gate (amendment §6 / QA C5) - no server/browser on
+this node; QA must execute it. No `php`/`npm` build either.
+
+[Dev] Q3 tap-target amendment applied (2 edits, D1) - ready for CR/QA re-check.
+
+## TC-005 - Q3 amendment 3.1/3.2 in full (widened round, 2026-12-08)
+
+The section above records the first, topbar-only round. It is **superseded** by
+the Leader ruling `00-brief/ruling-pr7-r3-m1-amendment-scope.md` (D3) and card
+`00-brief/TC-005-q3-amendment-closeout.md`: the binding amendment §3.1/§3.2 is
+now implemented in full, plus CR B1/N1/N3.
+
+- Tree: `C:/Users/Admin/work/mylrmp2`, branch `TC-001-003/gui-revamp`, on top of
+  `4fd2bec8`; 3 files modified, **no commit**, no server.
+- `IndustriLayout.vue:738-755`: 5-selector sidebar floor with both `min-*`
+  `!important`; full 11-control topbar set (adds `.topbar-cari`,
+  `.status-talian`); `.topbar-cari { margin-right: 0 }`.
+- `OfficerLayout.vue:152`: `rvp-sidebar` on the outer `<nav>`; `rvp-nav` stays
+  on `.sidebar-body`.
+- `app.css:8490-8502`: `.rvp-sidebar` block, `.hdr-cari` added to
+  `.rvp-topbar` (B1), `.rvp-topbar .topbar-cari { margin-right: 0 }`; the
+  existing `.rvp-nav` line is byte-identical.
+- `static-check.mjs`: full enumeration assertions and `--rev <sha>` mode. Run on
+  `4fd2bec8` it fails **25** assertions, including `.hdr-cari`,
+  `.status-talian`, the sidebar set and `rvp-sidebar`. Logs:
+  `checks/static-checks.txt` (green) and
+  `checks/static-checks-negative-control.txt` (red, exit 1).
+- Patches regenerated: byte-identical to `git diff origin/irfan_dev`, md5
+  `a4d426a6c97d2656416e98449995f2d3`, 7 files, 188 insertions / 36 deletions.
+  `checks/patch-apply.txt` is the two-state record.
+- N2: specificity corrected to baseline (0,5,0), industri (0,4,0),
+  `.rvp-topbar` (0,3,0).
+
+**Not run:** rendered gate C5 at 390 px and 480 px on both portals (amendment
+§6, sidebar selectors included) - no server/browser on this node. `php -l`,
+`php artisan test`, `npm run build` remain QA/CI gates.
+
+[Dev] TC-005 widened round applied (3 edits + N3, negative control recorded) - ready for CR r4 / QA C5.

@@ -1,0 +1,31 @@
+2026-12-08T14:49:23.4518351+08:00 [03-trans-ms] [Trans-MS] MS localized file ready: projects/mylrmp/08-trans-ms/final-report.ms.md. EN hand-off note attached.
+[Trans-MS] 9 sections, 7 subsections, 12 tables; 304 numeric tokens, 17 SHA prefixes, 1 URL, 181 code spans identical to the frozen source (sha256 5bd83510...).
+[Trans-MS] Verdicts APPROVE / CONDITIONAL PASS / project not closed preserved; no source edit, no added facts, no commit ([Git] ships).
+2026-12-08T14:49:23.4518351+08:00 [03-trans-ms] artifact: projects/mylrmp/08-trans-ms/final-report.ms.md + TC-006-handoff.en.md
+
+=== TC-006 run record 2026-12-08 ===
+role          : [Trans-MS] Translator MS (hermes, deepseek-flash)
+task          : TC-006 localise 00-brief/final-report.en.md -> 08-trans-ms/final-report.ms.md (Bahasa Melayu)
+source        : 00-brief/final-report.en.md sha256 5bd83510cbcfa5f2c488cda11d53012030a1bb622c3227157d4a481b1accc7ee
+                18897 B, 266 lines - frozen, read-only, digest unchanged before and after the run
+target        : 08-trans-ms/final-report.ms.md sha256 ff7ab5d994807c9f90f78dca881433cc034bd335239da579e56c4c225b20ca09
+                20309 B, 273 lines, UTF-8 without BOM, LF only, newline-terminated
+hand-off      : 08-trans-ms/TC-006-handoff.en.md (English)
+T1 file       : PASS - exists, non-empty, UTF-8, newline-terminated
+T2 outline    : PASS - 17 headings both sides (1 h1 + 9 h2 + 7 h3), identical order and levels
+T3 tables     : PASS - 12 tables, rows 5/9/5/5/10/6/6/5/10/10/5/13, column counts identical per table
+T4 diff scan  : PASS - 304 numeric tokens, identical multiset (81 distinct, 0 under, 0 over);
+                5x 2026-12-08; 17 x 8-hex SHA prefixes; 1 URL; 181 inline code spans, 0 missing / 0 added
+T5 verdicts   : PASS - APPROVE x1, CONDITIONAL PASS x1, "not closed" x1; project still NOT closed
+decisions     : identifiers untouched (myLRMP, RACUN, BAJA, e-LesEN LRMP, i-Services, PR #796, branch
+                and commit ids, paths, routes, selectors, class names, commands); verdict tokens kept
+                in English with a Malay gloss; commit subjects in section 5 kept verbatim (English
+                commit messages); portal names translated Company/Agent/Officer -> Syarikat/Ejen/Pegawai
+escalations   : none - no glossary gap, no ambiguous source passage, no source defect found
+git           : no commit, no push - TC-006 puts committing out of scope and [Git] commits for all roles
+dual-write    : cli log + hub mirror (2026-12-08_group.log) + pending-*.json (hub 404, designed offline path)
+=== end run record ===
+2026-12-08T14:50:11.917628+08:00 [03-trans-ms] Correction to the run record above: two prose-polish edits were made after the first scan, which changed the deliverable digest. Final target is sha256 794609ccd23d8de21fbd5af6ccb20947740c1a9a04e59c1dd4c2a35226a8971b, 20314 B, 273 lines. T1-T5 were re-run on the final bytes: all PASS, counts unchanged (17 headings, 12 tables, 304 numeric tokens, 181 code spans, 1 URL). Source digest still 5bd83510...
+2026-12-08T14:50:22.5529886+08:00 ["[Trans-MS]"] launched backend=hermes exit=0
+2026-12-08T14:50:22.5529886+08:00 ["[Trans-MS]"] "[Trans-MS]" task done - If you want, I can save this as a skill ("translator-ms-final-report") with the diff-check script bundled, so the EN and ZH runs reuse the same T1-T5 verifier.
+2026-12-08T14:50:22.6262551+08:00 [03-trans-ms] "[Trans-MS]" task done - If you want, I can save this as a skill ("translator-ms-final-report") with the diff-check script bundled, so the EN and ZH runs reuse the same T1-T5 verifier.

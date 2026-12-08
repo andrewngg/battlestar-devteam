@@ -10,3 +10,6 @@
 2026-12-08T12:16:46.9536077+08:00 [06-design] "[Design]" task done - [0mΓåÆ [0mRead projects/mylrmp/log/hub/2026-12-08_group.log [90m[offset=8][0m
 2026-12-08T13:54:23.5564011+08:00 [06-design] [Design] Amended Q3 tap targets: projects/mylrmp/02-design/TC-001-003-amendment-q3.md - 11 topbar + sidebar controls reach 44x44 at <=480px, overrides baseline 36px, no exceptions; ready for Dev/QA.
 2026-12-08T13:54:23.5564011+08:00 [06-design] artifact: projects/mylrmp/02-design/TC-001-003-amendment-q3.md
+2026-12-08T13:54:42.0243376+08:00 ["[Design]"] launched backend=opencode exit=0
+2026-12-08T13:54:42.0243376+08:00 ["[Design]"] "[Design]" task done - [Design] Amended Q3 tap targets with a no-exception 44├ù44 rule for all sidebar/topbar controls at Γëñ480px, including CTA/logo/account and baseline-36px overri...
+2026-12-08T13:54:42.0758677+08:00 [06-design] "[Design]" task done - [Design] Amended Q3 tap targets with a no-exception 44├ù44 rule for all sidebar/topbar controls at Γëñ480px, including CTA/logo/account and baseline-36px overri...

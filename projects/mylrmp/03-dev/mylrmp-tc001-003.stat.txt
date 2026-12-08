@@ -1,0 +1,8 @@
+ config/mylrmp-modules.php                     |   46 ++++++++++---------
+ resources/css/app.css                         |   49 +++++++++++++++++++++
+ resources/js/Layouts/IndustriLayout.vue       |   59 ++++++++++++++++++++++++-
+ resources/js/Layouts/OfficerLayout.vue        |    6 +--
+ resources/js/Pages/Industri/Dashboard.vue     |   19 +++++++-
+ resources/js/Pages/Industri/PilihSyarikat.vue |   33 +++++++++++++-
+ resources/js/Pages/Officer/Dashboard.vue      |   12 ++++-
+ 7 files changed, 188 insertions(+), 36 deletions(-)

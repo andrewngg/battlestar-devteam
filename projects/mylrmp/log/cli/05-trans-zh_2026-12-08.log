@@ -1,0 +1,35 @@
+=== TC-006 run record 2026-12-08T14:55:43+08:00 ===
+role          : [Trans-ZH] Translator ZH (hermes, deepseek-flash)
+task          : TC-006 Simplified Chinese version of 00-brief/final-report.en.md -> 10-trans-zh/final-report.zh.md
+source        : 00-brief/final-report.en.md sha256 5bd83510cbcfa5f2c488cda11d53012030a1bb622c3227157d4a481b1accc7ee
+                18897 B, 266 lines - frozen, read-only, digest unchanged after the run
+target        : 10-trans-zh/final-report.zh.md sha256 c15fad327a3744c7bce14faa3ca28d1037cd6a5e94692d9727cdaba5c0db300c
+                19661 B, 256 lines, UTF-8 without BOM, LF only, newline-terminated
+hand-off      : 10-trans-zh/TC-006-handoff.en.md (English)
+T1 file       : PASS - exists, non-empty, UTF-8, newline-terminated (0 CR, 256 LF, last byte 0a)
+T2 outline    : PASS - 17 headings both sides (1 h1 + 9 h2 + 7 h3); levels and section numbers
+                identical and in the same order (1-9, 2.1, 3.1, 3.2, 3.3, 4.1, 4.2, 4.3)
+T3 tables     : PASS - 12 tables, same positions; body rows 3/7/3/3/8/4/4/3/8/8/3/11, column
+                counts 5/5/3/3/3/5/5/4/2/3/2/2, identical per table; no cell reflowed into prose
+T4 diff scan  : PASS - 517 numeric tokens, 97 distinct, 0 missing / 0 added; 219 inline code spans
+                (whitespace-normalised), 153 distinct, 0 missing / 0 added; 18 hex tokens identical;
+                1 URL identical; 2026-12-08 x5 both sides; 16 list items both sides;
+                px patterns identical per multiset (3 px x3, 480 px x8, 44 px x6, 390 px x4, ...)
+T5 verdicts   : PASS - APPROVE x1, CONDITIONAL PASS x1, PASS (static) present, CONDITION/OPEN
+                columns intact, "not closed" x1 - the file states the project is NOT closed
+decisions     : headings translated, structure untouched; product terms kept in Latin script
+                (MyLRMP, RACUN, BAJA, e-Lesen LRMP, i-Services, PR #796, branch/commit ids, paths,
+                selectors, class names, commands); verdict tokens kept bilingual (APPROVE（批准）,
+                CONDITIONAL PASS（有条件通过）) so they diff against the English source; one
+                self-referential opening bullet re-pointed at the source file without adding a
+                path token; inline code spans never line-wrapped; verdicts and C1/C2/C5 unchanged
+escalations   : none - no glossary gap, no ambiguous source sentence, no missing figure
+git           : no commit, no push - TC-006 reserves committing to [Git] (team rules: only [Git]
+                and [DevOps] touch remotes)
+=== end run record ===
+2026-12-08T14:55:51.9054542+08:00 [05-trans-zh] [Trans-ZH] ZH localized file ready: projects/mylrmp/10-trans-zh/final-report.zh.md - 9 sections, 12 tables, all figures/dates/links identical to the frozen EN source.
+EN hand-off note: projects/mylrmp/10-trans-zh/TC-006-handoff.en.md - T1-T5 PASS, 517 numeric tokens and 219 code spans with 0 differences. No commit, no push (reserved to [Git]).
+2026-12-08T14:55:51.9054542+08:00 [05-trans-zh] artifact: projects/mylrmp/10-trans-zh/final-report.zh.md
+2026-12-08T14:56:08.3168852+08:00 ["[Trans-ZH]"] launched backend=hermes exit=0
+2026-12-08T14:56:08.3168852+08:00 ["[Trans-ZH]"] "[Trans-ZH]" task done - [Trans-ZH] ZH localized file ready: projects/mylrmp/10-trans-zh/final-report.zh.md - 9 sections, 12 tables, all figures/dates/links identical to the frozen EN s...
+2026-12-08T14:56:08.3478128+08:00 [05-trans-zh] "[Trans-ZH]" task done - [Trans-ZH] ZH localized file ready: projects/mylrmp/10-trans-zh/final-report.zh.md - 9 sections, 12 tables, all figures/dates/links identical to the frozen EN s...

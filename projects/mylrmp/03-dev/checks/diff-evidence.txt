@@ -1,0 +1,65 @@
+TC-004 fix-round diff evidence (2026-12-08)
+
+Delivery tree: C:/Users/Admin/work/mylrmp2
+Branch: TC-001-003/gui-revamp
+HEAD: d553b56c (fix round staged, not committed by [Dev])
+Base: origin/irfan_dev = 64c153fa
+
+== git diff --cached --name-status origin/irfan_dev ==
+M	config/mylrmp-modules.php
+M	resources/css/app.css
+M	resources/js/Layouts/IndustriLayout.vue
+M	resources/js/Layouts/OfficerLayout.vue
+M	resources/js/Pages/Industri/Dashboard.vue
+M	resources/js/Pages/Industri/PilihSyarikat.vue
+M	resources/js/Pages/Officer/Dashboard.vue
+
+== git diff --cached --stat origin/irfan_dev ==
+ config/mylrmp-modules.php                     | 46 ++++++++++++++-------------
+ resources/css/app.css                         | 38 ++++++++++++++++++++++
+ resources/js/Layouts/IndustriLayout.vue       | 45 ++++++++++++++++++++++++--
+ resources/js/Layouts/OfficerLayout.vue        |  4 +--
+ resources/js/Pages/Industri/Dashboard.vue     | 19 +++++++++--
+ resources/js/Pages/Industri/PilihSyarikat.vue | 33 +++++++++++++++++--
+ resources/js/Pages/Officer/Dashboard.vue      | 12 +++++--
+ 7 files changed, 162 insertions(+), 35 deletions(-)
+
+== git status --short (index complete; no commit made) ==
+M  resources/css/app.css
+M  resources/js/Layouts/IndustriLayout.vue
+M  resources/js/Layouts/OfficerLayout.vue
+M  resources/js/Pages/Industri/PilihSyarikat.vue
+M  resources/js/Pages/Officer/Dashboard.vue
+M  resources/views/components/layouts/industri.blade.php
+M  resources/views/components/layouts/officer.blade.php
+M  resources/views/industri/dashboard.blade.php
+D  resources/views/industri/pilih-syarikat.blade.php
+M  resources/views/layouts/industri.blade.php
+M  resources/views/officer/dashboard.blade.php
+
+== AC2 grep: banner selectors (app.css) ==
+app.css:8491: .rvp-topbar :is(.topbar-menu, .topbar-cari, .notif-btn, .hdr-oku, .hdr-peta, .hdr-soalan, .status-talian) { min-width: 44px; min-height: 44px; }
+
+== AC3 grep: tile-stat.muted ==
+app.css:1344: .tile-stat.muted { opacity: 0.35; }
+app.css:1345: .tile-stat.muted .tile-stat-n { color: var(--text-4); font-size: 20px; }
+
+== SHA-256 prefixes (from checks/static-checks.txt) ==
+d2bdf0cfc7fbeed2  config/mylrmp-modules.php
+1b4648663e3dc9a7  resources/css/app.css
+24b36f10b9df0ab2  resources/js/Layouts/IndustriLayout.vue
+0c7af54da8f36ca6  resources/js/Layouts/OfficerLayout.vue
+77f8d6b004c13487  resources/js/Pages/Industri/Dashboard.vue
+62ad6ee2158acefc  resources/js/Pages/Industri/PilihSyarikat.vue
+fdfb24a54f0c5c1d  resources/js/Pages/Officer/Dashboard.vue
+
+== Apply evidence ==
+Two-state record in checks/patch-apply.txt: baseline exit 0; post-image forward exit 1, reverse exit 0.
+
+== PR facts ==
+PR #796 https://github.com/developer-unijaya/mylrmp2/pull/796
+state OPEN, draft, head TC-001-003/gui-revamp @ d553b56, base irfan_dev.
+
+Fix commit SHA: pending - [Git] commits the staged working tree;
+after that commit the AC1 command `git diff --name-status origin/irfan_dev...HEAD`
+will list the same 7 paths, because the index and the post-image tree are identical.
