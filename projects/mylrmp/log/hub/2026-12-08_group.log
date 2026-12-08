@@ -60,3 +60,9 @@
 2026-12-08T13:27:23.9801483+08:00 [QA] CONDITIONAL PASS TC-001-004: 16/24 criteria verified statically, 6 on runtime gates, 2 open (480px tap targets). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
 [QA] Open: D1 480px selector vs spec ruling; D2 stale 03-dev patch set (mylrmp-tc001-003-vue.patch does not match the tree). Sign-off withheld; PR #796 stays draft.
 2026-12-08T13:27:23.9801483+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:28:00+08:00 [CR] TC-001..003 (no PR yet) changes-requested: primary KPI card carries no visual signal - its 3px rule loses to the shell rule (measured in Chromium) - and the Q7.2 tile hierarchy is missing.
+2026-12-08T13:28:00+08:00 [CR] Clean: 7 paths, 0 Blade, nav reorder loss-free, app.css append-only, 5/5 SFCs compile; report in projects/mylrmp/04-cr/.
+2026-12-08T13:28:00+08:00 [CR] 1 blocking + 1 major to fix, then re-review within 2h; QA gates (php artisan test, npm run build, DOM 480px) still open.
+2026-12-08T13:28:00+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:28:18.0951858+08:00 [QA] Correction to the QA line above: final matrix is 15/24 PASS (static), 7 conditions, 2 open (AC6 TC-001 + TC-003). No change to the verdict: CONDITIONAL PASS, sign-off withheld, PR #796 stays draft.
+2026-12-08T13:28:18.0951858+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
