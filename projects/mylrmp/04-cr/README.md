@@ -1,23 +1,32 @@
 # [CR] Review — TC-001..TC-003 MyLRMP GUI revamp (live Vue path)
 
-**CURRENT VERDICT: APPROVE (R5) — 0 blocking · 2 minor · 4 advisories/notes**
+**CURRENT VERDICT: APPROVE (R7) — B1 closed · 0 blocking**
 
-- Latest round: **R5** — `04-cr/pr-7-review-r5.md` · 2026-12-08 15:45 (+08) · round commit `a93306ba`
-  (fix rounds 3+4: F1/F2/F3). F1 **closed**, F2 **closed**, F3 **closed** — measured in Chromium at
-  1440/960/480: the four `.kpi-val` tops are equal (0 px offset), one card carries the 3px
-  `rgb(79,70,229)` top edge plus the raised shadow, "Diluluskan" is back to `rgb(0,104,55)`.
+- Latest round: **R7** — `04-cr/pr-7-review-r7.md` · 2026-12-08 16:10 (+08) · fix round 6 on
+  `fix/tc001-kpi-960` @ `88b150a4` + 1 uncommitted file (`IndustriLayout.vue`, +4 / −0, one hunk).
+  The clamp is now `@media (max-width: 1240px) and (min-width: 960px)`. Re-measured in a full
+  shell (242px sidebar in flow): **1241 = 4 × 219.75px, every label 21px on one line, value
+  offset 58/58/58/58**; **1240 / 1101 / 960 / 480 = 2×2** with equal widths and level values per
+  row; **no horizontal scroll** at 1440/1241/1240/1101/960/480. The 1201-1240 band is 2×2 by
+  design; card 1's label now wraps only below 1241 (probe: wraps at 1200, clean from 1201 in a
+  zero-scrollbar shell — equivalent to ~1221 in the 248px-sidebar shell).
 - Round history: R1 `pr-7-review.md` (REJECT) → R2 `pr-7-review-r2.md` (APPROVE, project clone) →
-  R3 `-r3` (CHANGES REQUESTED) → R4 `-r4` (APPROVE, Q3 amendment) → **R5 `-r5` (APPROVE)**.
+  R3 `-r3` (CHANGES REQUESTED) → R4 `-r4` (APPROVE, Q3 amendment) → R5 `-r5` (APPROVE) →
+  R6 `-r6` (CHANGES REQUESTED, B1) → **R7 `-r7` (APPROVE, B1 closed)**.
 - Still open, non-blocking: **N1** duplicate CTA on the `/industri/pilih-syarikat` empty state
   (R1 m1, carried — the fix recorded in `03-dev/README.md` fix-round-1 is not in the tree);
   **N2** the three non-primary KPI cards' top hairline now computes `3px transparent` instead of
-  the design's `1px --el-garis` (design Q1 signal 1 needs a [Design] ack); N3–N6 advisories, `-r5` §6.
-- Merge gate unchanged: PR #796 is **draft** (base `irfan_dev`, head `a93306ba`) and QA sign-off is
-  outstanding. CR reviews; [Git]/a human ships and merges.
+  the design's `1px --el-garis` (design Q1 signal 1 needs a [Design] ack); N3–N6 advisories, `-r5` §6;
+  new in R7: **N7** thin headroom at 1241 (~5-10px of content per card), **N8** card 2's chip+link
+  footer wraps at 1241 (row 185px vs 167 — all four cards stay level), **N9** the 455→219.75px step
+  at the 1240/1241 boundary. None block.
+- Ship/build gate: PR **#796 is merged** at `88b150a4`; R7 is 4 uncommitted lines on top of it.
+  `public/build` is from **15:42**, the source from **16:03**, and the built layout CSS contains
+  **no** 960px-and-up KPI clamp at all — **build before QA**, then [Git] ships the round.
 
 ---
 
-> **Below: R1 (2026-12-08), kept for the finding trail. Superseded by R5.** Its B1/B2 are closed by
+> **Below: R1 (2026-12-08), kept for the finding trail. Superseded by R6.** Its B1/B2 are closed by
 > measurement; its minors are closed, re-stated or carried in `-r5` §6.
 
 **R1 VERDICT: REJECT — 2 blocking, 15 non-blocking**

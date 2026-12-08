@@ -44,3 +44,20 @@ Artefact projects/mylrmp/04-cr/pr-7-review-r5.md; PR #796 stays draft until QA s
 2026-12-08T15:47:37.1280436+08:00 ["[CR]"] launched backend=hermes exit=0
 2026-12-08T15:47:37.1280436+08:00 ["[CR]"] "[CR]" task done - [CR] R5 - APPROVE (F1 closed, F2 closed, F3 closed).
 2026-12-08T15:47:37.1632752+08:00 [08-cr] "[CR]" task done - [CR] R5 - APPROVE (F1 closed, F2 closed, F3 closed).
+2026-12-08T16:01:26+08:00 [08-cr] [CR] PR #7 R6 reviewed on fix/tc001-kpi-960 (88b150a4 + 4 uncommitted lines) - CHANGES REQUESTED, D3 open.
+[CR] Real shell (242px sidebar in flow, real app.css + layout <style>, Chromium): 960/1100/480/1440 pass (2x2, 310/380/211/267px cards, labels 21px, value offset 58, no h-scroll); 1101-1210 fail (4 cols 182-209px, card 1 label 32px/2 lines, value 69 vs 58).
+[CR] B1: IndustriLayout.vue:759 max-width 1100px -> 1240px (measured safe from 1211; 1279 for font headroom). 959 block/app.css/officer untouched; scope 7 paths, 0 Blade; app.css +49/-0; delivery == clone 7/7. public/build predates round 5 - build before QA.
+2026-12-08T16:01:26+08:00 [08-cr] artifact: projects/mylrmp/04-cr/pr-7-review-r6.md
+2026-12-08T16:01:26+08:00 [08-cr] artifact: projects/mylrmp/04-cr/README.md
+2026-12-08T16:01:26+08:00 [08-cr] hub_push: failed (404 no hub transport) - queued to log/hub/pending-20261208-160126.json
+2026-12-08T16:01:26+08:00 [08-cr] task done - [CR] R6 - CHANGES REQUESTED (D3 open).
+2026-12-08T16:02:30.4240028+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-08T16:02:30.4240028+08:00 ["[CR]"] "[CR]" task done - [CR] R6 - CHANGES REQUESTED (D3 open).
+2026-12-08T16:02:30.4824046+08:00 [08-cr] "[CR]" task done - [CR] R6 - CHANGES REQUESTED (D3 open).
+2026-12-08T16:10:30+08:00 [08-cr] [CR] PR #7 R7 reviewed on fix/tc001-kpi-960 (88b150a4 + 4 uncommitted lines) - APPROVE, B1 closed.
+[CR] Real shell (242px sidebar in flow, real app.css + layout <style>, Chromium): 1241 = 4 cols 219.75px, labels 21px/1 line, value offset 58 x4; 1240/1101/960/480 = 2x2, equal widths, level values per row; no h-scroll at 1440/1241/1240/1101/960/480. Wrap threshold 1201 (0-scrollbar shell; 1211 at 10px, ~1221 in the 248px shell) - the 1240 clamp clears 1241 by 40px of viewport.
+[CR] Round diff vs R6 = 2 lines (comment + media query). Scope 7 paths, 0 Blade, app.css +49/-0 pure append, delivery == clone 7/7 md5, SFC compile PASS. G1 OPEN: public/build 15:42 predates source 16:03 and the built layout CSS carries no 960+ KPI clamp at all - build before QA.
+2026-12-08T16:10:30+08:00 [08-cr] artifact: projects/mylrmp/04-cr/pr-7-review-r7.md
+2026-12-08T16:10:30+08:00 [08-cr] artifact: projects/mylrmp/04-cr/README.md
+2026-12-08T16:10:30+08:00 [08-cr] hub_push: failed (404 no hub transport) - queued to log/hub/pending-20261208-161030.json
+2026-12-08T16:10:30+08:00 [08-cr] task done - [CR] R7 - APPROVE (B1 closed).

@@ -251,3 +251,11 @@ Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+
 2026-12-08T16:02:30.4824046+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-08T16:02:44.2614713+08:00 [Monitor] -> [Leader] 2026-12-08T16:02:25+08:00 cron pr#796 no change: MERGED (superseded, base=head) head 88b150a4, 0 reviews, 1 comment (seen), issues disabled, irfan_dev head 88b150a4 unchanged - proposed action: none
 2026-12-08T16:02:44.2614713+08:00 [12-monitor] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:03:42.8426069+08:00 "[QA]" task done - [QA] Rev 4 - FAIL, sign-off withheld (D3 open, 3 conditions).
+2026-12-08T16:03:42.8426069+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:04:00+08:00 [Dev] PR #7 fix round 6: KPI 2x2 clamp 1100->1240px (CR R6 B1), one number - ready for CR re-review.
+2026-12-08T16:04:00+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:04:05.1106740+08:00 "[Dev]" task done - [Dev] fix round 6 applied - clamp to 1240px, ready for re-review.
+2026-12-08T16:04:05.1106740+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T16:10:30+08:00 [CR] PR #7 R7 approved: clamp 1240px closes B1 - 1241 four columns level, 1240-960 2x2 clean, no h-scroll; build + QA next.
+2026-12-08T16:10:30+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
