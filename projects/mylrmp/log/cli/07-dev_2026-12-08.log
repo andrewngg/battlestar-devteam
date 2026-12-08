@@ -80,3 +80,8 @@
 2026-12-08T15:32:58.8720592+08:00 ["[Dev]"] launched backend=opencode exit=0
 2026-12-08T15:32:58.8720592+08:00 ["[Dev]"] "[Dev]" task done - [Dev] fix round 3 applied (F1, F2, F3) - measured baselines restored, ready for re-review.
 2026-12-08T15:32:58.8955837+08:00 [07-dev] "[Dev]" task done - [Dev] fix round 3 applied (F1, F2, F3) - measured baselines restored, ready for re-review.
+2026-12-08T15:36:14.5605359+08:00 [07-dev] [Dev] PR #796 fix round 4 applied: one rule - all four KPI cards reserve a 3px top border (transparent), primary only swaps the colour to indigo, so value rows share one baseline. Both trees cmp SAME, 7 paths vs baseline unchanged, SFC compile OK, no commit - ready for re-review.
+2026-12-08T15:36:14.5605359+08:00 [07-dev] artifact: projects/mylrmp/03-dev/
+2026-12-08T15:36:37.2385835+08:00 ["[Dev]"] launched backend=opencode exit=0
+2026-12-08T15:36:37.2385835+08:00 ["[Dev]"] "[Dev]" task done - [Dev] fix round 4 applied - KPI baselines equal at 3px, ready for re-review.
+2026-12-08T15:36:37.2656782+08:00 [07-dev] "[Dev]" task done - [Dev] fix round 4 applied - KPI baselines equal at 3px, ready for re-review.

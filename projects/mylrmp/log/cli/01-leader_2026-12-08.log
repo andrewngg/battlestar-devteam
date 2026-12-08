@@ -52,3 +52,6 @@ Monitoring gate satisfied - PR #796 still draft, gates C1/C2/C5 unwaived, projec
 [Leader] Watch spec rev 2: irfan_dev head surface, E12 new version / E13 PR superseded / E14 divergence - 00-brief/watch-spec-mylrmp.md.
 [Leader] Task card TC-007 issued: V1 asset commit + fast-forward to irfan_dev - owner [Git] with [Dev] build, due 2026-12-09 18:00 +08.
 2026-12-08T15:44:31.1357063+08:00 [01-leader] artifact: projects/mylrmp/00-brief/
+2026-12-08T15:44:53.6166835+08:00 ["[Leader]"] launched backend=hermes exit=0
+2026-12-08T15:44:53.6166835+08:00 ["[Leader]"] "[Leader]" task done - Dual-write: CLI log and hub mirror written; hub push 404, queued as pending-20261208-154431.json (the known missing /groups/{group}/messages route, not a blocke...
+2026-12-08T15:44:53.6449755+08:00 [01-leader] "[Leader]" task done - Dual-write: CLI log and hub mirror written; hub push 404, queued as pending-20261208-154431.json (the known missing /groups/{group}/messages route, not a blocke...

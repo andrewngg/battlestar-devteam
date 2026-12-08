@@ -47,3 +47,17 @@
 2026-12-08T15:36:18.9194526+08:00 [Git] commits ahead of origin/main = 24
 2026-12-08T15:36:18.9194526+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations; verified draft=true state=OPEN; body updated with monitoring scope and evidence
 2026-12-08T15:36:18.9194526+08:00 [Git] no force-push, no merge; PR remains draft for human merge
+2026-12-08T15:45:37.6715583+08:00 [Git] ship branch=TC-001-003/gui-revamp sha=88b150a44ebad33f6bb5f900c1d824204a0be0b7 remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T15:45:37.6715583+08:00 [Git] commits ahead of origin/irfan_dev = 5
+2026-12-08T15:46:27.6900406+08:00 [Git] TASK TC-007 V1 asset commit + fast-forward to irfan_dev - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks
+2026-12-08T15:46:27.6900406+08:00 [Git] pre-commit state: TC-001-003/gui-revamp @ a93306ba; public/build dirty = manifest.json modified (1333+/1329-) + 349 untracked asset files; public/build intentionally tracked (D8 s4)
+2026-12-08T15:46:27.6900406+08:00 [Git] commit 88b150a4 chore(build): rebuild public/build for a93306ba - 350 files, +10638/-1329 (manifest.json + 349 assets/*)
+2026-12-08T15:46:27.6900406+08:00 [Git] push task branch: scripts/gh-ship.ps1 -Branch TC-001-003/gui-revamp -NoPR -Project mylrmp -> origin; remote ref verified = 88b150a4
+2026-12-08T15:46:27.6900406+08:00 [Git] FF precheck: origin/irfan_dev..HEAD = 5, HEAD..origin/irfan_dev = 0, git merge-base --is-ancestor origin/irfan_dev HEAD = true - fast-forward safe
+2026-12-08T15:46:27.6900406+08:00 [Git] push: GIT_TERMINAL_PROMPT=0 git push origin HEAD:irfan_dev -> 64c153fa..88b150a4 (fast-forward, no force)
+2026-12-08T15:46:27.6900406+08:00 [Git] gh api verify: branches/irfan_dev = 88b150a4; branches/TC-001-003/gui-revamp = 88b150a4 (equal)
+2026-12-08T15:46:27.6900406+08:00 [Git] acceptance: git ls-tree -r irfan_dev public/build = 350 files (manifest.json + assets/*); irfan_dev log linear, no merge commit
+2026-12-08T15:46:27.6900406+08:00 [Git] V1 row for D8 section 7 (for [Leader] to record, 00-brief is Leader-owned): V1 = 88b150a4, 2026-12-08, TC-001..TC-003 + TC-004/TC-005 rounds + rebuilt public/build
+2026-12-08T15:46:27.6900406+08:00 [Git] PR #796: GitHub auto-marked MERGED at 2026-12-08T07:45:47Z (events merged+closed) with mergeCommit.oid = 88b150a4 (the head commit) as a side effect of the ff push to its base branch; no merge command was issued, no merge commit exists
+2026-12-08T15:46:27.6900406+08:00 [Git] PR #796 recorded as SUPERSEDED (compares nothing); closed by GitHub, not by the team; a merged PR cannot be reopened; comment posted https://github.com/developer-unijaya/mylrmp2/pull/796#issuecomment-7509981582
+2026-12-08T15:46:27.6900406+08:00 [Git] no force-push, no rebase, no merge command, no PR close by [Git], no tag, main untouched

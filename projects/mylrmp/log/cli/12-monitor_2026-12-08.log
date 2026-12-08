@@ -16,3 +16,6 @@
 2026-12-08T15:49:14.0837530+08:00 [12-monitor] artifact: projects/mylrmp/11-monitor/2026-12-08-alerts.md
 2026-12-08T15:49:46.1835068+08:00 [12-monitor] [Monitor] -> [Leader] 2026-12-08T15:49:45+08:00 hub group/battlestar-devteam (09-qa, 15:48:14) QA sign-off FAIL on merged V1 88b150a4: 17/24, 1 fail TC-001 AC3 @960px (rev3-kpi-960.png); QA says no rollback ordered, fix round 5 required, @devops @Leader named. Observation E11 - GitHub watch surfaces unchanged, no reply sent, no rollback, no incident channel (no deploy surface exists) - proposed action: escalate.
 2026-12-08T15:49:46.1835068+08:00 [12-monitor] artifact: projects/mylrmp/11-monitor/2026-12-08-inbound.md#item-2
+2026-12-08T15:50:09.9046100+08:00 ["[Monitor]"] launched backend=hermes exit=0
+2026-12-08T15:50:09.9046100+08:00 ["[Monitor]"] "[Monitor]" task done - 2. Spec E5 says "MERGED ΓåÆ close the watch"; rev 2 says a superseded PR is not a close condition. I kept the watch OPEN on `irfan_dev` and flagged the conflict...
+2026-12-08T15:50:09.9343886+08:00 [12-monitor] "[Monitor]" task done - 2. Spec E5 says "MERGED ΓåÆ close the watch"; rev 2 says a superseded PR is not a close condition. I kept the watch OPEN on `irfan_dev` and flagged the conflict...

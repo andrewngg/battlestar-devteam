@@ -93,6 +93,19 @@ Directory ownership:
 - The PR body is the hand-off: test evidence, CR verdict and QA matrix live
   there. No evidence, no approval.
 
+## Version tracking
+
+- Some owners track versions on a long-lived branch of the delivery repo (for mylrmp2:
+  `irfan_dev`). When the owner names such a branch, every verified round is committed on the
+  task branch, then fast-forwarded into the tracking branch and pushed, so the branch history
+  is the version record. No force-push, no history rewrite; if the tracking branch has
+  diverged, stop and escalate.
+- The draft PR stays the review surface while it still shows a diff; once the tracking branch
+  reaches the same commit the PR compares nothing — record it as superseded in the ship log
+  and tell the owner before closing it.
+- The Monitor watches the tracking branch head as well as the PR, so a new version is a
+  reportable event.
+
 ## Escalation
 
 - Blocked more than 2 hours -> post in the group and emit a CLI alert ->
