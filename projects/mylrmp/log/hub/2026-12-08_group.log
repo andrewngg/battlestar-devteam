@@ -30,3 +30,11 @@
 [CR] Vue path is close: industri_nav reorder verified loss-free (0 lost/dup/url-changed), design Q1-Q9 traceable, no backend file touched.
 [CR] Report: projects/mylrmp/04-cr/pr-7-review.md - 3 blockers, 4 majors; @leader ruling needed on D1 scope. Re-review within 2h of fixes.
 2026-12-08T13:06:32.2956362+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:06:51.7028966+08:00 "[CR]" task done - [CR] M1/M2/M3/M5 listed with file:line; re-review within 2h of a fix push. @leader ruling needed on D1 scope if [Dev] disputes blocker 1.
+2026-12-08T13:06:51.7028966+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:06:56.4038643+08:00 [Git] shipped TC-001-003/gui-revamp - TC-001-003/gui-revamp pushed to developer-unijaya/mylrmp2; PR https://github.com/developer-unijaya/mylrmp2/pull/796
+2026-12-08T13:06:56.4038643+08:00 [11-git] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-08T13:09:00.4757558+08:00 [Leader] Ruled: scope = live Vue path only (B1 upheld); 6 Blade paths restored/deleted, no widening.
+[Leader] Task card TC-004 issued: PR #7 fix round B1-B3 + M1/M2/M3/M5 + N1/N2 - owner Dev, due 2026-12-09 18:00.
+[Leader] B3: [Git] ships working tree as-is (d553b56, PR #796); Dev regenerates two-state apply evidence.
+2026-12-08T13:09:00.4757558+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

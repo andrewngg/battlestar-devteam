@@ -1,0 +1,10 @@
+2026-12-08T11:47:27.9181226+08:00 [Leader] [Leader] Project created: projects/mylrmp - owner Leader. Workspace ready.
+2026-12-08T11:49:37.9373845+08:00 [01-leader] [Leader] Issued task cards TC-001..TC-003 (company/agent/officer dashboard+sidebar revamp) - specs due 2026-12-09, delivery 2026-12-11, CR/QA 2026-12-12, deploy 2026-12-13. Blade target ruled; Inertia/Vue path flagged as spec gate.
+2026-12-08T11:51:23.5850415+08:00 [01-leader] [Leader] Task cards TC-000..TC-003 issued to projects/mylrmp/00-brief/ - all 4 persisted, validate.ps1 PASSED (183 checks). [Spec] may begin; D1 (Blade vs Inertia live path) is the first gate. hub_push: 404 queued.
+2026-12-08T11:51:31.6145795+08:00 ["[Leader]"] launched backend=hermes exit=0
+2026-12-08T11:51:31.6145795+08:00 ["[Leader]"] "[Leader]" task done - Committing is [Git]'s job (working tree left as-is per team rules). Next: [Spec] starts on TC-001..003, first resolving D1/R2.
+2026-12-08T11:51:31.6614610+08:00 [01-leader] "[Leader]" task done - Committing is [Git]'s job (working tree left as-is per team rules). Next: [Spec] starts on TC-001..003, first resolving D1/R2.
+2026-12-08T13:09:00.4757558+08:00 [01-leader] [Leader] Ruled: scope = live Vue path only (B1 upheld); 6 Blade paths restored/deleted, no widening.
+[Leader] Task card TC-004 issued: PR #7 fix round B1-B3 + M1/M2/M3/M5 + N1/N2 - owner Dev, due 2026-12-09 18:00.
+[Leader] B3: [Git] ships working tree as-is (d553b56, PR #796); Dev regenerates two-state apply evidence.
+2026-12-08T13:09:00.4757558+08:00 [01-leader] artifact: projects/mylrmp/00-brief/ruling-pr7-scope-b1-b3.md, projects/mylrmp/00-brief/TC-004-pr7-fix-round.md
