@@ -104,7 +104,7 @@ working tree is **not** the build. That hunk is R6's fix; see §5.
 
 ## 3. Gate 3 — rendered geometry at 390 / 480: **evidence reproduced, PASS for the accepted slice**
 
-`run1a/company-build-measure.json`, `run1a/officer-measure.json`, `run1a/*-rund1.png`
+`run1a/company-build-measure.json`, `run1a/officer-measure.json`, `run1a/*-build88b150a4.png`
 
 Re-measured on an independent harness built from the **committed** bytes, no reuse of the earlier
 JSON or PNGs. Every figure in the hand-off reproduces:
