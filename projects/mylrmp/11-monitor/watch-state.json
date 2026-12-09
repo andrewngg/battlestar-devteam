@@ -5,9 +5,9 @@
   "repo": "developer-unijaya/mylrmp2",
   "watch_spec_rev": 2,
   "pr": 796,
-  "last_ok_tick": "2026-12-08T18:03:11+08:00",
+  "last_ok_tick": "2026-12-09T11:03:15+08:00",
   "last_ok_tick_channel": "cron",
-  "last_tick_result": "ok",
+  "last_tick_result": "alert",
   "state": "MERGED",
   "isDraft": true,
   "headRefName": "TC-001-003/gui-revamp",
@@ -19,22 +19,54 @@
   "mergedAt": "2026-12-08T07:45:47Z",
   "mergedWithoutCommand": true,
   "mergeCommitOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
-  "prSuperseded": true,
-  "prSupersededReason": "irfan_dev contains the task-branch head (compare from 88b150a4 -> status=ahead, ahead_by=3, behind_by=0); the PR compares nothing.",
+  "prSuperseded": false,
+  "prSupersededReason": "WITHDRAWN 2026-12-09T11:03:15+08:00. The superseded finding rested on irfan_dev containing 88b150a4; the branch was rewound to 64c153fa and compare 88b150a4...irfan_dev now returns status=behind, ahead_by=0, behind_by=5. The base no longer contains the head. PR itself untouched (state=MERGED, mergeCommit.oid=88b150a4).",
   "taskBranchHead": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
   "taskBranchAdvancedThisRound": false,
   "tracking_branch": {
     "name": "irfan_dev",
-    "head": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
-    "headShort": "163e8b84",
-    "headDate": "2026-12-08T09:22:31Z",
-    "headSubject": "Revert \"fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles\"",
-    "version": "post-V2 (two commits: fix 763795fa + revert 163e8b84; net tree identical to V2)",
-    "previousHead": "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
-    "containsTaskHead": true,
-    "diverged": false
+    "protected": false,
+    "head": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+    "headShort": "64c153fa",
+    "headDate": "2026-12-01T03:58:02Z",
+    "headSubject": "Merge pull request #794 from developer-unijaya/feat/super-admin-satu-klik",
+    "previousHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+    "previousHeadDate": "2026-12-08T09:22:31Z",
+    "previousHeadSubject": "Revert \"fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles\"",
+    "containsTaskHead": false,
+    "compareFromLastSeen": {
+      "base": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 8
+    },
+    "compareFromTaskHead": {
+      "base": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 5
+    },
+    "diverged": true,
+    "divergedDetectedAt": "2026-12-09T11:03:15+08:00",
+    "divergedKind": "ref rewound 8 commits (reset / force-push); head is not a descendant of the last seen version - D8 breach",
+    "commitsOffBranch": [
+      "d553b56c",
+      "4fd2bec8",
+      "3a40ec1a",
+      "a93306ba5d58bfde4d8301f551add3cdc2828010",
+      "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+      "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
+      "763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa",
+      "163e8b84a0d141da4c0ff5a4655d4290b735f475"
+    ],
+    "objectsStillResolvable": true,
+    "taskHeadBranches": [
+      "TC-001-003/gui-revamp"
+    ]
   },
   "irfanDevHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+  "irfanDevHeadNote": "Deliberately NOT set to the observed 64c153fa: E14 says not to advance the ledger on divergence, so this field stays at the last legitimately seen version and the next tick re-detects the rewind. The observed ref is in tracking_branch.head and observedIrfanDevHead.",
+  "observedIrfanDevHead": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
   "seenIrfanDevShas": [
     "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
     "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
@@ -42,6 +74,7 @@
     "763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa",
     "163e8b84a0d141da4c0ff5a4655d4290b735f475"
   ],
+  "seenIrfanDevShasNote": "Unchanged this tick (5 entries) per E14. An unchanging list does not mean the surface is unchanged: the rewind is tracked by tracking_branch.diverged and openIncident.",
   "liveSurface": "irfan_dev (tracking-branch head) - further pushes are the version events",
   "statusChecks": [],
   "seenReviewIds": [],
@@ -56,6 +89,20 @@
     "hub:2026-12-08T16:20:09.6504949+08:00#11-git",
     "hub:2026-12-08T16:36:43.7727821+08:00#09-qa"
   ],
+  "openIncident": {
+    "id": "E14-irfan_dev-64c153fa",
+    "trigger": "E14",
+    "openedAt": "2026-12-09T11:03:15+08:00",
+    "source": "irfan_dev",
+    "alertedHead": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+    "priorHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+    "proposedAction": "escalate",
+    "alertFile": "projects/mylrmp/11-monitor/2026-12-09-alerts.md",
+    "inboundRef": "projects/mylrmp/11-monitor/2026-12-09-inbound.md (Tick 2026-12-09T11:03:12+08:00)",
+    "statusLineEveryMin": 30,
+    "lastStatusAt": "2026-12-09T11:03:15+08:00",
+    "dedupeRule": "No second E14 alert for head 64c153fa while this incident is open; 30-minute status lines instead. A new head on irfan_dev (E12), a fresh rewind (E14) or an issues flip (E9) still reports normally."
+  },
   "reverifyTick": {
     "at": "2026-12-08T18:03:17+08:00",
     "delta_since": "2026-12-08T18:03:11+08:00",
@@ -67,28 +114,33 @@
   "hasIssuesEnabled": false,
   "issuesSurface": "disabled",
   "lastChecked": {
-    "at": "2026-12-08T18:03:11+08:00",
+    "at": "2026-12-09T11:03:15+08:00",
     "state": "MERGED",
     "isDraft": true,
     "headRefOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
     "reviews": 0,
     "comments": 1,
     "hasIssuesEnabled": false,
-    "irfanDevHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+    "irfanDevHead": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
     "irfanDevCompare": {
-      "status": "ahead",
-      "ahead_by": 2,
-      "behind_by": 0
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 5
     },
-    "delta": "E12: irfan_dev 5fb318e5 -> 163e8b84 (fix 763795fa 09:08:31Z then revert 163e8b84 09:22:31Z); net tree 0c1361cc identical to V2, compare files=0 (E11 observation). PR surfaces unchanged."
+    "irfanDevCompareFromLastSeen": {
+      "status": "behind",
+      "ahead_by": 0,
+      "behind_by": 8
+    },
+    "delta": "irfan_dev rewound 163e8b84 -> 64c153fa (8 commits behind the last seen version); E14 fired and prSuperseded withdrawn. Every PR surface identical to the 2026-12-09T10:02:14+08:00 tick."
   },
   "watchedSurfaces": [
-    "pr#796 (terminal - MERGED, superseded)",
+    "pr#796 (terminal - MERGED; superseded finding withdrawn 2026-12-09)",
     "pr#796/reviews (terminal)",
     "pr#796/comments (terminal)",
     "repo/config:hasIssuesEnabled",
     "issues (conditional - skipped while disabled)",
-    "irfan_dev head (live, rev 2 / D8)"
+    "irfan_dev head (live, rev 2 / D8 - DIVERGED, incident open)"
   ],
   "outOfScope": [
     "deploy/preview URL",
@@ -103,6 +155,6 @@
   "cronJobId": "4a684a1e9695",
   "baselineTickUtc": "2026-12-08T07:32:41Z",
   "baselineSnapshot": "projects/mylrmp/11-monitor/2026-12-08-baseline.md",
-  "openSpecQuestion": "E5 says 'report once, then close the watch'; rev 2 plus the D8 tick instruction say the watch continues on irfan_dev. Watch kept OPEN on irfan_dev; the E5 close clause was held, not executed. [Leader] to record or amend in 00-brief/.",
-  "notes": "Dedupe ledger. An item is reported once, on the tick that first sees its id. Re-reading must be idempotent: same state in, zero messages out. State is NOT advanced on a failed tick (E10) - the next good tick reports the accumulated delta once. Post-merge the PR surfaces are terminal: only an irfan_dev head change (E12), divergence (E14) or an issues flip (E9) can fire again. 18:03 tick: two commits landed on irfan_dev (763795fa 'fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles' at 09:08:31Z, then 163e8b84 reverting it at 09:22:31Z); the revert restores tree 0c1361cc = the V2 tree, so net delivered content is unchanged and the fix is not in the tree (E11 observation, escalate). Both commits are backend-only (no public/build, no resources/ paths) so no build-staleness question arises. Task branch still 88b150a4, PR #796 still superseded."
+  "openSpecQuestion": "E5 says 'report once, then close the watch'; rev 2 plus the D8 tick instruction say the watch continues on irfan_dev. Watch kept OPEN on irfan_dev; the E5 close clause was held, not executed. [Leader] to record or amend in 00-brief/. Second question opened 2026-12-09: rev 2 has no trigger for 'irfan_dev rewound to a SHA already in seenIrfanDevShas'. E14 was applied on the descendant test (ahead_by=0, behind_by=8), which is the reading that matches D8's no-reset rule; [Leader] to confirm.",
+  "notes": "Dedupe ledger. An item is reported once, on the tick that first sees its id. Re-reading is idempotent: same state in, zero messages out. State is NOT advanced on a failed tick (E10) and the irfan_dev ledger is NOT advanced on divergence (E14). 2026-12-09T11:03 tick: irfan_dev head moved 163e8b84 (2026-12-08T09:22:31Z) -> 64c153fa (2026-12-01T03:58:02Z), 8 commits backward onto the rev-2 baseline SHA; compare 163e8b84...irfan_dev = behind 0/8 and compare 88b150a4...irfan_dev = behind 0/5, so the branch no longer contains V1 (a93306ba + build 88b150a4), V2 (5fb318e5), the fix 763795fa or its revert 163e8b84 - only pre-V1 content up to PR #794 remains. Both commits still resolve as objects and 88b150a4 is head of TC-001-003/gui-revamp only, so the ref was moved, not history deleted. PR #796 untouched: MERGED, isDraft true, head 88b150a4, 0 reviews, 1 known comment, issues disabled."
 }
