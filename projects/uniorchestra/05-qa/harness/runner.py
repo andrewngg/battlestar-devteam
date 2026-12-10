@@ -33,6 +33,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
 import rows  # noqa: E402
+import phase2_rows  # noqa: E402
 
 
 # --------------------------------------------------------------------------- io
@@ -336,6 +337,32 @@ def grade(row: dict, repo: Path, python: str, server: Server | None) -> dict:
             "failures": failures, "defects": defects}
 
 
+def grade_phase2(row: dict, repo: Path, python: str) -> dict:
+    """Run one TC-024 probe against the Phase 2 surface.
+
+    Same contract as a matrix row: the probe exits non-zero when the criterion
+    does not hold, and a run where the probe did not answer 'CONFIRMED' is a
+    FAIL, never a silent pass.
+    """
+    script = HERE / "phase2_checks.py"
+    command = f"python harness/phase2_checks.py {row['check']}"
+    log = ["$ " + command]
+    proc = subprocess.run([python, str(script), row["check"]], cwd=str(repo),
+                          capture_output=True, text=True,
+                          env={**os.environ, "PYTHONIOENCODING": "utf-8"})
+    log.append(proc.stdout.rstrip())
+    if proc.stderr.strip():
+        log.append("[stderr] " + proc.stderr.rstrip())
+    log.append(f"[exit {proc.returncode}]")
+    failures = []
+    if proc.returncode != 0:
+        failures.append(f"probe {row['check']} exited {proc.returncode}")
+    if "CONFIRMED:" not in (proc.stdout or ""):
+        failures.append(f"probe {row['check']} printed no CONFIRMED line")
+    status = "FAIL" if failures else "PASS"
+    return {"status": status, "command": command, "log": log, "failures": failures}
+
+
 # -------------------------------------------------------------------------- main
 
 
@@ -420,6 +447,27 @@ def main(argv: list[str] | None = None) -> int:
         if server is not None:
             server.stop()
 
+    # TC-024: the Phase 2 surface (TC-020/021/022/023F) has no matrix row, so
+    # its probes run as their own rows and are counted separately.
+    phase2 = []
+    for row in phase2_rows.ROWS:
+        res = grade_phase2(row, repo, python)
+        log = [f"row: {row['id']} ({row['card']}) - {row['title']}",
+               f"criterion: {row['criterion']}", "", "--- output ---",
+               *res["log"], "", "--- verdict ---", res["status"]]
+        for failure in res["failures"]:
+            log.append("FAILURE: " + failure)
+        evidence = out / f"{row['id']}.log"
+        evidence.write_text("\n".join(log) + "\n", encoding="utf-8")
+        shown = f"{args.label}/{args.run}/{row['id']}.log"
+        print(f"{res['status']} {row['id']} {res['command']} {shown}", flush=True)
+        phase2.append({
+            "id": row["id"], "card": row["card"], "title": row["title"],
+            "criterion": row["criterion"], "status": res["status"],
+            "command": res["command"], "evidence": f"{args.run}/{row['id']}.log",
+            "failures": res["failures"],
+        })
+
     counts = {}
     for res in results:
         counts[res["status"]] = counts.get(res["status"], 0) + 1
@@ -442,6 +490,14 @@ def main(argv: list[str] | None = None) -> int:
             s: sum(1 for r in results if r["matrix_status"] == s)
             for s in ("IMPLEMENTED", "PARTIAL", "NOT_IMPLEMENTED")
         },
+        "phase2_rows": phase2,
+        "phase2_counts": {
+            s: sum(1 for r in phase2 if r["status"] == s)
+            for s in ("PASS", "FAIL", "CONDITION")
+        },
+        "phase2_pass": sum(1 for r in phase2 if r["status"] == "PASS"),
+        "phase2_fail": sum(1 for r in phase2 if r["status"] == "FAIL"),
+        "phase2_condition": sum(1 for r in phase2 if r["status"] == "CONDITION"),
     }
     (out / "results.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
@@ -453,7 +509,16 @@ def main(argv: list[str] | None = None) -> int:
           f"CONDITION={summary['delivered_condition']}")
     if summary["defects"]:
         print(f"matrix defects: {len(summary['defects'])}")
-    verdict = "CLEAN" if summary["delivered_fail"] == 0 and summary["delivered_condition"] == 0 else "NOT CLEAN"
+    print(f"phase2 surface: {len(phase2)} rows, PASS={summary['phase2_pass']} "
+          f"FAIL={summary['phase2_fail']} CONDITION={summary['phase2_condition']}")
+    clean = (
+        summary["delivered_fail"] == 0
+        and summary["delivered_condition"] == 0
+        and summary["phase2_fail"] == 0
+        and summary["phase2_condition"] == 0
+        and len(phase2) == len(phase2_rows.ROWS)
+    )
+    verdict = "CLEAN" if clean else "NOT CLEAN"
     print("run verdict:", verdict)
     return 0 if verdict == "CLEAN" else 1
 

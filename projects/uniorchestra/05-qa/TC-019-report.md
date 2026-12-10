@@ -26,6 +26,15 @@ Per-AC tables (§3), the open-scope list (§5), the gates this host cannot run (
 out-of-band TC-018H/I AC map (§8) and the findings (§7) are in each run report; this file is
 the index, not a second set of numbers.
 
+## Superseded by TC-024
+
+This index signs `4c68e5b` only. The Phase 2 head was signed separately, as a new sequence, not a
+re-run of this one: **`05-qa/TC-024-report.md`** - build `8479f17` (CR-approved code `72d997a` plus
+one docs commit), three runs `05-qa/2026-12-10-phase2-report-r{1,2,3}.md`, evidence under
+`05-qa/evidence/phase2-r{1,2,3}/`, 67/67 delivered matrix rows PASS plus 6/6 Phase 2 surface rows,
+47 rows OPEN, 0 FAIL, 0 CONDITION in each run. The `4c68e5b` reports above stay on disk as the
+historical record for that build and are not evidence for the later one.
+
 ## Which sha this sign-off covers
 
 - **`4c68e5bd1896e1c35601c8d1186227cf035fdb6a`** only (`2026-12-10T17:33:33+08:00 TC-018I: report foreign stale leases without aborting heartbeats`) - the three runs above.
