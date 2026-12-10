@@ -26,3 +26,10 @@
 2026-12-10T17:28:13.3545768+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r4.md
 2026-12-10T17:28:16+08:00 [08-cr] hub_push: failed (404 on /groups/battlestar-devteam/messages) - queued log/hub/pending-20261210-172813.json
 2026-12-10T17:28:16+08:00 [08-cr] verdict: CHANGES REQUIRED - 1 BLOCKER / 0 MAJOR / 5 NIT ; carried 6 majors (M-N6 closed)
+2026-12-10T17:28:33.6995484+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-10T17:28:33.6995484+08:00 ["[CR]"] "[CR]" task done - `[CR] CHANGES REQUIRED - 1 blocker / 0 majors / 5 nits (6 majors carried from round 2, M-N6 closed)`
+2026-12-10T17:28:33.7319894+08:00 [08-cr] "[CR]" task done - `[CR] CHANGES REQUIRED - 1 blocker / 0 majors / 5 nits (6 majors carried from round 2, M-N6 closed)`
+2026-12-10T17:38:03.9359078+08:00 [08-cr] [CR] APPROVED 2128d51..4c68e5b (sha 4c68e5b) - B4-1 closed; 0 blockers / 0 majors / 2 nits recorded.
+[CR] Reproduced: two-team stale heartbeat -> 200 + per-job rejected, non-holder renew -> 409, nothing stale -> rejected [], one ORCA/lease_foreign_heartbeat row with no token and no subject.
+[CR] Artefact: projects/uniorchestra/04-cr/2026-12-10-code-review-r5.md
+2026-12-10T17:38:03.9359078+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r5.md
