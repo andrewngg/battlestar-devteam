@@ -114,7 +114,7 @@ OPEN AC-P6-19 n/a - out of delivered scope (D13) 05-qa/evidence/final-r2/AC-P6-1
 OPEN AC-P6-20 n/a - out of delivered scope (D13) 05-qa/evidence/final-r2/AC-P6-20.log
 
 --- summary ---
-build: 2128d519bb302fb676d2c065b74b1f20f7bd78de  suite: 399 passed, 1 warning in 31.40s
+build: 4c68e5bd1896e1c35601c8d1186227cf035fdb6a  suite: 403 passed, 1 warning in 31.96s
 rows: 114 = 67 delivered + 47 open
 totals: OPEN=47 PASS=67
 delivered: PASS=67 FAIL=0 CONDITION=0

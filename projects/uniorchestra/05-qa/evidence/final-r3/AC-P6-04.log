@@ -12,7 +12,7 @@ $ C:\Users\Admin\work\uniorchestra\.venv\Scripts\python.exe -m pytest -q -p no:c
     from starlette.testclient import TestClient as TestClient  # noqa
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-1 passed, 1 warning in 0.21s
+1 passed, 1 warning in 0.26s
 [exit 0]
 
 --- verdict ---

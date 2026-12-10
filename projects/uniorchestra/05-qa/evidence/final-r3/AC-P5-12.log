@@ -4,7 +4,7 @@ check kind: http
 command: GET /jobs
 
 --- output ---
-$ GET /jobs -> 200 (9811 bytes)
+$ GET /jobs -> 200 (9810 bytes)
 [body] 'realloc $0.03' -> found
 [present] uniorchestra/views/fold.py :: /realloc \$\{/ -> 1 hit(s)
           uniorchestra/views/fold.py:184: return f"realloc ${float(amount):.2f}"

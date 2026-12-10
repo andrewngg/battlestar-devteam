@@ -12,7 +12,7 @@ $ C:\Users\Admin\work\uniorchestra\.venv\Scripts\python.exe -m pytest -q -p no:c
     from starlette.testclient import TestClient as TestClient  # noqa
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-6 passed, 1 warning in 0.72s
+6 passed, 1 warning in 0.31s
 [exit 0]
 [symbol] uniorchestra/ledger/store.py :: /def link_decision/ -> 2 hit(s)
          uniorchestra/ledger/store.py:412: def link_decision(

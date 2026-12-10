@@ -12,7 +12,7 @@ $ C:\Users\Admin\work\uniorchestra\.venv\Scripts\python.exe -m pytest -q -p no:c
     from starlette.testclient import TestClient as TestClient  # noqa
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-1 passed, 1 warning in 0.18s
+1 passed, 1 warning in 0.11s
 [exit 0]
 [symbol] uniorchestra/recon/alerts.py :: /def is_sla_breached/ -> 1 hit(s)
          uniorchestra/recon/alerts.py:409: def is_sla_breached(alert: dict[str, Any], now: datetime | str | None = None) -> bool:

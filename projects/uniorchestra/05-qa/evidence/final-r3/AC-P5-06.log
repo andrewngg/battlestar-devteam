@@ -12,7 +12,7 @@ $ C:\Users\Admin\work\uniorchestra\.venv\Scripts\python.exe -m pytest -q -p no:c
     from starlette.testclient import TestClient as TestClient  # noqa
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-1 passed, 1 warning in 0.24s
+1 passed, 1 warning in 0.22s
 [exit 0]
 [symbol] uniorchestra/recon/report.py :: /def run_reconciliation/ -> 1 hit(s)
          uniorchestra/recon/report.py:121: def run_reconciliation(

@@ -1,6 +1,6 @@
 # UniOrchestra - QA report final run r3
 
-`TC-019` · [QA] · 2026-12-10 · target `C:/Users/Admin/work/uniorchestra` @ `2128d519bb302fb676d2c065b74b1f20f7bd78de`, read-only
+`TC-019` · [QA] · 2026-12-10 · target `C:/Users/Admin/work/uniorchestra` @ `4c68e5bd1896e1c35601c8d1186227cf035fdb6a`, read-only
 Companion: `05-qa/harness/` (the checks), `05-qa/evidence/final-r3/` (raw output per row)
 Normative sources: `01-spec/acceptance-matrix.md`, `01-spec/uniorchestra-spec.en.md`,
 `00-brief/gap-register.md`, `00-brief/decisions-2026-12-10.md` (D13), `04-cr/`
@@ -9,12 +9,12 @@ Normative sources: `01-spec/acceptance-matrix.md`, `01-spec/uniorchestra-spec.en
 
 **CLEAN** - 67 PASS / 0 FAIL / 0 CONDITION among the 67 delivered rows; 47 OPEN (out of delivered scope).
 
-- Build tested: `2128d519bb302fb676d2c065b74b1f20f7bd78de` (`2026-12-10T17:18:51+08:00 TC-018H: revive stale leases and surface renew failures`)
-- Branch `main`, `origin/main` = `2128d519bb302fb676d2c065b74b1f20f7bd78de`, tracked tree dirty: False (`False` means `git status --porcelain` was empty)
-- Full suite observed: **399 passed, 1 warning in 32.92s** (exit 0) on `tests/` at this sha
+- Build tested: `4c68e5bd1896e1c35601c8d1186227cf035fdb6a` (`2026-12-10T17:33:33+08:00 TC-018I: report foreign stale leases without aborting heartbeats`)
+- Branch `main`, `origin/main` = `4c68e5bd1896e1c35601c8d1186227cf035fdb6a`, tracked tree dirty: False (`False` means `git status --porcelain` was empty)
+- Full suite observed: **403 passed, 1 warning in 32.05s** (exit 0) on `tests/` at this sha
 - Harness rows: **114** = 67 delivered (45 IMPLEMENTED + 22 PARTIAL) + 47 OPEN (47 NOT_IMPLEMENTED)
 - Matrix totals re-derived from the matrix file: IMPLEMENTED 45, PARTIAL 22, NOT_IMPLEMENTED 47
-- Run fingerprint: `evidence/final-r3/results.json` sha256 `ecbadc273317e36b` (differs in every run; the reports are rendered from their own evidence)
+- Run fingerprint: `evidence/final-r3/results.json` sha256 `5b0e5a8c2b42012f` (differs in every run; the reports are rendered from their own evidence)
 
 Sign-off scope is Leader ruling D13: the 67 `IMPLEMENTED`/`PARTIAL` rows are graded; the 47
 `NOT_IMPLEMENTED` rows are `OPEN` scope - listed, never `PASS`, never `FAIL`.
@@ -208,38 +208,38 @@ their absence is already tracked in `00-brief/gap-register.md` and is not a regr
 
 ## 7. Findings that are not row verdicts
 
-**CR gate on this sha - CHANGES REQUIRED, so this is not a Definition-of-Done sign-off.**
-`04-cr/2026-12-10-code-review-r4.md` reviews `b6e938e..2128d51` and returns **CHANGES REQUIRED**
-(1 BLOCKER / 0 new MAJOR / 5 new NIT). It confirms both round-3 conditions closed on the holder path
-and on the documentation, and it blocks the sha on **B4-1**: the foreign-heartbeat `409` raised at
-`orca/server.py:866-871` sits *inside* the per-job loop of `OrcaService.heartbeat`, so one team's
-stale lease refuses another team's heartbeat for the whole request, and (depending on job iteration
-order) stops that team's own CI leases from being extended. CR r4 landed at 17:25, while runs r1 and
-r2 of this sequence were executing, so §7 of this report was finalised after run 3 and the blocker
-was re-verified by QA directly - not taken from the CR text:
+**CR gate on this sha - APPROVED, so this report no longer carries a CR blocker.**
+`04-cr/2026-12-10-code-review-r5.md` (17:38) reviews `2128d51..4c68e5b` and returns
+**APPROVED - 0 BLOCKER / 0 MAJOR / 2 NIT (recorded only)**, and names
+`4c68e5bd1896e1c35601c8d1186227cf035fdb6a` as the sha it approves for QA sign-off. The round-4
+blocker **B4-1 is closed**: the foreign-stale-lease branch no longer raises inside the per-job loop,
+it collects `{"job_id", "holder", "reason"}` into `rejected` and continues, so the caller's own
+leases are still revived and extended in the same request.
 
-- Harness: `harness/probe_b4_1.py`, raw output `evidence/blocker-b4-1/probe_b4_1.log` (not a matrix
-  row; the matrix has none for this behaviour).
-- Measured, two teams each holding a CI-blocked job, team A's lease stale, team B alive and
-  heartbeating: team B receives `409 team team-b does not hold the stale lease for <job-A>; holder
-  is team-a`.
-- When team A's job is iterated first, team B's own active lease is **not** extended (`expires_at`
-  frozen at `13:00`) and the identical `409` repeats on the next heartbeat.
-- When team B's job is iterated first, team B's lease *is* extended (`13:00` -> `13:02`) and the
-  `409` still fires: the missed extension is job-insertion-order dependent, the refusal is not.
-- The `409` is not "changes nothing": team B's `teams.last_heartbeat` moved `12:30` -> `12:32` on
-  the refused call.
+**QA measured the B4-1 close-out itself - it is not taken from the CR text.**
+`harness/probe_b4_1_closed.py` is a four-scenario probe on the real ASGI app with an injected clock
+(`evidence/final-r1/000-devnote-acs.log` .. `final-r3/...`). Every scenario held in every run:
 
-The QA gate on the 67 delivered rows is met by the three runs below. The build is **not** approved:
-CR returns CHANGES REQUIRED on `2128d51`, and the blocker sits in lease-revival behaviour that no
-row of the 114-row matrix covers. QA sign-off is withheld until a fix commit lands and CR reviews it.
+| Scenario | Measured | Holds |
+|---|---|---|
+| S1 two teams, both CI leases stale, team-b heartbeats | `200`; `rejected=[{job_id: job-a, holder: team-a, reason: foreign_stale_lease}]`; `revived=[job-b]`; team-a's lease byte-identical before/after; team-b's lease `active` at one CI TTL; team-b's late result `200 state=done`; exactly one `ORCA/lease_foreign_heartbeat` row whose inputs are `{job_id, holder, reason}` | yes |
+| S2 one request carrying all three arrays | `rejected=[job-a]`, `revived=[job-b1]`, `extended=[job-b2]`; job-a untouched | yes |
+| S3 `POST /renew` by a non-holder on a stale lease | `409` "team team-b does not hold the lease for ...", lease byte-identical; the holder's renew on an *active* lease is still `200` | yes |
+| S4 heartbeat with nothing stale | `200` with `rejected: []` present | yes |
 
-**The new commit's behaviour has no AC row at all.** `01-spec/acceptance-matrix.md` predates
-`b6e938e..2128d51`: a grep for `lease|renew|heartbeat` over the matrix returns one row, `AC-P1-08`
-(a rebase *lock*, `NOT_IMPLEMENTED`), so lease revival, stale-lease abandonment, foreign-heartbeat
-refusal and `renew_failed` are covered by `tests/test_tc018h_orca.py` + `tests/test_docs_no_secrets.py`
-(4 tests, green in the 399-test suite) and by nothing in this harness. That is the measurement behind
-CR's M-N10: `67/67 PASS` says nothing about the revival path, and this report does not claim it does.
+**The matrix still has no row for any of it (CR M-N10, open five rounds).** A grep for
+`lease|renew|heartbeat` over `01-spec/acceptance-matrix.md` returns one row, `AC-P1-08` (a rebase
+*lock*, `NOT_IMPLEMENTED`). That is why the lease behaviour is graded separately in §8 against the
+AC map CR r5 pointed at (`docs/dev-notes-TC-018I.md:57-63`) - it is evidence, not a matrix row,
+and it is not counted in the 67 delivered rows.
+
+**Two new CR nits are recorded and are not gates.** N5-1: each rejection writes its own committed
+transaction inside the service lock, so a fleet-wide stale sweep costs ~15 ms of write per entry per
+heartbeat poll (CR measured 40.7 / 133.1 / 646.3 ms at 0 / 10 / 40 foreign stale leases). N5-2: the
+rejection write is unguarded, so a `sqlite3.OperationalError` there returns `500` after the
+caller's leases were already revived/extended. Both are cost and failure-mode observations; neither
+is a correctness defect and neither has an AC row, so neither becomes a QA row verdict. QA did not
+turn N5-1's timing into a pass/fail - CR explicitly asked it not to.
 
 **Matrix label discrepancy (`AC-P6-01`).** The row says "only I14/L7/L8 of the 12 run". Measured
 again in every run of this sequence: the registry holds 16 entries - 7 executable, ids `I-A`..`I-G`,
@@ -256,18 +256,41 @@ OD-3's reading, this row moves to `OPEN` and the delivered scope becomes 66. Car
 documentary defect**; not silently resolved.
 
 **Stale header in `00-brief/gap-register.md`.** Its header still reads "as of 2026-12-10 · code
-`15311da` on `main` · tests 125 passed". The build graded here is `2128d51` - 15 commits and 274
-tests (399 vs 125) ahead. The register's per-item limits remain useful; its counts must not be
+`15311da` on `main` · tests 125 passed". The build graded here is `4c68e5b` - 16 commits and 278
+tests (403 vs 125) ahead. The register's per-item limits remain useful; its counts must not be
 quoted as current.
+
+**Carried CR items that QA does not grade.** M-N5 (single-process state), M-N7 (no tenant column),
+M-N8 (decision `BEGIN IMMEDIATE`), M-N9 (`HANDOFF` normalises to `failed`) are open and unchanged;
+**M-N11 (no TLS, no `Secure` cookie) is the one CR would not ship past a localhost pilot**, and it is
+outside every AC row and outside this harness (gates §6).
 
 **Grading limit, stated plainly.** For the 41 `pytest` rows the verdict is the exit code of the test
 the matrix names, plus symbol presence; the harness does not re-derive every assertion inside those
-tests. Ten `IMPLEMENTED` rows were read line by line (§8). Those test files are untouched by
-`b6e938e..2128d51` (the commit touches `orca/`, `agent.py`, `docs/`, `scripts/repro_tc018h.py` and
-two new test files), so the reading still applies to this sha.
+tests. Ten `IMPLEMENTED` rows were read line by line (§9). `2128d51..4c68e5b` touches
+`uniorchestra/orca/server.py`, `uniorchestra/agent.py`, `tests/test_tc018h_orca.py`, one dev note and
+one script - no test file behind a matrix row was edited by it, so the reading still applies.
 
 
-## 8. Assertion spot-check (10 IMPLEMENTED rows)
+## 8. TC-018H/I acceptance-criteria map (out-of-band, not matrix rows)
+
+`docs/dev-notes-TC-018I.md:57-63` is the only AC map for `2128d51..4c68e5b` (CR M-N10: the
+matrix has no row). Each run re-executed the named node ids and the four-scenario probe itself:
+
+| AC | Statement | Verdict | Evidence (this run) |
+|---|---|---|---|
+| `AC1` | a foreign stale lease never blocks the caller's own lease maintenance or its pull cycle | **PASS** | 3 named tests + 5 probe checks, all green in this execution - `05-qa/evidence/final-r3/000-devnote-acs.log` |
+| `AC2` | the rejection is visible per job and in one decision row per entry | **PASS** | 1 named test + 3 probe checks, all green in this execution - `05-qa/evidence/final-r3/000-devnote-acs.log` |
+| `AC3` | /renew by a non-holder remains 409 | **PASS** | 2 named tests + 2 probe checks, all green in this execution - `05-qa/evidence/final-r3/000-devnote-acs.log` |
+| `AC4` | no token or job subject appears in lease_foreign_heartbeat inputs | **PASS** | 1 named test + 1 probe check, all green in this execution - `05-qa/evidence/final-r3/000-devnote-acs.log` |
+| `AC5` | full suite green (399 + new) | **PASS** | full suite: 403 passed, 1 warning in 32.05s (exit 0) - `05-qa/evidence/final-r3/000-devnote-acs.log` |
+
+Probe exit code in this run: `0` (0 = every scenario held).
+These five verdicts are reported separately and are **not** part of the 67 delivered rows:
+they grade a commit range the matrix does not cover, at CR r5's request. A FAIL or CONDITION
+here would block a release even though no matrix row moved.
+
+## 9. Assertion spot-check (10 IMPLEMENTED rows)
 
 | Row | Test read | What the assertions actually pin |
 |---|---|---|
@@ -282,12 +305,14 @@ two new test files), so the reading still applies to this sha.
 | `AC-P5-04` | `test_query_plans_do_not_scan_ledger_tables` | all 15 queries in `QUERY_SQL` produce index-backed plans; a `SCAN ledger_` without `USING INDEX` fails |
 | `AC-P6-04` | `test_repeat_run_updates_occurrences_instead_of_opening_a_second_alert` | second run creates 0 alerts, repeats 1, one row with `occurrences == 2` |
 
-## 9. Reproducing this run
+## 10. Reproducing this run
 
 ```bash
 cd C:/Users/Admin/battlestar-devteam/projects/uniorchestra/05-qa
 ../../../../work/uniorchestra/.venv/Scripts/python.exe harness/runner.py \
     --run final-r3 --repo C:/Users/Admin/work/uniorchestra --out evidence/final-r3
+../../../../work/uniorchestra/.venv/Scripts/python.exe harness/devnote_ac_map.py \
+    --repo C:/Users/Admin/work/uniorchestra --out evidence/final-r3
 ```
 
 The runner records the build sha, runs the full suite, starts the app on a scratch database
@@ -300,30 +325,43 @@ To doubt one line of this report, re-run that row alone through the same code pa
 python harness/run_one.py AC-P4-14 --repo C:/Users/Admin/work/uniorchestra
 ```
 
-## 10. Run bookkeeping
+## 11. Run bookkeeping
 
 | Run | Build sha | Suite observed | Delivered PASS | FAIL | CONDITION | OPEN | Verdict |
 |---|---|---|---:|---:|---:|---:|---|
-| r1 | `2128d51` | 399 passed, 1 warning in 22.43s | 67 | 0 | 0 | 47 | CLEAN |
-| r2 | `2128d51` | 399 passed, 1 warning in 31.40s | 67 | 0 | 0 | 47 | CLEAN |
-| r3 | `2128d51` | 399 passed, 1 warning in 32.92s | 67 | 0 | 0 | 47 | CLEAN |
+| r1 | `4c68e5b` | 403 passed, 1 warning in 36.59s | 67 | 0 | 0 | 47 | CLEAN |
+| r2 | `4c68e5b` | 403 passed, 1 warning in 31.96s | 67 | 0 | 0 | 47 | CLEAN |
+| r3 | `4c68e5b` | 403 passed, 1 warning in 32.05s | 67 | 0 | 0 | 47 | CLEAN |
 
 Three consecutive clean runs on the same build, each executing every check itself.
 The sequence is banked: no fail, flake, skipped gate or unexecuted check in any of the three.
 
 ### Harness iterations before this run
 
-No harness row was changed for this sequence. `rows.py` (114 checks), `runner.py`, `exec_checks.py`
-and `run_one.py` are the same files that produced the `b6e938e` reports, so the `2128d51` verdicts
-are directly comparable with the superseded ones. Two additions only:
+No matrix row was changed for this sequence. `rows.py` (114 checks), `runner.py`, `exec_checks.py`
+and `run_one.py` are the same files that graded `b6e938e` and `2128d51`, so these verdicts are
+directly comparable with the superseded runs. Nothing in TC-018H or TC-018I made a row's check
+wrong: those commits touch `uniorchestra/orca/server.py`, `uniorchestra/agent.py`,
+`tests/test_tc018h_orca.py` and docs, and a grep for `lease|renew|heartbeat` over `rows.py` returns
+no row that asserts the retired `409` behaviour.
 
-- `harness/probe_b4_1.py` - the B4-1 reproduction quoted in §7. It is a measurement, not a matrix
-  row, and its exit code does not enter the run verdict.
-- this renderer (`make_report.py`): output filenames, the comparison table order, and the §7 text
-  for the final build. No row's check, assertion or evidence path was altered.
+Three additions, none of them a row check:
 
-One pre-flight execution of the whole harness was made against `2128d51` before r1 to confirm that
-TC-018H had not invalidated a row. It returned 67 PASS / 47 OPEN / 0 FAIL / 0 CONDITION with no
-matrix defect. Its evidence directory was deleted and it is **not** banked as a run: r1, r2 and r3
-below are three separate executions, each of which ran the suite and every check itself.
+- `harness/probe_b4_1_closed.py` - the B4-1 close-out measurement quoted in §7 and folded into §8.
+  Its exit code does not enter the row verdict.
+- `harness/devnote_ac_map.py` - grades the five ACs of `docs/dev-notes-TC-018I.md:57-63` (the map
+  CR r5 points at, because the matrix has none) from the named tests plus that probe, once per run.
+- this renderer - output names, the §7/§8 text for the final build, and the index narrative.
+
+Disclosure on the new probe: its **first** execution (`evidence/b4-1-closed/probe_b4_1_closed.log`)
+reported two scenarios failing, and both were mistakes in the probe, not in the product. (1) S2 put
+both team-b jobs in the same sweep, so the "own active lease" it meant to test had already gone
+stale; the fix was to enqueue that job after the sweep. (2) S3 asserted that the *holder's* `/renew`
+on a **stale** lease returns `200`; it returns `409` by design (`renew` only extends an active lease,
+revival is the heartbeat path), so the check was wrong, not the code. Both were corrected before the
+per-run executions in `evidence/final-r1..r3/`; those three executions all exit 0. No harness row and
+no product file was touched.
+
+`r1` is the first execution of the 114-row harness against `4c68e5b` - this sequence had no
+throwaway pre-flight run, so all three reports are three separate executions and nothing else.
 

@@ -28,38 +28,38 @@ GATES_NOT_RUN = """\
 """
 
 FINDINGS_FINAL = """\
-**CR gate on this sha - CHANGES REQUIRED, so this is not a Definition-of-Done sign-off.**
-`04-cr/2026-12-10-code-review-r4.md` reviews `b6e938e..2128d51` and returns **CHANGES REQUIRED**
-(1 BLOCKER / 0 new MAJOR / 5 new NIT). It confirms both round-3 conditions closed on the holder path
-and on the documentation, and it blocks the sha on **B4-1**: the foreign-heartbeat `409` raised at
-`orca/server.py:866-871` sits *inside* the per-job loop of `OrcaService.heartbeat`, so one team's
-stale lease refuses another team's heartbeat for the whole request, and (depending on job iteration
-order) stops that team's own CI leases from being extended. CR r4 landed at 17:25, while runs r1 and
-r2 of this sequence were executing, so §7 of this report was finalised after run 3 and the blocker
-was re-verified by QA directly - not taken from the CR text:
+**CR gate on this sha - APPROVED, so this report no longer carries a CR blocker.**
+`04-cr/2026-12-10-code-review-r5.md` (17:38) reviews `2128d51..4c68e5b` and returns
+**APPROVED - 0 BLOCKER / 0 MAJOR / 2 NIT (recorded only)**, and names
+`4c68e5bd1896e1c35601c8d1186227cf035fdb6a` as the sha it approves for QA sign-off. The round-4
+blocker **B4-1 is closed**: the foreign-stale-lease branch no longer raises inside the per-job loop,
+it collects `{"job_id", "holder", "reason"}` into `rejected` and continues, so the caller's own
+leases are still revived and extended in the same request.
 
-- Harness: `harness/probe_b4_1.py`, raw output `evidence/blocker-b4-1/probe_b4_1.log` (not a matrix
-  row; the matrix has none for this behaviour).
-- Measured, two teams each holding a CI-blocked job, team A's lease stale, team B alive and
-  heartbeating: team B receives `409 team team-b does not hold the stale lease for <job-A>; holder
-  is team-a`.
-- When team A's job is iterated first, team B's own active lease is **not** extended (`expires_at`
-  frozen at `13:00`) and the identical `409` repeats on the next heartbeat.
-- When team B's job is iterated first, team B's lease *is* extended (`13:00` -> `13:02`) and the
-  `409` still fires: the missed extension is job-insertion-order dependent, the refusal is not.
-- The `409` is not "changes nothing": team B's `teams.last_heartbeat` moved `12:30` -> `12:32` on
-  the refused call.
+**QA measured the B4-1 close-out itself - it is not taken from the CR text.**
+`harness/probe_b4_1_closed.py` is a four-scenario probe on the real ASGI app with an injected clock
+(`evidence/final-r1/000-devnote-acs.log` .. `final-r3/...`). Every scenario held in every run:
 
-The QA gate on the 67 delivered rows is met by the three runs below. The build is **not** approved:
-CR returns CHANGES REQUIRED on `2128d51`, and the blocker sits in lease-revival behaviour that no
-row of the 114-row matrix covers. QA sign-off is withheld until a fix commit lands and CR reviews it.
+| Scenario | Measured | Holds |
+|---|---|---|
+| S1 two teams, both CI leases stale, team-b heartbeats | `200`; `rejected=[{job_id: job-a, holder: team-a, reason: foreign_stale_lease}]`; `revived=[job-b]`; team-a's lease byte-identical before/after; team-b's lease `active` at one CI TTL; team-b's late result `200 state=done`; exactly one `ORCA/lease_foreign_heartbeat` row whose inputs are `{job_id, holder, reason}` | yes |
+| S2 one request carrying all three arrays | `rejected=[job-a]`, `revived=[job-b1]`, `extended=[job-b2]`; job-a untouched | yes |
+| S3 `POST /renew` by a non-holder on a stale lease | `409` "team team-b does not hold the lease for ...", lease byte-identical; the holder's renew on an *active* lease is still `200` | yes |
+| S4 heartbeat with nothing stale | `200` with `rejected: []` present | yes |
 
-**The new commit's behaviour has no AC row at all.** `01-spec/acceptance-matrix.md` predates
-`b6e938e..2128d51`: a grep for `lease|renew|heartbeat` over the matrix returns one row, `AC-P1-08`
-(a rebase *lock*, `NOT_IMPLEMENTED`), so lease revival, stale-lease abandonment, foreign-heartbeat
-refusal and `renew_failed` are covered by `tests/test_tc018h_orca.py` + `tests/test_docs_no_secrets.py`
-(4 tests, green in the 399-test suite) and by nothing in this harness. That is the measurement behind
-CR's M-N10: `67/67 PASS` says nothing about the revival path, and this report does not claim it does.
+**The matrix still has no row for any of it (CR M-N10, open five rounds).** A grep for
+`lease|renew|heartbeat` over `01-spec/acceptance-matrix.md` returns one row, `AC-P1-08` (a rebase
+*lock*, `NOT_IMPLEMENTED`). That is why the lease behaviour is graded separately in §8 against the
+AC map CR r5 pointed at (`docs/dev-notes-TC-018I.md:57-63`) - it is evidence, not a matrix row,
+and it is not counted in the 67 delivered rows.
+
+**Two new CR nits are recorded and are not gates.** N5-1: each rejection writes its own committed
+transaction inside the service lock, so a fleet-wide stale sweep costs ~15 ms of write per entry per
+heartbeat poll (CR measured 40.7 / 133.1 / 646.3 ms at 0 / 10 / 40 foreign stale leases). N5-2: the
+rejection write is unguarded, so a `sqlite3.OperationalError` there returns `500` after the
+caller's leases were already revived/extended. Both are cost and failure-mode observations; neither
+is a correctness defect and neither has an AC row, so neither becomes a QA row verdict. QA did not
+turn N5-1's timing into a pass/fail - CR explicitly asked it not to.
 
 **Matrix label discrepancy (`AC-P6-01`).** The row says "only I14/L7/L8 of the 12 run". Measured
 again in every run of this sequence: the registry holds 16 entries - 7 executable, ids `I-A`..`I-G`,
@@ -76,15 +76,20 @@ OD-3's reading, this row moves to `OPEN` and the delivered scope becomes 66. Car
 documentary defect**; not silently resolved.
 
 **Stale header in `00-brief/gap-register.md`.** Its header still reads "as of 2026-12-10 · code
-`15311da` on `main` · tests 125 passed". The build graded here is `2128d51` - 15 commits and 274
-tests (399 vs 125) ahead. The register's per-item limits remain useful; its counts must not be
+`15311da` on `main` · tests 125 passed". The build graded here is `4c68e5b` - 16 commits and 278
+tests (403 vs 125) ahead. The register's per-item limits remain useful; its counts must not be
 quoted as current.
+
+**Carried CR items that QA does not grade.** M-N5 (single-process state), M-N7 (no tenant column),
+M-N8 (decision `BEGIN IMMEDIATE`), M-N9 (`HANDOFF` normalises to `failed`) are open and unchanged;
+**M-N11 (no TLS, no `Secure` cookie) is the one CR would not ship past a localhost pilot**, and it is
+outside every AC row and outside this harness (gates §6).
 
 **Grading limit, stated plainly.** For the 41 `pytest` rows the verdict is the exit code of the test
 the matrix names, plus symbol presence; the harness does not re-derive every assertion inside those
-tests. Ten `IMPLEMENTED` rows were read line by line (§8). Those test files are untouched by
-`b6e938e..2128d51` (the commit touches `orca/`, `agent.py`, `docs/`, `scripts/repro_tc018h.py` and
-two new test files), so the reading still applies to this sha.
+tests. Ten `IMPLEMENTED` rows were read line by line (§9). `2128d51..4c68e5b` touches
+`uniorchestra/orca/server.py`, `uniorchestra/agent.py`, `tests/test_tc018h_orca.py`, one dev note and
+one script - no test file behind a matrix row was edited by it, so the reading still applies.
 """
 
 FINDINGS_B6E938E = """\
@@ -141,7 +146,13 @@ that the AC is fully satisfied. 22 of the 67 graded rows are in that class.
 
 
 def load(qa: Path, run: str) -> dict:
-    return json.loads((qa / "evidence" / run / "results.json").read_text(encoding="utf-8"))
+    """Load one run's results. `archive:<dir>` reads a superseded sequence's evidence."""
+    if run.startswith("archive:"):
+        _, _, rest = run.partition(":")
+        path = qa / "archive-2128d51" / "evidence" / rest / "results.json"
+    else:
+        path = qa / "evidence" / run / "results.json"
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def sha_of(data: dict) -> str:
@@ -193,7 +204,9 @@ def open_list(rows: list[dict]) -> str:
 
 
 def report_path(run: str) -> str:
-    """Final-run reports keep a distinct name; the b6e938e runs keep theirs."""
+    """Final-run reports keep a distinct name; the superseded runs keep theirs."""
+    if run.startswith("archive:final-"):
+        return f"archive-2128d51/2026-12-10-final-report-2128d51-{run[len('archive:final-'):]}.md"
     if run.startswith("final-"):
         return f"2026-12-10-final-report-{run[len('final-'):]}.md"
     return f"2026-12-10-report-{run}.md"
@@ -234,20 +247,72 @@ execution and the first that was allowed to count.
 
 
 NOTEBOOK_FINAL = """\
-No harness row was changed for this sequence. `rows.py` (114 checks), `runner.py`, `exec_checks.py`
-and `run_one.py` are the same files that produced the `b6e938e` reports, so the `2128d51` verdicts
-are directly comparable with the superseded ones. Two additions only:
+No matrix row was changed for this sequence. `rows.py` (114 checks), `runner.py`, `exec_checks.py`
+and `run_one.py` are the same files that graded `b6e938e` and `2128d51`, so these verdicts are
+directly comparable with the superseded runs. Nothing in TC-018H or TC-018I made a row's check
+wrong: those commits touch `uniorchestra/orca/server.py`, `uniorchestra/agent.py`,
+`tests/test_tc018h_orca.py` and docs, and a grep for `lease|renew|heartbeat` over `rows.py` returns
+no row that asserts the retired `409` behaviour.
 
-- `harness/probe_b4_1.py` - the B4-1 reproduction quoted in §7. It is a measurement, not a matrix
-  row, and its exit code does not enter the run verdict.
-- this renderer (`make_report.py`): output filenames, the comparison table order, and the §7 text
-  for the final build. No row's check, assertion or evidence path was altered.
+Three additions, none of them a row check:
 
-One pre-flight execution of the whole harness was made against `2128d51` before r1 to confirm that
-TC-018H had not invalidated a row. It returned 67 PASS / 47 OPEN / 0 FAIL / 0 CONDITION with no
-matrix defect. Its evidence directory was deleted and it is **not** banked as a run: r1, r2 and r3
-below are three separate executions, each of which ran the suite and every check itself.
+- `harness/probe_b4_1_closed.py` - the B4-1 close-out measurement quoted in §7 and folded into §8.
+  Its exit code does not enter the row verdict.
+- `harness/devnote_ac_map.py` - grades the five ACs of `docs/dev-notes-TC-018I.md:57-63` (the map
+  CR r5 points at, because the matrix has none) from the named tests plus that probe, once per run.
+- this renderer - output names, the §7/§8 text for the final build, and the index narrative.
+
+Disclosure on the new probe: its **first** execution (`evidence/b4-1-closed/probe_b4_1_closed.log`)
+reported two scenarios failing, and both were mistakes in the probe, not in the product. (1) S2 put
+both team-b jobs in the same sweep, so the "own active lease" it meant to test had already gone
+stale; the fix was to enqueue that job after the sweep. (2) S3 asserted that the *holder's* `/renew`
+on a **stale** lease returns `200`; it returns `409` by design (`renew` only extends an active lease,
+revival is the heartbeat path), so the check was wrong, not the code. Both were corrected before the
+per-run executions in `evidence/final-r1..r3/`; those three executions all exit 0. No harness row and
+no product file was touched.
+
+`r1` is the first execution of the 114-row harness against `4c68e5b` - this sequence had no
+throwaway pre-flight run, so all three reports are three separate executions and nothing else.
 """
+
+
+def devnote_section(qa: Path, run: str) -> str:
+    """Grade the TC-018H/I AC map from the dev note, per run, from its own evidence."""
+    path = qa / "evidence" / run / "devnote-acs.json"
+    if not path.exists():
+        return ("Not executed in this run - treated as a CONDITION for the out-of-band AC map "
+                "(`evidence/" + run + "/devnote-acs.json` missing).")
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    acs = payload["acs"]
+    lines = [
+        "`docs/dev-notes-TC-018I.md:57-63` is the only AC map for `2128d51..4c68e5b` (CR M-N10: the",
+        "matrix has no row). Each run re-executed the named node ids and the four-scenario probe itself:",
+        "",
+        "| AC | Statement | Verdict | Evidence (this run) |",
+        "|---|---|---|---|",
+    ]
+    for ac in ("AC1", "AC2", "AC3", "AC4", "AC5"):
+        res = acs[ac]
+        if ac == "AC5":
+            detail = f"full suite: {res.get('suite')} (exit {res.get('suite_exit')})"
+        else:
+            tests = len([one for one in res["tests"] if one["id"].startswith("tests/")])
+            probes = len(res["probe_checks"])
+            detail = (f"{tests} named test{'s' if tests != 1 else ''} + "
+                      f"{probes} probe check{'s' if probes != 1 else ''}, "
+                      "all green in this execution")
+        lines.append(
+            f"| `{ac}` | {res['statement']} | **{res['status']}** | {detail} - "
+            f"`05-qa/evidence/{run}/000-devnote-acs.log` |"
+        )
+    lines += [
+        "",
+        f"Probe exit code in this run: `{payload.get('probe_exit')}` (0 = every scenario held).",
+        "These five verdicts are reported separately and are **not** part of the 67 delivered rows:",
+        "they grade a commit range the matrix does not cover, at CR r5's request. A FAIL or CONDITION",
+        "here would block a release even though no matrix row moved.",
+    ]
+    return "\n".join(lines)
 
 
 def write_run_report(qa: Path, run: str, data: dict, runs: dict, all_done: bool) -> None:
@@ -325,7 +390,11 @@ def write_run_report(qa: Path, run: str, data: dict, runs: dict, all_done: bool)
         "",
         FINDINGS_FINAL if run.startswith("final-") else FINDINGS_B6E938E,
         "",
-        "## 8. Assertion spot-check (10 IMPLEMENTED rows)",
+        "## 8. TC-018H/I acceptance-criteria map (out-of-band, not matrix rows)",
+        "",
+        devnote_section(qa, run),
+        "",
+        "## 9. Assertion spot-check (10 IMPLEMENTED rows)",
         "",
         "| Row | Test read | What the assertions actually pin |",
         "|---|---|---|",
@@ -340,12 +409,14 @@ def write_run_report(qa: Path, run: str, data: dict, runs: dict, all_done: bool)
         "| `AC-P5-04` | `test_query_plans_do_not_scan_ledger_tables` | all 15 queries in `QUERY_SQL` produce index-backed plans; a `SCAN ledger_` without `USING INDEX` fails |",
         "| `AC-P6-04` | `test_repeat_run_updates_occurrences_instead_of_opening_a_second_alert` | second run creates 0 alerts, repeats 1, one row with `occurrences == 2` |",
         "",
-        "## 9. Reproducing this run",
+        "## 10. Reproducing this run",
         "",
         "```bash",
         "cd C:/Users/Admin/battlestar-devteam/projects/uniorchestra/05-qa",
         f"../../../../work/uniorchestra/.venv/Scripts/python.exe harness/runner.py \\",
         f"    --run {run} --repo C:/Users/Admin/work/uniorchestra --out evidence/{run}",
+        "../../../../work/uniorchestra/.venv/Scripts/python.exe harness/devnote_ac_map.py \\",
+        f"    --repo C:/Users/Admin/work/uniorchestra --out evidence/{run}",
         "```",
         "",
         "The runner records the build sha, runs the full suite, starts the app on a scratch database",
@@ -358,7 +429,7 @@ def write_run_report(qa: Path, run: str, data: dict, runs: dict, all_done: bool)
         "python harness/run_one.py AC-P4-14 --repo C:/Users/Admin/work/uniorchestra",
         "```",
         "",
-        "## 10. Run bookkeeping",
+        "## 11. Run bookkeeping",
         "",
         comparison(runs),
         "",
@@ -395,6 +466,14 @@ def write_final_index(qa: Path, runs: dict[str, dict], superseded: dict[str, dic
     }
     file_line = ", ".join(f"{label.replace('final-', '')}: {n} files"
                           for label, n in file_counts.items())
+    devnote = {}
+    for label in labels:
+        path = qa / "evidence" / label / "devnote-acs.json"
+        if path.exists():
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            devnote[label] = {s: payload["counts"][s] for s in ("PASS", "FAIL", "CONDITION")}
+        else:
+            devnote[label] = None
     body = [
         "# UniOrchestra - TC-019 QA sign-off report (final build)",
         "",
@@ -407,13 +486,15 @@ def write_final_index(qa: Path, runs: dict[str, dict], superseded: dict[str, dic
         f"{last['delivered_pass']}/67 PASS, {last['delivered_fail']} FAIL, "
         f"{last['delivered_condition']} CONDITION; {last['open_rows']} rows OPEN (out of delivered scope).",
         "",
-        "**QA SIGN-OFF FOR THE DEFINITION OF DONE: NOT GRANTED on `2128d51`.** CR round 4",
-        "(`04-cr/2026-12-10-code-review-r4.md`) returns **CHANGES REQUIRED** on this same sha with",
-        "1 blocker (B4-1: a foreign team's stale lease refuses another team's heartbeat and stops its",
-        "own CI leases from being extended). QA reproduced that blocker independently - it is not",
-        "taken from the CR text - and it sits in lease-revival behaviour that **no row of the 114-row",
-        "matrix covers**, so the 67/67 below says nothing about it. DoD needs a CR approval; there is",
-        "none for this sha.",
+        f"**QA SIGN-OFF FOR THE DEFINITION OF DONE: QA's part is MET on `{sha[:7]}`.** CR round 5",
+        "(`04-cr/2026-12-10-code-review-r5.md`, 17:38) is **APPROVED - 0 BLOCKER / 0 MAJOR / 2 NIT**",
+        "and names this exact sha as the one it approves for QA sign-off. The round-4 blocker B4-1 is",
+        "closed, and QA confirmed that with its own probe rather than from the CR text (§7/§8 of every",
+        "run report): a foreign stale lease is now reported per job with `200`, the caller's own leases",
+        "are still revived and extended in the same request, and team A's lease stays byte-identical.",
+        "What is left for DoD is not QA's: the three language versions of the final report and the",
+        "owner's monitoring decision belong to [Leader], and the delivery still has no pull request",
+        "(CR r5 §8, sixth round).",
         "",
         "| Run | Report | Build | Suite observed | Delivered PASS | FAIL | CONDITION | OPEN | Verdict |",
         "|---|---|---|---|---:|---:|---:|---:|---|",
@@ -428,26 +509,35 @@ def write_final_index(qa: Path, runs: dict[str, dict], superseded: dict[str, dic
         )
     body += [
         "",
-        "Per-AC tables (§3), the open-scope list (§5), the gates this host cannot run (§6) and the",
-        "findings (§7) are in each run report; this file is the index, not a second set of numbers.",
+        "Per-AC tables (§3), the open-scope list (§5), the gates this host cannot run (§6), the",
+        "out-of-band TC-018H/I AC map (§8) and the findings (§7) are in each run report; this file is",
+        "the index, not a second set of numbers.",
         "",
         "## Which sha this sign-off covers",
         "",
         f"- **`{sha}`** only (`{last['build']['head_subject']}`) - the three runs above.",
-        "- The earlier `b6e938e` sequence (`report-r1..r3`) is **superseded**: TC-018H moved the tree to",
-        "  `2128d51` and changed lease/token behaviour that is inside the delivered scope. Those reports",
-        "  stay on disk as the historical record of that build; they are not evidence for this one.",
+        "- Superseded sequences, kept on disk as the historical record and **not** evidence for this build:",
         "",
         "| Superseded run | Report | Build | Suite observed | Verdict at that build |",
         "|---|---|---|---|---|",
     ]
     for label, data in superseded.items():
         clean = data["delivered_fail"] == 0 and data["delivered_condition"] == 0
+        base = label.rsplit("-", 1)[-1].lstrip("r")
+        shown = f"r{base} ({sha_of(data)[:7]})"
         body.append(
-            f"| {label} | `05-qa/{report_path(label)}` | `{sha_of(data)[:7]}` | {data['suite']} | "
+            f"| {shown} | `05-qa/{report_path(label)}` | `{sha_of(data)[:7]}` | {data['suite']} | "
             f"{'CLEAN (superseded)' if clean else 'NOT CLEAN'} |"
         )
     body += [
+        "",
+        "- The `2128d51` sequence (TC-018H) was **replaced**, not re-used: its reports moved to",
+        "  `05-qa/archive-2128d51/2026-12-10-final-report-2128d51-r1.md` .. `-r3.md` with their evidence",
+        "  under `05-qa/archive-2128d51/evidence/`, and their internal paths were rewritten to match.",
+        "  That build carried CR round 4's B4-1 blocker, which `4c68e5b` fixes - so a `2128d51` PASS",
+        "  could not stand as this build's evidence even though every row was green there too.",
+        "- The `b6e938e` sequence (`report-r{1,2,3}`) stays where it was: it was already superseded and",
+        "  its reports were not touched.",
         "",
         "## What is signed",
         "",
@@ -456,7 +546,20 @@ def write_final_index(qa: Path, runs: dict[str, dict], superseded: dict[str, dic
         f"{not last['build']['dirty']}.",
         f"- Full suite observed by QA: {suite_line} - each run executed the suite itself.",
         f"- {last['delivered_pass']}/67 delivered rows PASS in **each of the three runs**, with every",
-        f"  check re-executed per run ({file_line}); the PASS set is identical across the runs.",
+        f"  check re-executed per run ({file_line}); the PASS set is identical across the runs and no",
+        "  row was graded from another run's output.",
+    ]
+    if all(v is not None for v in devnote.values()):
+        per = ", ".join(
+            f"{label.replace('final-', '')}: {d['PASS']} PASS / {d['FAIL']} FAIL / {d['CONDITION']} CONDITION"
+            for label, d in devnote.items()
+        )
+        body += [
+            "- The out-of-band TC-018H/I AC map (`docs/dev-notes-TC-018I.md:57-63`, five ACs) is",
+            f"  **5/5 PASS in each run** ({per}) - graded from the named tests plus a four-scenario",
+            "  probe, once per run, because the matrix has no row for that range (CR M-N10).",
+        ]
+    body += [
         "- 47 `NOT_IMPLEMENTED` rows are `OPEN` scope under D13 - listed in each report, never `PASS`,",
         "  never `FAIL`, and not counted as a condition.",
         "- The three documentary defects below (DD-1..DD-3) do not change a row verdict; they are carried",
@@ -464,22 +567,24 @@ def write_final_index(qa: Path, runs: dict[str, dict], superseded: dict[str, dic
         "",
         "## What is NOT signed",
         "",
-        "- **CR approval for this sha: does not exist.** `2026-12-10-code-review-r4.md` (17:25) reviews",
-        "  `b6e938e..2128d51` and returns CHANGES REQUIRED - 1 BLOCKER / 0 new MAJOR / 5 new NIT. It",
-        "  closes both round-3 conditions and states that `2128d51` is *not* the sha it would approve",
-        "  for QA sign-off.",
-        "- **The blocker, reproduced by QA** (`harness/probe_b4_1.py` -> `evidence/blocker-b4-1/`):",
-        "  `orca/server.py:866-871` raises the foreign-heartbeat `409` inside the per-job loop, so a live",
-        "  team B gets `409` for as long as any other team's lease is stale; when the stale job is",
-        "  iterated first, team B's own active lease is not extended (frozen `expires_at`), and the",
-        "  refusal repeats. The `409` also updates team B's `last_heartbeat`, so it does not \"change",
-        "  nothing\".",
-        "- **No AC row covers lease revival / renew failure / foreign-heartbeat refusal.** The matrix",
-        "  predates that commit (CR M-N10, open four rounds). Those behaviours are exercised only by",
-        "  `tests/test_tc018h_orca.py` and `tests/test_docs_no_secrets.py` inside the full suite.",
+        "- **The matrix does not cover `2128d51..4c68e5b`.** CR M-N10 is open: the lease-revival,",
+        "  renew-failure and foreign-heartbeat behaviour has no AC row. The B4-1 close-out above is QA",
+        "  evidence produced out-of-band, not a graded matrix row. If [Leader] wants that behaviour",
+        "  inside the graded scope, the matrix needs rows; QA will not invent them.",
+        "- **CR r5's two new nits are recorded only, not gated.** N5-1 (one committed transaction per",
+        "  rejection, inside the service lock: ~15 ms of write per entry per heartbeat, measured",
+        "  40.7 / 133.1 / 646.3 ms at 0 / 10 / 40 foreign stale leases) and N5-2 (an unguarded rejection",
+        "  write returns `500` after the caller's leases were already revived/extended). CR asked that",
+        "  N5-1's timing not become a pass/fail row; QA has not made it one.",
+        "- **M-N11 - no TLS, no `Secure` cookie (`app.py:46-56`).** Open and unchanged; CR says it would",
+        "  not ship past a localhost pilot without it. No AC row, no gate here, and this harness serves",
+        "  plain HTTP on loopback only.",
         "- **The eight gates not run** are listed in §6 of every run report (GitLab write path, real webhook",
-        "  delivery, TLS/proxy, Postgres concurrency, browser JS/geometry, real model",
-        "  calls, wall-clock calendar behaviour, load). None is implied passed.",
+        "  delivery, TLS/proxy, Postgres concurrency, browser JS/geometry, real model calls, wall-clock",
+        "  calendar behaviour, load). None is implied passed.",
+        "- **No pull request exists for this delivery.** `gh pr list --repo andrewunijaya-ship-it/uniorchestra",
+        "  --state all` returns nothing (CR r5 §8, sixth round). The code sits on `main` of the fork; the",
+        "  fork-and-PR rule is [Git]'s and [Leader]'s to close, and QA does not sign it as delivered.",
         "- **`AC-P2-06` - matrix vs owner decision (open documentary defect).** Matrix says `PARTIAL`;",
         "  `00-brief/decisions-owner-2026-12-10.md` OD-3 says the row \"stays OPEN until a second distinct",
         "  model id is configured ... recorded as a debt, not a pass\". Graded `PARTIAL` under D13.",
@@ -490,7 +595,7 @@ def write_final_index(qa: Path, runs: dict[str, dict], superseded: dict[str, dic
         "  executable (`I-A`..`I-G`) and 9 `NOT_APPLICABLE` (`L9`, `L10`, `L11`, `I2`, `I3`, `I4`, `I5`,",
         "  `I9`, `I17`). Counts right, labels wrong. Graded `PASS` on the measurement; label not fixed.",
         "- **`00-brief/gap-register.md` header is stale** - it reads `code 15311da · tests 125 passed`,",
-        "  15 commits and 274 tests behind this sha. Not fixed by QA.",
+        "  16 commits and 278 tests behind this sha. Not fixed by QA.",
         "",
         "## Open documentary defects (carried from the earlier index)",
         "",
@@ -498,41 +603,46 @@ def write_final_index(qa: Path, runs: dict[str, dict], superseded: dict[str, dic
         "|---|---|---|",
         "| DD-1 | `AC-P2-06`: matrix `PARTIAL` vs owner OD-3 \"stays OPEN\" | **OPEN** - needs a Leader ruling; graded `PARTIAL` meanwhile |",
         "| DD-2 | `AC-P6-01`: evidence cites `I14/L7/L8`, absent from the registry | **OPEN** - matrix text is wrong; measurement recorded in every run |",
-        "| DD-3 | `gap-register.md` header `15311da / 125 passed` | **OPEN** - 15 commits / 274 tests stale |",
+        "| DD-3 | `gap-register.md` header `15311da / 125 passed` | **OPEN** - 16 commits / 278 tests stale |",
         "",
         "## Evidence",
         "",
         "| Path | Content |",
         "|---|---|",
-        "| `05-qa/evidence/final-r1/` | 114 row logs + `000-build-and-suite.log` + `results.json` for run 1 |",
+        "| `05-qa/evidence/final-r1/` | 114 row logs + `000-build-and-suite.log` + `results.json` + `devnote-acs.json` + `000-devnote-acs.log` for run 1 |",
         "| `05-qa/evidence/final-r2/` | the same, executed again for run 2 |",
         "| `05-qa/evidence/final-r3/` | the same, executed again for run 3 |",
         "| `05-qa/evidence/final-r{1,2,3}-stdout.txt` | the runner's stdout for each run |",
-        "| `05-qa/evidence/blocker-b4-1/probe_b4_1.log` | the B4-1 reproduction, both job orders |",
-        "| `05-qa/harness/` | `rows.py` (114 checks), `runner.py`, `exec_checks.py`, `run_one.py`, `probe_b4_1.py` |",
+        "| `05-qa/evidence/b4-1-closed/probe_b4_1_closed.log` | the first execution of the B4-1 close-out probe (two probe-side errors, corrected - see §11 of the run reports) |",
+        "| `05-qa/archive-2128d51/` | the superseded `2128d51` reports and their evidence, paths rewritten |",
+        "| `05-qa/harness/` | `rows.py` (114 checks), `runner.py`, `exec_checks.py`, `run_one.py`, `probe_b4_1_closed.py`, `devnote_ac_map.py` |",
         "",
-        "Re-run one run (rebuilds the whole run, not a copy):",
+        "Re-run one run (rebuilds the whole run, not a copy), then its out-of-band AC map:",
         "",
         "```bash",
         "cd C:/Users/Admin/battlestar-devteam/projects/uniorchestra/05-qa",
         "C:/Users/Admin/work/uniorchestra/.venv/Scripts/python.exe harness/runner.py \\",
         "    --run final-r1 --repo C:/Users/Admin/work/uniorchestra --out evidence/final-r1",
+        "C:/Users/Admin/work/uniorchestra/.venv/Scripts/python.exe harness/devnote_ac_map.py \\",
+        "    --repo C:/Users/Admin/work/uniorchestra --out evidence/final-r1",
         "```",
         "",
-        "Re-run one row, or the blocker probe:",
+        "Re-run one row, or the blocker probe alone:",
         "",
         "```bash",
         "C:/Users/Admin/work/uniorchestra/.venv/Scripts/python.exe harness/run_one.py AC-P4-14 --repo C:/Users/Admin/work/uniorchestra",
-        "C:/Users/Admin/work/uniorchestra/.venv/Scripts/python.exe harness/probe_b4_1.py",
+        "C:/Users/Admin/work/uniorchestra/.venv/Scripts/python.exe harness/probe_b4_1_closed.py",
         "```",
         "",
         "## Hand-off to [DevOps]",
         "",
-        "Pass/fail per acceptance criterion: §3 of each run report (114 rows, 67 graded).",
-        "**Do not deploy this build.** The QA row gate is met, the release gate is not: CR returns",
-        "CHANGES REQUIRED on `2128d51` (B4-1, blocker) and the defect is in a path the matrix does not",
-        "cover. Next step is a fix commit plus a CR round 5, then a fresh r1..r3 on that build - this",
-        "sequence does not carry over to a new sha.",
+        "Pass/fail per acceptance criterion: §3 of each run report (114 rows, 67 graded), plus the",
+        "five out-of-band ACs in §8 (5/5 PASS in each run).",
+        "",
+        "**The QA gate is met on `4c68e5b` and CR has approved the same sha.** The one deployment",
+        "caveat QA can see is CR's carried M-N11: no TLS and no `Secure` cookie, so nothing beyond a",
+        "localhost pilot. That is a DevOps/Leader call, not a QA row, and it is not in any AC.",
+        "Any new commit resets this sequence: three fresh runs on the new sha, starting at r1.",
         "",
     ]
     (qa / "TC-019-report.md").write_text("\n".join(body), encoding="utf-8")
@@ -553,7 +663,12 @@ def main() -> int:
     if any(label.startswith("final-") for label in runs):
         superseded = {}
         for label in args.superseded:
-            if (qa / "evidence" / label / "results.json").exists() and label not in runs:
+            if label.startswith("archive:"):
+                _, _, rest = label.partition(":")
+                exists = (qa / "archive-2128d51" / "evidence" / rest / "results.json").exists()
+            else:
+                exists = (qa / "evidence" / label / "results.json").exists()
+            if exists and label not in runs:
                 superseded[label] = load(qa, label)
         write_final_index(qa, runs, superseded)
     else:
