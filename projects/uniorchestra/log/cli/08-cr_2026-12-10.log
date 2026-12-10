@@ -33,3 +33,8 @@
 [CR] Reproduced: two-team stale heartbeat -> 200 + per-job rejected, non-holder renew -> 409, nothing stale -> rejected [], one ORCA/lease_foreign_heartbeat row with no token and no subject.
 [CR] Artefact: projects/uniorchestra/04-cr/2026-12-10-code-review-r5.md
 2026-12-10T17:38:03.9359078+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r5.md
+2026-12-10T17:38:26.9564825+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-10T17:38:26.9564825+08:00 ["[CR]"] "[CR]" task done - - I did not fix N5-1/N5-2 — no card covers them yet.
+2026-12-10T17:38:26.9814509+08:00 [08-cr] "[CR]" task done - - I did not fix N5-1/N5-2 — no card covers them yet.
+2026-12-10T18:44:59.6039977+08:00 [08-cr] [CR] CHANGES REQUIRED 4c68e5b..8a0481c (sha 8a0481c): 3 blockers / 6 majors / 11 nits. B6-1 the writer resolves registry id OR gitlab_id, so a job for acme/second committed to acme/third (reproduced). B6-2 CSV export writes a correlation_id beginning = as a live formula. B6-3 --out <db> truncates the decision log (malformed). 435 tests pass; three of the six majors are invisible to the suite.
+2026-12-10T18:44:59.6039977+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r6.md
