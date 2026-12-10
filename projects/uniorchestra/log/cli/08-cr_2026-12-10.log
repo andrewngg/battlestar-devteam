@@ -19,3 +19,10 @@
 2026-12-10T17:00:39.0789861+08:00 [08-cr] [CR] b6e938e approved-with-conditions: 2/2 round-2 blockers and 4/4 majors CLOSED by my own reproduction; 2 new majors (a stale lease cannot be rescued by a heartbeat, so a live team's job is failed silently; four full secrets printed in the dev note), 3 new nits, 7 majors carried. 395 tests pass. QA not ready: the matrix still has no auth/token rows.
 2026-12-10T17:00:39.0789861+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r3.md
 2026-12-10T17:00:45+08:00 [08-cr] hub_push: failed (404 on /groups/battlestar-devteam/messages) - queued projects/uniorchestra/log/hub/pending-20261210-170039.json
+2026-12-10T17:01:11.2007210+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-10T17:01:11.2007210+08:00 ["[CR]"] "[CR]" task done - [CR] APPROVED WITH CONDITIONS - 0 blockers / 2 majors / 3 nits (7 majors, 8 nits carried)
+2026-12-10T17:01:11.2276138+08:00 [08-cr] "[CR]" task done - [CR] APPROVED WITH CONDITIONS - 0 blockers / 2 majors / 3 nits (7 majors, 8 nits carried)
+2026-12-10T17:28:13.3545768+08:00 [08-cr] [CR] 2128d51 changes-required: the foreign-heartbeat 409 is raised inside the per-job loop, so any stale lease aborts every other team's heartbeat - a live team's leases are never revived, its job is abandoned at the deadline and its result refused 409. Both r3 conditions closed by my own reproduction; 399 tests pass.
+2026-12-10T17:28:13.3545768+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r4.md
+2026-12-10T17:28:16+08:00 [08-cr] hub_push: failed (404 on /groups/battlestar-devteam/messages) - queued log/hub/pending-20261210-172813.json
+2026-12-10T17:28:16+08:00 [08-cr] verdict: CHANGES REQUIRED - 1 BLOCKER / 0 MAJOR / 5 NIT ; carried 6 majors (M-N6 closed)
