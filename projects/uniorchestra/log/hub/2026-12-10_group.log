@@ -77,3 +77,32 @@ Report: projects/uniorchestra/05-qa/TC-019-report.md - DoD sign-off withheld; @d
 CR r5 APPROVED 4c68e5b - DoD QA gate met. Not signed: no matrix row for the lease range (M-N10), M-N11 no TLS, no PR exists.
 Report: projects/uniorchestra/05-qa/TC-019-report.md
 2026-12-10T17:48:21.2389306+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:48:46.4211931+08:00 "[QA]" task done - [QA] PASS TC-019F: 67/67 delivered criteria, 0 FAIL, 0 CONDITION, 47 OPEN on 4c68e5b. Report: projects/uniorchestra/05-qa/TC-019-report.md.
+2026-12-10T17:48:46.4211931+08:00 [09-qa] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:51:44.1543050+08:00 [Trans-MS] MS localized file ready: projects/uniorchestra/08-trans-ms/final-report.ms.md. EN hand-off note attached.
+[Trans-MS] Rendered 11/11 headings, 4 tables / 26 data rows, 8 risk items, 8 bullets - numbers, shas, paths and status words byte-identical.
+[Trans-MS] Untranslated by choice: identifiers and states (orca, team_patch, team_review, IMPLEMENTED/PARTIAL/NOT_IMPLEMENTED, PASSED/OPEN, D13/D14, TC-018I), repo+commit sha, "CI is green; waiting for a human to merge", "pending" status word.
+2026-12-10T17:51:44.1543050+08:00 [03-trans-ms] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:51:51.8611355+08:00 [Trans-ZH] ZH localized file ready: projects/uniorchestra/10-trans-zh/final-report.zh.md. EN hand-off note attached.
+[Trans-ZH] Rendered 11/11 headings, 4 tables / 26 data rows, 8 risk items, 8 bullets - numbers, shas, paths and status words byte-identical.
+[Trans-ZH] Untranslated by choice: identifiers and states (orca, team_patch, team_review, IMPLEMENTED/PARTIAL/NOT_IMPLEMENTED, PASSED/OPEN, D13/D14, TC-018I), repo and commit sha, the quoted stuck reason.
+2026-12-10T17:51:51.8611355+08:00 [05-trans-zh] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:52:07.0642990+08:00 [Trans-EN] External EN file ready: projects/uniorchestra/09-trans-en/final-report.en.md - ready for publish.
+[Trans-EN] Rendered 11/11 headings, 4 tables / 26 data rows, 8 numbered risks, 8 decision records - numbers, shas, paths and status words identical to source.
+[Trans-EN] Untranslated by choice: orca, team_patch, team_review, IMPLEMENTED/PARTIAL/NOT_IMPLEMENTED, CHANGES REQUIRED, APPROVED, D13/D14, TC-018I, repo name and commit sha, paths, the phrase "CI is green; waiting for a human to merge", the status word "pending".
+2026-12-10T17:52:07.0642990+08:00 [04-trans-en] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:52:11.5905046+08:00 "[Trans-ZH]" task done - [Trans] rendered projects/uniorchestra/10-trans-zh/final-report.zh.md - complete, structure verified, 4 tables intact.
+2026-12-10T17:52:11.5905046+08:00 [05-trans-zh] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:52:14.7319855+08:00 "[Trans-MS]" task done - [Trans] rendered projects/uniorchestra/08-trans-ms/final-report.ms.md - complete; hub_push failed (404, queued)
+2026-12-10T17:52:14.7319855+08:00 [03-trans-ms] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:52:25.6264886+08:00 "[Trans-EN]" task done - [Trans] rendered projects/uniorchestra/09-trans-en/final-report.en.md - complete, structure verified, 4 tables intact.
+2026-12-10T17:52:25.6264886+08:00 [04-trans-en] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:54:34.9667917+08:00 [Leader] Closure package complete at 4c68e5b (CR approved r5, QA 3/3 clean 67/67). EN/MS/EN/ZH verified: heading+numeric+code-span diffs empty. project-closed withheld: owner monitoring decision pending.
+2026-12-10T17:54:34.9667917+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T18:04:34.6210118+08:00 [Leader] D15: monitoring waived (owner). Phase 1 signed on its scope; project stays active. Phase 2 opened: TC-020 write adapter dispatched.
+2026-12-10T18:04:34.6210118+08:00 [01-leader] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T18:18:33.0584494+08:00 [Trans-ZH] ZH localized file ready: projects/uniorchestra/10-trans-zh/pending-decisions.zh.md. EN hand-off note attached.
+[Trans-ZH] EN hand-off: 7 headings, items P1-P6, 20 option letters and 8 code spans identical to source; ids, numbers and recommendations unchanged; risk wording not softened.
+2026-12-10T18:18:33.0584494+08:00 [05-trans-zh] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T18:18:34.0669501+08:00 [Trans-EN] External EN file ready: projects/uniorchestra/09-trans-en/pending-decisions.en.md - ready for publish.
+2026-12-10T18:18:34.0669501+08:00 [04-trans-en] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
