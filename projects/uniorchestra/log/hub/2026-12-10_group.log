@@ -44,3 +44,9 @@
 2026-12-10T16:36:51.9928885+08:00 [07-dev] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-10T16:42:32.6354744+08:00 [CR] 66047ad changes-requested: 2 blockers - new session auth sends the GitLab webhook to /login (303) and neither operator nor orca token can be read by an operator. 4/4 round-1 blockers closed by own reproduction; 11 majors, 8 nits.
 2026-12-10T16:42:32.6354744+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T16:43:02.8041294+08:00 "[CR]" task done - ```
+2026-12-10T16:43:02.8041294+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T16:43:33.6686714+08:00 [CR] round 2 on 66047ad: 4 round-1 blockers CLOSED; 2 new blockers (webhook behind auth; unreachable secrets), 11 majors, 8 nits. QA not ready.
+2026-12-10T16:43:33.6686714+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T17:00:39.0789861+08:00 [CR] b6e938e approved-with-conditions: 2/2 round-2 blockers and 4/4 majors CLOSED by my own reproduction; 2 new majors (a stale lease cannot be rescued by a heartbeat, so a live team's job is failed silently; four full secrets printed in the dev note), 3 new nits, 7 majors carried. 395 tests pass. QA not ready: the matrix still has no auth/token rows.
+2026-12-10T17:00:39.0789861+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)

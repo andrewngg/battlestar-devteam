@@ -11,3 +11,11 @@
 2026-12-10T16:42:36+08:00 [CR] close-out: B-S1 CLOSED, B-S2 CLOSED, B-C1 CLOSED, B-C2 CLOSED (own reproduction at 66047ad)
 2026-12-10T16:42:36+08:00 [CR] suite: 383 passed at 66047ad (this host)
 2026-12-10T16:42:36+08:00 [CR] hand-off: [CR] CHANGES REQUIRED - 2 blockers, 11 majors, 8 nits
+2026-12-10T16:43:02.7515247+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-10T16:43:02.7515247+08:00 ["[CR]"] "[CR]" task done - ```
+2026-12-10T16:43:02.8041294+08:00 [08-cr] "[CR]" task done - ```
+2026-12-10T16:43:33.6686714+08:00 [08-cr] [CR] round 2 on 66047ad: 4 round-1 blockers CLOSED; 2 new blockers (webhook behind auth; unreachable secrets), 11 majors, 8 nits. QA not ready.
+2026-12-10T16:43:33.6686714+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r2.md
+2026-12-10T17:00:39.0789861+08:00 [08-cr] [CR] b6e938e approved-with-conditions: 2/2 round-2 blockers and 4/4 majors CLOSED by my own reproduction; 2 new majors (a stale lease cannot be rescued by a heartbeat, so a live team's job is failed silently; four full secrets printed in the dev note), 3 new nits, 7 majors carried. 395 tests pass. QA not ready: the matrix still has no auth/token rows.
+2026-12-10T17:00:39.0789861+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r3.md
+2026-12-10T17:00:45+08:00 [08-cr] hub_push: failed (404 on /groups/battlestar-devteam/messages) - queued projects/uniorchestra/log/hub/pending-20261210-170039.json
