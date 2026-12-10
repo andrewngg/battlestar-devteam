@@ -1,2 +1,13 @@
 2026-12-10T16:21:42.7165726+08:00 [08-cr] [CR] review e29cdf8..3906d2a changes-requested: 4 blockers - CI-wait lease re-dispatches and refuses its result; orca restart loses in-flight jobs; unauthenticated orca API; unauthenticated CSRF-able token write. 361 tests passed, 9/10 AC rows confirmed.
 2026-12-10T16:21:42.7165726+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review.md
+2026-12-10T16:22:29.3551119+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-10T16:22:29.3551119+08:00 ["[CR]"] "[CR]" task done - Two of the four blockers (auth, in-memory state) touch recorded decisions G-01/G-06 — that is a scope ruling for [Leader], not a Dev fix list. The other two are...
+2026-12-10T16:22:29.4076493+08:00 [08-cr] "[CR]" task done - Two of the four blockers (auth, in-memory state) touch recorded decisions G-01/G-06 — that is a scope ruling for [Leader], not a Dev fix list. The other two are...
+2026-12-10T16:23:05.9834969+08:00 [08-cr] [CR] TC-018 e29cdf8..3906d2a: CHANGES REQUIRED - 4 blockers (CSRF token swap, orca auth, CI-wait lease expiry, in-memory control plane), 23 majors, 9 nits.
+2026-12-10T16:23:05.9834969+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review.md
+2026-12-10T16:42:32.6354744+08:00 [08-cr] [CR] 66047ad changes-requested: 2 blockers - new session auth sends the GitLab webhook to /login (303) and neither operator nor orca token can be read by an operator. 4/4 round-1 blockers closed by own reproduction; 11 majors, 8 nits.
+2026-12-10T16:42:32.6354744+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r2.md
+2026-12-10T16:42:36+08:00 [CR] verdict: CHANGES REQUIRED - 2 BLOCKER / 11 MAJOR / 8 NIT
+2026-12-10T16:42:36+08:00 [CR] close-out: B-S1 CLOSED, B-S2 CLOSED, B-C1 CLOSED, B-C2 CLOSED (own reproduction at 66047ad)
+2026-12-10T16:42:36+08:00 [CR] suite: 383 passed at 66047ad (this host)
+2026-12-10T16:42:36+08:00 [CR] hand-off: [CR] CHANGES REQUIRED - 2 blockers, 11 majors, 8 nits
