@@ -38,3 +38,10 @@
 2026-12-10T17:38:26.9814509+08:00 [08-cr] "[CR]" task done - - I did not fix N5-1/N5-2 — no card covers them yet.
 2026-12-10T18:44:59.6039977+08:00 [08-cr] [CR] CHANGES REQUIRED 4c68e5b..8a0481c (sha 8a0481c): 3 blockers / 6 majors / 11 nits. B6-1 the writer resolves registry id OR gitlab_id, so a job for acme/second committed to acme/third (reproduced). B6-2 CSV export writes a correlation_id beginning = as a live formula. B6-3 --out <db> truncates the decision log (malformed). 435 tests pass; three of the six majors are invisible to the suite.
 2026-12-10T18:44:59.6039977+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r6.md
+2026-12-10T18:45:17.5277535+08:00 ["[CR]"] launched backend=hermes exit=0
+2026-12-10T18:45:17.5277535+08:00 ["[CR]"] "[CR]" task done - [CR] CHANGES REQUIRED - 3 blockers / 6 majors / 11 nits - sha 8a0481cfccc88f68c903ef98e7543797925024ae
+2026-12-10T18:45:17.5560584+08:00 [08-cr] "[CR]" task done - [CR] CHANGES REQUIRED - 3 blockers / 6 majors / 11 nits - sha 8a0481cfccc88f68c903ef98e7543797925024ae
+2026-12-10T19:03:05.0661777+08:00 [08-cr] [CR] PR n/a (main-only, D7) CHANGES REQUIRED at 6a42b99: 1 blocker / 0 card-major (4 closed) / 5 nits.
+B7-1 gitlab_id is not unique (UNIQUE is account_id+gitlab_id): two linked accounts resolving the same number read the other host's opt-in row - reproduced in both directions. B6-1/B6-2/B6-3 and M6-1..M6-4 all verified closed.
+QA: not ready; the symlink --out test skips on this host and must be recorded as a CONDITION.
+2026-12-10T19:03:05.0661777+08:00 [08-cr] artifact: projects/uniorchestra/04-cr/2026-12-10-code-review-r7.md
