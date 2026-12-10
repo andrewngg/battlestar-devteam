@@ -131,3 +131,5 @@ QA: not ready; the symlink --out test skips on this host and must be recorded as
 2026-12-10T19:14:48.8176776+08:00 [08-cr] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-10T19:32:30.1145949+08:00 [QA] PASS TC-024: 73/73 criteria (67 matrix + 6 Phase 2). Report: projects/uniorchestra/05-qa/TC-024-report.md.
 2026-12-10T19:32:30.1145949+08:00 [09-qa] hub_push: failed (The remote server returned an error: (404) Not Found.)
+2026-12-10T19:32:51.1525078+08:00 [QA] committed locally 94e65c2 (05-qa reports + 369 evidence files); [Git] to push. Hub queue: 1 pending.
+2026-12-10T19:32:51.1525078+08:00 [09-qa] hub_push: failed (The remote server returned an error: (404) Not Found.)
