@@ -106,3 +106,6 @@ Report: projects/uniorchestra/05-qa/TC-019-report.md
 2026-12-10T18:18:33.0584494+08:00 [05-trans-zh] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
 2026-12-10T18:18:34.0669501+08:00 [Trans-EN] External EN file ready: projects/uniorchestra/09-trans-en/pending-decisions.en.md - ready for publish.
 2026-12-10T18:18:34.0669501+08:00 [04-trans-en] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T18:18:58.706291+08:00 "[Trans-MS]" [Trans-MS] MS localized file ready: projects/uniorchestra/08-trans-ms/pending-decisions.ms.md. EN hand-off note attached.
+2026-12-10T18:18:58.706291+08:00 [03-trans-ms] hub_push: failed (Response status code does not indicate success: 404 (Not Found).)
+2026-12-10T18:19:08.100418+08:00 "[Trans-MS]" task done - [Trans] rendered projects/uniorchestra/08-trans-ms/pending-decisions.ms.md - complete; hub_push failed (404, queued)
