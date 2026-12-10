@@ -1,0 +1,4 @@
+2026-12-10T17:51:44.1543050+08:00 [03-trans-ms] [Trans-MS] MS localized file ready: projects/uniorchestra/08-trans-ms/final-report.ms.md. EN hand-off note attached.
+[Trans-MS] Rendered 11/11 headings, 4 tables / 26 data rows, 8 risk items, 8 bullets - numbers, shas, paths and status words byte-identical.
+[Trans-MS] Untranslated by choice: identifiers and states (orca, team_patch, team_review, IMPLEMENTED/PARTIAL/NOT_IMPLEMENTED, PASSED/OPEN, D13/D14, TC-018I), repo+commit sha, "CI is green; waiting for a human to merge", "pending" status word.
+2026-12-10T17:51:44.1543050+08:00 [03-trans-ms] artifact: projects/uniorchestra/08-trans-ms/final-report.ms.md
