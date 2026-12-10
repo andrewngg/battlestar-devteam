@@ -51,7 +51,7 @@ CI on the tested sha: run `48532547585` (workflow `ci`, head `8479f17ef316e14270
 - **No pull request exists** for this delivery (`gh pr list --state all` empty). QA does not sign it as delivered.
 - **The eight gates in §7 of each run report were not run** (real GitLab, webhook, TLS, Postgres concurrency, browser JS, real models, wall-clock calendar, load). None is implied passed.
 
-## THE OPEN LIST (47 rows + the six out-of-band caveats)
+## THE OPEN LIST (47 matrix rows, plus the caveats that are not rows)
 
 Matrix rows graded `OPEN` (47): `AC-P1-02`, `AC-P1-03`, `AC-P1-04`, `AC-P1-08`, `AC-P1-16`, `AC-P1-18`, `AC-P2-03`, `AC-P2-07`, `AC-P2-11`, `AC-P2-13`, `AC-P2-14`, `AC-P2-15`, `AC-P2-16`, `AC-P3-02`, `AC-P3-03`, `AC-P3-05`, `AC-P3-06`, `AC-P3-08`, `AC-P3-11`, `AC-P3-13`, `AC-P3-14`, `AC-P3-15`, `AC-P3-18`, `AC-P4-17`, `AC-P4-18`, `AC-P5-08`, `AC-P5-09`, `AC-P5-10`, `AC-P5-11`, `AC-P5-14`, `AC-P5-15`, `AC-P5-16`, `AC-P5-17`, `AC-P5-18`, `AC-P5-20`, `AC-P6-09`, `AC-P6-10`, `AC-P6-11`, `AC-P6-12`, `AC-P6-13`, `AC-P6-14`, `AC-P6-15`, `AC-P6-16`, `AC-P6-17`, `AC-P6-18`, `AC-P6-19`, `AC-P6-20`.
 

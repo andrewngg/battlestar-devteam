@@ -459,7 +459,7 @@ def write_index(qa: Path, runs: dict[str, dict], repo: Path) -> None:
                 "Postgres concurrency, browser JS, real models, wall-clock calendar, load). None is "
                 "implied passed.")
     body.append("")
-    body.append("## THE OPEN LIST (47 rows + the six out-of-band caveats)")
+    body.append("## THE OPEN LIST (47 matrix rows, plus the caveats that are not rows)")
     body.append("")
     open_ids = [row["id"] for row in first["rows"] if row["matrix_status"] == "NOT_IMPLEMENTED"]
     body.append(f"Matrix rows graded `OPEN` ({len(open_ids)}): " + ", ".join(f"`{ac}`" for ac in open_ids) + ".")
