@@ -1,0 +1,32 @@
+# QA run-1a - gate 3 (pinned to build 88b150a4; the live HEAD is now 5fb318e5)
+## the shipped chunk at 88b150a4: every .kpi-row rule
+.industri-shell .kpi-row{margin-bottom:var(--ruang-blok,28px);grid-template-columns:repeat(4,1fr);gap:16px;display:grid}
+.industri-shell .kpi-row{margin-bottom:var(--ruang-blok,20px);grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.portal-shell.industri-shell .kpi-row .kpi{border-top-width:3px;border-top-color:#0000}
+.portal-shell.industri-shell .kpi-row .kpi.kpi-utama{border-top-color:var(--el-biru);box-shadow:0 6px 16px -8px var(--shadow-blue,#32325d40), var(--el-bayang,var(--stripe-shadow-sm))}
+
+## clamp count per artefact
+source @88b150a4 (committed, 758 lines): 0
+chunk  @88b150a4 (committed)          : 0
+working tree at 16:31 (uncommitted)   : 1  [max-width: 1240px, 762-line SFC]
+## source line counts
+@88b150a4: 758
+@5fb318e5 (post-run): 762
+
+## the uncommitted hunk that was in the tree during this run (now committed as 5fb318e5)
+diff --git a/resources/js/Layouts/IndustriLayout.vue b/resources/js/Layouts/IndustriLayout.vue
+index ef1236e9..b20f9b88 100644
+--- a/resources/js/Layouts/IndustriLayout.vue
++++ b/resources/js/Layouts/IndustriLayout.vue
+@@ -755,4 +755,8 @@ const iconFor = (name?: string | null): string => ICONS[name ?? ''] ?? ICONS.lis
+   /* Space budget: drop the search wrapper's reserved 16px at phone width. */
+   .industri-shell .topbar-cari { margin-right: 0; }
+ }
++/* 960-1240px: four KPI cards cannot hold a two-word Malay label beside the sidebar; CR R6 B1 - the sidebar leaves <230px cards above that, so go 2x2 early. */
++@media (max-width: 1240px) and (min-width: 960px) {
++  .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
++}
+ </style>
+
+## post-run: is the clamp in the shipped CSS now?
+clamp in 5fb318e5 bundle: public/build/assets/IndustriLayout-BIHhN6A6.css:0 public/build/assets/app-DhgFMB-F.css:1

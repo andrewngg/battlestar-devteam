@@ -1,0 +1,43 @@
+Rev 3 - why TC-001 AC3 fails at 960px after fix rounds 3 and 4
+
+Delivered rules (delivery tree == clone, HEAD a93306ba):
+  IndustriLayout.vue:507   .industri-shell .kpi-row { display:grid; grid-template-columns: repeat(4,1fr); }
+  IndustriLayout.vue:695   @media (max-width:959px) { .industri-shell .kpi-row { repeat(2,minmax(0,1fr)) } }
+  app.css:867              @media (max-width:959px) { .portal-shell .sidebar { position:fixed; translateX(-100%) } }
+  app.css:7876             .portal-shell:is(...) .kpi-row .kpi { border:1px solid var(--el-garis); ... }
+  IndustriLayout.vue:713   .industri-shell .kpi-lbl { ... flex-wrap:nowrap; min-height:21px; }
+  IndustriLayout.vue:723   .portal-shell.industri-shell .kpi-row .kpi { border-top-width:3px; border-top-color:transparent }
+  IndustriLayout.vue:727   .portal-shell.industri-shell .kpi-row .kpi.kpi-utama { border-top-color:var(--el-biru); ... }
+
+Sequence at 960px:
+  1. 960 > 959, so the sidebar is NOT a drawer: it keeps its 242px column (measured 248px box),
+     and the KPI row keeps 4 columns. Both rules flip at the same 959 boundary, on the wrong side.
+  2. main-content = 960 - 248 = 712; padding 36 each side + 4px scrollbar -> row 630px.
+  3. repeat(4,1fr) = minmax(auto,1fr); the auto minimum is each card's min-content width, so the
+     four tracks are unequal: 147.52 / 144.13 / 149.33 / 141.03 instead of 4 x ~157.5.
+  4. Card 1 content = 101.52px, card 2 = 98.13px. The label 'JUMLAH PERMOHONAN' at 12.5px/700/1px
+     letter-spacing measures 163.58px; 'DALAM PROSES' + the 8px dot also exceeds the card. Both wrap
+     to two lines: label box 21px -> 32px.
+  5. .kpi-lbl min-height:21px is a floor, not a cap: a two-line label still grows to 32px, so the
+     value row moves down 11px. Cards 1/2 values at y=101, cards 3/4 at y=90; offsets 69 vs 58.
+
+Why Revision 2 missed it:
+  Rev 2 graded AC3 CONDITION from source only (no browser) and relied on the subsequent rendered audit
+  for measurement. That audit's harness had no in-flow sidebar at 960, so the four cards were ~203-210px
+  wide and the label sat on one line; the only 960 defect it could see was the chip-in-label shift, which
+  round 3 fixed. CR R5 repeated the same shape: %TEMP%/kpi-harness/r5-notrans.html is
+  .portal-shell > .main > .kpi-row with no .sidebar and no .main-content (0 occurrences of either), so its
+  cards are 341.5px at 1440 and 221.5px at 960 (pr-7-review-r5.md:59) versus 265.5px and 141-149px in the
+  delivered shell. At 221.5px the 163.58px label fits, so R5 measured 58/58/58/58 at 960.
+  With the real 248px sidebar the content box falls to 101-103px and the wrap returns.
+  Round 4 equalised the 3px border box (correct: 58/58/58/58 at 1440 and 52/52/52/52 at 480) but cannot
+  equalise a label that wraps on only two of the four cards.
+
+Remedy options (Dev/Design):
+  a) move the KPI 2-column breakpoint from 959 to 1023 (matches the sidebar drawer boundary and the
+     officer shell's 1023 breakpoints), or
+  b) reserve two label lines for every card at 960-1075 (e.g. .kpi-lbl { min-height:32px } in that range), or
+  c) use repeat(4, minmax(0,1fr)) AND a label rule that cannot wrap (nowrap + ellipsis) - equal tracks alone
+     would still leave the wrap and the 11px shift.
+  Option (a) is the smallest and removes the 89px footer squeeze as well.
+  Re-measure 1440/960/480 + the 1024-1280 band after the fix.

@@ -1,0 +1,29 @@
+== EpayTest alone ==
+    786▕     }
+    787▕ 
+    788▕     /**
+    789▕      * Execute the query and get the first result or call a callback.
+
+  [33m1   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php[39;22m:[39;1m785[39;22m
+  [33m2   [39m[39;1mtests\Feature\EpayTest.php[39;22m:[39;1m27[39;22m
+
+
+  [90mTests:[39m    [31;1m6 failed[39;22m[90m (0 assertions)[39m
+  [90mDuration:[39m [39m3.29s[39m
+
+
+== InertiaPropsContractTest alone ==
+    842▕                 $this->getNameWithReadWriteType(),
+    843▕                 $query,
+    844▕                 $this->prepareBindings($bindings),
+    845▕                 $e,
+
+  [33m1   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m841[39;22m
+
+  [33m2   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m421[39;22m
+  [90m    NunoMaduro\Collision\Exceptions\TestException::("SQLSTATE[HY000]: General error: 1 no such table: roles")[39m
+
+
+  [90mTests:[39m    [31;1m1 failed[39;22m[90m (0 assertions)[39m
+  [90mDuration:[39m [39m1.04s[39m
+

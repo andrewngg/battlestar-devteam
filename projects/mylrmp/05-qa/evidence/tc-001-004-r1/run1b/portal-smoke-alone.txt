@@ -1,0 +1,69 @@
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\PortalSmokeTest[39m
+  [31;1m⨯[39;22m[90m [39m[90mofficer pages render[39m[90m                                                                                        [39m [90m0.76s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mindustri pages render[39m[90m                                                                                       [39m [90m0.14s[39m  
+  [31;1m⨯[39;22m[90m [39m[90mpublic pages render[39m[90m                                                                                         [39m [90m0.17s[39m  
+  [31m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────[39m  
+  [41;1m FAILED [49;22m [1mTests\Feature\PortalSmokeTest[22m [90m>[39m officer pages render                                       [41;1m QueryException [49;22m  
+[39;1m  SQLSTATE[HY000]: General error: 1 no such table: roles (Connection: sqlite, Database: :memory:, SQL: select * from "roles" where "name" = Super Admin and "guard_name" = web limit 1)[39;22m
+
+  at [32mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39m:[32m841[39m
+    837▕             $exceptionType = ($isUniqueConstraintError = $this->isUniqueConstraintError($e))
+    838▕                 ? UniqueConstraintViolationException::class
+    839▕                 : QueryException::class;
+    840▕ 
+  ➜ 841▕             $exception = new $exceptionType(
+    842▕                 $this->getNameWithReadWriteType(),
+    843▕                 $query,
+    844▕                 $this->prepareBindings($bindings),
+    845▕                 $e,
+
+  [33m1   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m841[39;22m
+
+  [33m2   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m421[39;22m
+  [90m    NunoMaduro\Collision\Exceptions\TestException::("SQLSTATE[HY000]: General error: 1 no such table: roles")[39m
+
+  [31m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────[39m  
+  [41;1m FAILED [49;22m [1mTests\Feature\PortalSmokeTest[22m [90m>[39m industri pages render                                      [41;1m QueryException [49;22m  
+[39;1m  SQLSTATE[HY000]: General error: 1 no such table: roles (Connection: sqlite, Database: :memory:, SQL: select * from "roles" where "name" = Industri and "guard_name" = web limit 1)[39;22m
+
+  at [32mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39m:[32m841[39m
+    837▕             $exceptionType = ($isUniqueConstraintError = $this->isUniqueConstraintError($e))
+    838▕                 ? UniqueConstraintViolationException::class
+    839▕                 : QueryException::class;
+    840▕ 
+  ➜ 841▕             $exception = new $exceptionType(
+    842▕                 $this->getNameWithReadWriteType(),
+    843▕                 $query,
+    844▕                 $this->prepareBindings($bindings),
+    845▕                 $e,
+
+  [33m1   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m841[39;22m
+
+  [33m2   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m421[39;22m
+  [90m    NunoMaduro\Collision\Exceptions\TestException::("SQLSTATE[HY000]: General error: 1 no such table: roles")[39m
+
+  [31m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────[39m  
+  [41;1m FAILED [49;22m [1mTests\Feature\PortalSmokeTest[22m [90m>[39m public pages render                                        [41;1m QueryException [49;22m  
+[39;1m  SQLSTATE[HY000]: General error: 1 no such table: products (Connection: sqlite, Database: :memory:, SQL: select "id" from "products" where "status" = active limit 1)[39;22m
+
+  at [32mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39m:[32m841[39m
+    837▕             $exceptionType = ($isUniqueConstraintError = $this->isUniqueConstraintError($e))
+    838▕                 ? UniqueConstraintViolationException::class
+    839▕                 : QueryException::class;
+    840▕ 
+  ➜ 841▕             $exception = new $exceptionType(
+    842▕                 $this->getNameWithReadWriteType(),
+    843▕                 $query,
+    844▕                 $this->prepareBindings($bindings),
+    845▕                 $e,
+
+  [33m1   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m841[39;22m
+
+  [33m2   [39m[39;1mvendor\laravel\framework\src\Illuminate\Database\Connection.php[39;22m:[39;1m421[39;22m
+  [90m    NunoMaduro\Collision\Exceptions\TestException::("SQLSTATE[HY000]: General error: 1 no such table: products")[39m
+
+
+  [90mTests:[39m    [31;1m3 failed[39;22m[90m (0 assertions)[39m
+  [90mDuration:[39m [39m1.81s[39m
+

@@ -1,0 +1,14 @@
+== B1: new selector ==
+729:.portal-shell.industri-shell .kpi-row .kpi.kpi-utama {
+== B1: old selector (expect no match) ==
+grep exit=1 (1 = no match)
+== M1: .rvp-tile rules in app.css ==
+8473:.rvp-tile { padding: 16px; }
+8474:.rvp-tile .tile-stat { min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+8476:.rvp-tile .tile-stat:nth-child(1) .tile-stat-n { font-size: 28px; }
+8477:.rvp-tile .tile-stat:nth-child(2) .tile-stat-n { font-size: 16px; font-weight: 500; }
+8478:.rvp-tile .tile-stat-lbl { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+== m1/m2/a2 in PilihSyarikat.vue ==
+57:                <div class="empty-sub">{{ t('Anda belum berdaftar sebagai pemilik atau ejen mana-mana syarikat. Mohon mewakili syarikat untuk mula.') }}</div>
+60:            <p v-if="syarikat.length" class="ej-meta pl-lain">{{ t('Syarikat anda tiada dalam senarai?') }} <Link href="/industri/mewakili" class="brg-pautan">{{ t('Mohon mewakili syarikat') }}</Link></p>
+78:@media (prefers-reduced-motion: reduce) { .pl-spinner { animation: none; } }

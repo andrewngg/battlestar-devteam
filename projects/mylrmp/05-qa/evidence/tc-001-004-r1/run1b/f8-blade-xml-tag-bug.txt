@@ -1,0 +1,37 @@
+== F-8: a Blade compile defect, found while attributing the red classes ==
+Found 2026-12-08 17:20 while reading the standalone BorangSrsTest output
+(failing-classes-alone-b.txt, lines 41-47 and 173+).
+
+Source: resources/views/public/borang-srs/_label-svg.blade.php:330
+
+    330:        const XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+
+Blade treats `<?xml ... ?>` inside that JavaScript string as a PHP open tag and copies it into the
+compiled view unchanged, so the compiled file is not valid PHP:
+
+    storage/framework/views/8d94b4b5630cc83ab831c922f8406929.php:330
+      const XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+      -> ParseError: syntax error, unexpected identifier "version"
+
+Runtime effect (measured):
+  GET any page that includes this partial -> HTTP 500
+  Example: BorangSrsTest::test_every_form_opens
+        "Expected response status code [200] but received 500."
+        Next Illuminate\View\ViewException: syntax error, unexpected identifier "version"
+        (View: resources/views/public/borang-srs/_label-svg.blade.php)
+
+Attribution:
+  - the file is byte-identical to the baseline: `git diff --name-only 64c153fa..HEAD -- resources/views`
+    is empty (0 paths), and this change set touches 0 Blade files;
+  - it is deterministic, not order-dependent: the parse error is in the compiled output itself, which
+    can be read without running anything (sed -n '320,336p' on the compiled file, above);
+  - it is therefore pre-existing and it is NOT a defect of 5fb318e5 / 763795fa.
+
+Impact on C-1/C-7: every suite class that renders a borang-srs page is red for this reason alone. It is the
+largest single contributor to the 45 red tests seen in full order, and it is a one-line fix
+(@verbatim ... @endverbatim around the script block, or echo the tag as '<'.'?xml').
+
+This is why §14.4 of the report separates two causes:
+  (a) this Blade defect -> HTTP 500 on the pages that include the partial;
+  (b) classes with no RefreshDatabase against sqlite :memory: -> "no such table: roles/products"
+      (PortalSmokeTest, InertiaPropsContractTest; EpayTest carries the trait but still hits it).

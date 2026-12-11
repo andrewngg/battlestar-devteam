@@ -1,0 +1,63 @@
+Rev 3 AC6 re-audit (independent parse; rounds 3-4 did not touch these rules)
+Tree: C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev
+IndustriLayout.vue <=480 block found: True (len 932)
+
+industri sidebar: n=5 expected=5 min-width44!important=yes min-height44!important=yes -> PASS
+  selector: .industri-shell .sidebar :is( .brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol )
+  missing=[] extra=[] dup=[]
+  items=.brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol
+
+industri topbar: n=11 expected=11 min-width44!important=yes min-height44!important=yes -> PASS
+  selector: .industri-shell .topbar :is( .topbar-menu, .topbar-cari, .hdr-cari, .hdr-oku, .hdr-peta, .hdr-soalan, .status-talian, .notif-btn, .topbar-right > .btn-primary, .topbar-right > .btn-ghost, .prof-akaun )
+  missing=[] extra=[] dup=[]
+  items=.topbar-menu, .topbar-cari, .hdr-cari, .hdr-oku, .hdr-peta, .hdr-soalan, .status-talian, .notif-btn, .topbar-right > .btn-primary, .topbar-right > .btn-ghost, .prof-akaun
+
+officer sidebar: n=5 expected=5 min-width44!important=yes min-height44!important=yes -> PASS
+  selector: .rvp-sidebar :is( .brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol )
+  missing=[] extra=[] dup=[]
+  items=.brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol
+
+officer topbar: n=12 expected=12 min-width44!important=yes min-height44!important=yes -> PASS
+  selector: .rvp-topbar :is(.topbar-menu, .topbar-cari, .hdr-cari, .notif-btn, .hdr-oku, .hdr-peta, .hdr-soalan, .status-talian, .topbar-logo, .prof-akaun, .topbar-right > .btn-primary, .topbar-right > .btn-ghost)
+  missing=[] extra=[] dup=[]
+  items=.topbar-menu, .topbar-cari, .hdr-cari, .notif-btn, .hdr-oku, .hdr-peta, .hdr-soalan, .status-talian, .topbar-logo, .prof-akaun, .topbar-right > .btn-primary, .topbar-right > .btn-ghost
+
+Ancestry / element resolution checks:
+  OfficerLayout nav carries rvp-sidebar: True
+  rvp-sidebar element: <nav v-if="nav" id="pegawai-sidebar" class="sidebar rvp-sidebar" :aria-label="t('Menu portal pegawai')" :inert="sempit && !laci"
+            @mouseenter="masuk"
+  rvp-topbar element: <header class="topbar rvp-topbar">
+  industri rule scope .industri-shell .sidebar / .topbar: True
+
+industri <=480 !important properties: ['min-width', 'min-height', 'min-width', 'min-height']
+officer <=480 !important properties: ['min-width', 'min-height', 'min-width', 'min-height']
+
+diff -rq baseline vs delivery (excl node_modules/.git): 7 paths
+  Files 'C:\Users\Admin\AppData\Local\Temp\pristine\mylrmp2-irfan_dev/config/mylrmp-modules.php' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/config/mylrmp-modules.php' differ
+  Files 'C:\Users\Admin\AppData\Local\Temp\pristine\mylrmp2-irfan_dev/resources/css/app.css' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/css/app.css' differ
+  Files 'C:\Users\Admin\AppData\Local\Temp\pristine\mylrmp2-irfan_dev/resources/js/Layouts/IndustriLayout.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Layouts/IndustriLayout.vue' differ
+  Files 'C:\Users\Admin\AppData\Local\Temp\pristine\mylrmp2-irfan_dev/resources/js/Layouts/OfficerLayout.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Layouts/OfficerLayout.vue' differ
+  Files 'C:\Users\Admin\AppData\Local\Temp\pristine\mylrmp2-irfan_dev/resources/js/Pages/Industri/Dashboard.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Pages/Industri/Dashboard.vue' differ
+  Files 'C:\Users\Admin\AppData\Local\Temp\pristine\mylrmp2-irfan_dev/resources/js/Pages/Industri/PilihSyarikat.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Pages/Industri/PilihSyarikat.vue' differ
+  Files 'C:\Users\Admin\AppData\Local\Temp\pristine\mylrmp2-irfan_dev/resources/js/Pages/Officer/Dashboard.vue' and 'C:\Users\Admin\Downloads\mylrmp2-irfan_dev\mylrmp2-irfan_dev/resources/js/Pages/Officer/Dashboard.vue' differ
+Blade paths changed: 0
+
+app.css baseline bytes=744395 delivery bytes=747503 delta=3108 prefix_identical=True
+app.css append starts: b'\n/* === TC-003 R3 revamp namespace (.rvp-*): additive, revertible as a block ===\n   Delete'
+
+official tree vs git clone (cmp):
+  SAME  config/mylrmp-modules.php
+  SAME  resources/css/app.css
+  SAME  resources/js/Layouts/IndustriLayout.vue
+  SAME  resources/js/Layouts/OfficerLayout.vue
+  SAME  resources/js/Pages/Industri/Dashboard.vue
+  SAME  resources/js/Pages/Industri/PilihSyarikat.vue
+  SAME  resources/js/Pages/Officer/Dashboard.vue
+
+git status --porcelain (clone):
+git diff --name-status origin/irfan_dev (incl. uncommitted):
+git diff --stat origin/irfan_dev: 
+
+ROUND 3-4 DIFF SCOPE (git diff of the working tree):
+
+RESULT: AC6 static audit PASS

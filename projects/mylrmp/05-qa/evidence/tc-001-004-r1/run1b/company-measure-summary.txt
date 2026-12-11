@@ -1,0 +1,49 @@
+===== COMPANY .industri-shell =====
+w    | cols | widths                    | equal | labelLines | valOffsets | rowH  | hscroll | doc      | main
+390  | 2.0  | [153]                     | True  | [2, 2, 1, 1] | [52, 63]   | 344   | False   | (380, 380) | (354, 354)
+480  | 2.0  | [198]                     | True  | [1, 1, 1, 1] | [52]       | 300   | False   | (470, 470) | (444, 444)
+768  | 2.0  | [342]                     | True  | [1, 1, 1, 1] | [58]       | 330   | False   | (758, 758) | (732, 732)
+959  | 2.0  | [437.5]                   | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (949, 949) | (923, 923)
+960  | 2.0  | [297]                     | True  | [1, 1, 1, 1] | [58]       | 330   | False   | (950, 950) | (682, 682)
+1024 | 2.0  | [329]                     | True  | [1, 1, 1, 1] | [58]       | 330   | False   | (1014, 1014) | (746, 746)
+1100 | 2.0  | [367]                     | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1090, 1090) | (822, 822)
+1101 | 2.0  | [367.5]                   | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1091, 1091) | (823, 823)
+1200 | 2.0  | [417]                     | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1190, 1190) | (922, 922)
+1240 | 2.0  | [437]                     | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1230, 1230) | (962, 962)
+1241 | 4.0  | [210.75]                  | True  | [1, 1, 1, 1] | [58]       | 185   | False   | (1231, 1231) | (963, 963)
+1280 | 4.0  | [220.5]                   | True  | [1, 1, 1, 1] | [58]       | 185   | False   | (1270, 1270) | (1002, 1002)
+1440 | 4.0  | [260.5]                   | True  | [1, 1, 1, 1] | [58]       | 167   | False   | (1430, 1430) | (1162, 1162)
+===== COMPANY .industri-shell =====
+w    | cols | widths                    | equal | labelLines | valOffsets | rowH  | hscroll | doc      | main
+390  | 2.0  | [153]                     | True  | [2, 2, 1, 1] | [52, 63]   | 344   | False   | (380, 380) | (354, 354)
+480  | 2.0  | [198]                     | True  | [1, 1, 1, 1] | [52]       | 300   | False   | (470, 470) | (444, 444)
+768  | 2.0  | [342]                     | True  | [1, 1, 1, 1] | [58]       | 330   | False   | (758, 758) | (732, 732)
+959  | 2.0  | [437.5]                   | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (949, 949) | (923, 923)
+960  | 2.0  | [297]                     | True  | [1, 1, 1, 1] | [58]       | 330   | False   | (950, 950) | (682, 682)
+1024 | 2.0  | [329]                     | True  | [1, 1, 1, 1] | [58]       | 330   | False   | (1014, 1014) | (746, 746)
+1100 | 2.0  | [367]                     | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1090, 1090) | (822, 822)
+1101 | 2.0  | [367.5]                   | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1091, 1091) | (823, 823)
+1200 | 2.0  | [417]                     | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1190, 1190) | (922, 922)
+1240 | 2.0  | [437]                     | True  | [1, 1, 1, 1] | [58]       | 310   | False   | (1230, 1230) | (962, 962)
+1241 | 4.0  | [210.75]                  | True  | [1, 1, 1, 1] | [58]       | 185   | False   | (1231, 1231) | (963, 963)
+1280 | 4.0  | [220.5]                   | True  | [1, 1, 1, 1] | [58]       | 185   | False   | (1270, 1270) | (1002, 1002)
+1440 | 4.0  | [260.5]                   | True  | [1, 1, 1, 1] | [58]       | 167   | False   | (1430, 1430) | (1162, 1162)
+-- touch targets @480: topbar 8 controls, violations 0; sidebar 19 rows, violations 0
+     OK  .topbar-menu                 44.00 x 44.00  Buka menu
+     OK  .hdr-cari                    44.00 x 44.00  Cari
+     OK  .hdr-oku                     44.00 x 44.00  Aksesibiliti
+     OK  .hdr-peta                    44.00 x 44.00  Peta aliran
+     OK  .hdr-soalan                  44.00 x 44.00  Soalan
+     OK  .btn-ghost.notif-btn         44.00 x 44.00  Notifikasi
+     OK  .btn-primary                 44.00 x 44.00  Buat Permohonan
+     OK  .prof-akaun                  44.00 x 44.00  Akaun
+     sidebar min/max h: 44 44
+-- touch targets @390: topbar 8 controls, violations 0; sidebar 0 rows, violations 0
+     OK  .topbar-menu                 44.00 x 44.00  Buka menu
+     OK  .hdr-cari                    44.00 x 44.00  Cari
+     OK  .hdr-oku                     44.00 x 44.00  Aksesibiliti
+     OK  .hdr-peta                    44.00 x 44.00  Peta aliran
+     OK  .hdr-soalan                  44.00 x 44.00  Soalan
+     OK  .btn-ghost.notif-btn         44.00 x 44.00  Notifikasi
+     OK  .btn-primary                 44.00 x 44.00  Buat Permohonan
+     OK  .prof-akaun                  44.00 x 44.00  Akaun

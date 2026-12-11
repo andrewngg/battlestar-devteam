@@ -1,0 +1,1 @@
+Bingkai tugas: header, stepper, rail, bar, confirmation and tabs draw as designed; every item is a link or a button, a locked one stays readable, one chip, one main button.

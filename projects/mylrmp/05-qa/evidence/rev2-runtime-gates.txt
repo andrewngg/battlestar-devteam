@@ -1,0 +1,71 @@
+# QA Rev 2 - environment gates C1 / C2 / C5 (what this node cannot run)
+# node workforce-win11 - 2026-12-08 - static only; no server started, no browser
+
+## Toolchain probe (this node)
+
+php:        NOT FOUND
+composer:   NOT FOUND
+vendor/:    absent
+node:       v26.12.1
+node_modules/: absent
+-> php -l, php artisan view:cache, php artisan test, npm run build and vue-tsc are not runnable
+   here. They are environment gates, not waivers: every AC they touch is graded CONDITION, never
+   PASS-on-assumption.
+
+## C1 - PHP gate (host with PHP 8.3+ and composer)
+
+    composer install --no-interaction --prefer-dist
+    php -l config/mylrmp-modules.php
+    php artisan view:cache                 # compiles the 5 restored Blade views
+    php artisan test                       # full suite; at minimum the industrial/pegawai features
+
+Expected: 0 syntax errors, Blade compile OK, suite green. Gates TC-001 AC7, TC-002 AC6,
+TC-003 AC7 and turns section 2's byte-equality argument into a compile proof.
+
+## C2 - Node build/type gate (host with node 20/22 and the lockfile)
+
+    npm ci
+    npm run build                          # vite: compiles all 7 changed files
+    npx vue-tsc --noEmit                   # if wired in package.json; otherwise the build is the gate
+
+Expected: exit 0; no SFC/type error in the changed .vue files.
+
+## C5 - Browser / rendered gate (host with the app served + fixtures)
+
+Portals and widths: /industri, /industri/pilih-syarikat, /pegawai at 1440, 960, 768, 480 and 390 px.
+Run the amendment section 6 console snippet verbatim at 480 and 390 on both dashboards:
+
+    const sel = '.topbar-menu, .topbar-cari, .hdr-cari, .hdr-oku, .hdr-peta, .hdr-soalan, ' +
+                '.status-talian, .notif-btn, .topbar-right > .btn-primary, ' +
+                '.topbar-right > .btn-ghost, .topbar-logo, .prof-akaun, ' +
+                '.brand-anchor, .nav-a, .nav-parent, .nav-child, .sidebar-togol';
+    [...document.querySelectorAll(sel)].map(el => ({ el, r: el.getBoundingClientRect() }))
+      .filter(({ r }) => r.width < 44 || r.height < 44);
+
+Pass: [] (0 elements under 44x44) on both portals at both widths, and
+      document.documentElement.scrollWidth <= window.innerWidth.
+
+Also on the same runs:
+- TC-001 AC2 / TC-003 AC3: the active nav item matches the current route, per route.
+- TC-001 AC3 / AC4: the four KPI values equal their props; onboarding card, action list,
+  CiriBaharu/Soalan slots and the recent table still render.
+- TC-001 AC5: KPI row is 2 columns at 480, no overflow; drawer open/close.
+- TC-002 AC3 / AC5: click a company row -> all row buttons disabled, spinner only on the
+  clicked row, POST /industri/pilih-syarikat, redirect + flash on return; no horizontal
+  overflow at 390/480.
+- M3: measure .sidebar-kaki .sidebar-togol at 480 in the industri portal; expectation is
+  44 px used height (down from 48). Confirm with Design whether the 48 px footer row was
+  intended; if yes, the one-line remedy is
+  .industri-shell .sidebar-kaki .sidebar-togol { min-height: 48px !important; }.
+
+Evidence to capture per AC: PNG screenshot per width under 05-qa/evidence/ plus the console
+text, so each pass carries a reproducible step and a path.
+
+## What is already proven statically (not repeated at C5)
+
+- Scope: 7 paths, 3-file round, 0 backend/Blade paths, 0 untracked (rev2-d2-patches.txt).
+- AC6 enumeration: 11/11 industri topbar, 12/12 officer topbar, 5/5 both sidebars, both
+  min-* pinned 44px !important inside max-width:480 (rev2-ac6-audit.txt).
+- Restored Blade views: 5 blobs byte-identical to origin/irfan_dev; pilih-syarikat.blade.php
+  absent on both sides.
+- Provenance: both patches == live diff (sha256 3c2c1096...), reverse-apply exit 0.

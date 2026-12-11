@@ -1,0 +1,9 @@
+{
+  "ts": "2026-12-08T13:15:34+08:00",
+  "group": "battlestar-devteam",
+  "from": "[Dev]",
+  "lines": [
+    "[Dev] implemented TC-001..003 GUI revamp - ready for CR.",
+    "[Dev] 7-file Vue/config patch ready; PR blocked: target is not a git repo - [Git] to ship."
+  ]
+}

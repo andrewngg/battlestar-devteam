@@ -1,0 +1,58 @@
+2026-12-08T13:05:16.4069825+08:00 [11-git] [Git] shipped TC-001-003/gui-revamp - TC-001-003/gui-revamp pushed to developer-unijaya/mylrmp2; PR https://github.com/developer-unijaya/mylrmp2/pull/796
+2026-12-08T13:06:56.4038643+08:00 [11-git] [Git] shipped TC-001-003/gui-revamp - TC-001-003/gui-revamp pushed to developer-unijaya/mylrmp2; PR https://github.com/developer-unijaya/mylrmp2/pull/796
+2026-12-08T13:30:08.5004552+08:00 [11-git] [Git] shipped TC-001-003/gui-revamp - TC-001-003/gui-revamp pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T13:30:25.1608167+08:00 [11-git] [Git] PR #796 / TC-004: committed 4fd2bec8 and pushed TC-001-003/gui-revamp to origin - 7 paths vs irfan_dev, 0 Blade, SHA-256 parity.
+[Git] PR #796 OPEN draft @ 4fd2bec8 (base irfan_dev, 2 commits); CR approved fix-round content, QA sign-off withheld pending php/npm + 480px gates.
+[Git] Ship log: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log; no force-push, no merge - PR stays draft.
+2026-12-08T13:30:25.1608167+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T13:30:33.4719622+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T13:30:33.4719622+08:00 ["[Git]"] "[Git]" task done - [Git] Committed 4fd2bec8 (7 approved paths, 0 Blade, SHA-256 parity) and pushed TC-001-003/gui-revamp to origin; PR #796 draft @ 4fd2bec8 - shipped, hub 404 que...
+2026-12-08T13:30:33.5204097+08:00 [11-git] "[Git]" task done - [Git] Committed 4fd2bec8 (7 approved paths, 0 Blade, SHA-256 parity) and pushed TC-001-003/gui-revamp to origin; PR #796 draft @ 4fd2bec8 - shipped, hub 404 que...
+2026-12-08T14:18:38.5738138+08:00 [11-git] [Git] shipped TC-001-003/gui-revamp - TC-001-003/gui-revamp pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T14:19:14.6434746+08:00 [11-git] [Git] PR #796: committed 3a40ec1a on TC-001-003/gui-revamp and pushed to origin - 7 approved paths, 0 resources/views.
+[Git] PR #796 updated (draft, base irfan_dev): CR r4 APPROVE, QA Rev2 CONDITIONAL PASS (17 PASS / 7 CONDITION / 0 OPEN) - no force-push, no amend, no merge.
+[Git] Log: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log - hub_push queued (404).
+2026-12-08T14:19:14.6434746+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T14:19:28.2429019+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T14:19:28.2429019+08:00 ["[Git]"] "[Git]" task done - "[Git]" Committed 3a40ec1a and pushed TC-001-003/gui-revamp to origin with 7 approved paths and 0 view changes; PR #796 draft updated - shipped, hub queued.
+2026-12-08T14:19:28.2651617+08:00 [11-git] "[Git]" task done - "[Git]" Committed 3a40ec1a and pushed TC-001-003/gui-revamp to origin with 7 approved paths and 0 view changes; PR #796 draft updated - shipped, hub queued.
+2026-12-08T15:00:10.6273797+08:00 [11-git] [Git] committed 0536d9c and shipped TC-006/final-report-translations - project_close rule + 3-language final report; PR #2 draft open, no force-push.
+2026-12-08T15:00:10.6273797+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T15:01:04.7827238+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T15:01:04.7827238+08:00 ["[Git]"] "[Git]" task done - [Git] committed TC-006 closure artefacts on `TC-006/final-report-translations` and shipped draft PR #2 to the fork ΓÇö shipped, no force-push, hub message queue...
+2026-12-08T15:01:04.8561658+08:00 [11-git] "[Git]" task done - [Git] committed TC-006 closure artefacts on `TC-006/final-report-translations` and shipped draft PR #2 to the fork ΓÇö shipped, no force-push, hub message queue...
+2026-12-08T15:36:21.5850484+08:00 [11-git] [Git] committed 93534a3 handover monitoring - Leader handover_monitoring, Monitor leader_link, team-rules, 11-monitor baseline/inbound/alerts/state, logs; shipped with Leader 5169679 to PR #2 draft - validate PASSED 203, no force-push.
+2026-12-08T15:36:21.5850484+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T15:37:09.1567678+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T15:37:09.1567678+08:00 ["[Git]"] "[Git]" task done - [Git] committed 93534a3 + 49caae5 + 21a3f98 on TC-006/final-report-translations, pushed to fork and updated draft PR #2 (validate PASSED, no force-push) - shipp...
+2026-12-08T15:37:09.1934131+08:00 [11-git] "[Git]" task done - [Git] committed 93534a3 + 49caae5 + 21a3f98 on TC-006/final-report-translations, pushed to fork and updated draft PR #2 (validate PASSED, no force-push) - shipp...
+2026-12-08T15:45:37.6944893+08:00 [11-git] [Git] shipped TC-001-003/gui-revamp - TC-001-003/gui-revamp pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T15:46:32.1513737+08:00 [11-git] [Git] D8/V1: fast-forwarded irfan_dev to 88b150a4 - task branch and tracking branch are now the same commit; V1 = 88b150a4 for the D8 ledger.
+[Git] PR #796: GitHub auto-marked MERGED (mergeCommit = head 88b150a4) as a side effect of the ff push - no merge command, no force-push, linear history; superseded comment posted.
+[Git] Ship log: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log - 350 public/build files in the commit; main untouched.
+2026-12-08T15:46:32.1513737+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T15:46:41.5386985+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T15:46:41.5386985+08:00 ["[Git]"] "[Git]" task done - [Git] Committed 88b150a4 (public/build rebuild, 350 files), fast-forwarded irfan_dev 64c153fa..88b150a4, verified both heads equal, commented PR #796 which GitH...
+2026-12-08T15:46:41.5636552+08:00 [11-git] "[Git]" task done - [Git] Committed 88b150a4 (public/build rebuild, 350 files), fast-forwarded irfan_dev 64c153fa..88b150a4, verified both heads equal, commented PR #796 which GitH...
+2026-12-08T15:51:56.2845657+08:00 [11-git] [Git] D8: committed fbcc8a2 (team-rules Version tracking, D8 brief, watch-spec rev 2, 11-monitor, logs) and pushed TC-006/final-report-translations to the fork.
+[Git] PR #2: draft OPEN, head fbcc8a2 - validate PASSED 203, gh-doctor PASSED 12/13, no force-push.
+2026-12-08T15:51:56.2845657+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T15:52:40.2707664+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T15:52:40.2707664+08:00 ["[Git]"] "[Git]" task done - [Git] σ£¿ TC-006/final-report-translations Σ╕èµÅÉΣ║ñΣ║å D8 τëêµ£¼Φ╖ƒΦ╕¬Σ║ºτë⌐∩╝îΘ¬îΦ»üΘÇÜΦ┐ç∩╝îµÄ¿ΘÇüσê░ fork∩╝îσ╣╢µ¢┤µû░Σ║å draft PR #2 ΓÇö σ╖▓Σ║ñΣ╗ÿ∩╝îµùáσ╝║σ...
+2026-12-08T15:52:40.2962078+08:00 [11-git] "[Git]" task done - [Git] σ£¿ TC-006/final-report-translations Σ╕èµÅÉΣ║ñΣ║å D8 τëêµ£¼Φ╖ƒΦ╕¬Σ║ºτë⌐∩╝îΘ¬îΦ»üΘÇÜΦ┐ç∩╝îµÄ¿ΘÇüσê░ fork∩╝îσ╣╢µ¢┤µû░Σ║å draft PR #2 ΓÇö σ╖▓Σ║ñΣ╗ÿ∩╝îµùáσ╝║σ...
+2026-12-08T16:19:16.4012801+08:00 [11-git] [Git] shipped fix/tc001-kpi-960 - fix/tc001-kpi-960 pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T16:19:53.1056399+08:00 [11-git] [Git] fix/tc001-kpi-960: committed 5fb318e5 (2-up KPI 960-1240 + .rvp-* above the Skrin anchors) - BingkaiTugasTest 4 passed 1 skipped, D3 re-measure 4 cols at 1241 / 2 at 1240-960-480-390, no h-scroll.
+[Git] refs: task branch pushed and irfan_dev fast-forwarded 88b150a4..5fb318e5 (no force) - gh api confirms both heads equal; PR #796 stays MERGED, head move noted.
+[Git] Ship log: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log - hub push 404, message queued.
+2026-12-08T16:19:53.1056399+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T16:20:09.5860599+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T16:20:09.5860599+08:00 ["[Git]"] "[Git]" task done - [Git] committed 5fb318e5 (2-up KPI 960ΓÇô1240 + .rvp-* above Skrin anchors) on fix/tc001-kpi-960, fast-forwarded irfan_dev 88b150a4..5fb318e5 with both refs ver...
+2026-12-08T16:20:09.6504949+08:00 [11-git] "[Git]" task done - [Git] committed 5fb318e5 (2-up KPI 960ΓÇô1240 + .rvp-* above Skrin anchors) on fix/tc001-kpi-960, fast-forwarded irfan_dev 88b150a4..5fb318e5 with both refs ver...
+2026-12-08T16:55:11.2356995+08:00 [11-git] [Git] commit 34af140: QA 3-run signoff rule + run-1 evidence - pushed to fork, PR #2 updated (draft OPEN).
+2026-12-08T16:55:11.2356995+08:00 [11-git] artifact: projects/mylrmp/07-git/2026-12-08-branch-merge-tag.log
+2026-12-08T17:00:36.3310496+08:00 ["[Git]"] launched backend=opencode exit=0
+2026-12-08T17:00:36.3310496+08:00 ["[Git]"] "[Git]" task done - [Git] committed 34af140 (3-run QA sign-off rule + run-1 evidence, build 88b150a4 FAIL / fixes 5fb318e5), excluded hub.yaml + launch-role + .launch, pushed fork ...
+2026-12-08T17:00:36.4020982+08:00 [11-git] "[Git]" task done - [Git] committed 34af140 (3-run QA sign-off rule + run-1 evidence, build 88b150a4 FAIL / fixes 5fb318e5), excluded hub.yaml + launch-role + .launch, pushed fork ...
+2026-12-08T17:08:40.1277435+08:00 [11-git] [Git] shipped fix/tc001-kpi-960 - fix/tc001-kpi-960 pushed to developer-unijaya/mylrmp2; no PR
+2026-12-08T17:09:03+08:00 [Git] TASK out-of-scope defect fix (TC-001 spec forms) - preflight gh-doctor PASSED 13; commit 763795fa on fix/tc001-kpi-960 (4 PHP files, qa-evidence excluded)
+2026-12-08T17:09:03+08:00 [Git] ff push origin/irfan_dev 5fb318e5..763795fa, no force; gh api: irfan_dev = fix/tc001-kpi-960 = 763795fa; compare ahead=1 behind=0

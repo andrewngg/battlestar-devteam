@@ -1,0 +1,69 @@
+# QA run-1a - gate 1: change-set verify of BUILD 88b150a4 (pinned; not the live HEAD)
+# observed 2026-12-08 16:08-16:31 +08; base 64c153fa; build 88b150a44ebad33f6bb5f900c1d824204a0be0b7
+# live HEAD moved to 5fb318e5 at 16:19 (post-run, see report section 12)
+
+## name-status 64c153fa..88b150a4, source paths only
+M	config/mylrmp-modules.php
+M	resources/css/app.css
+M	resources/js/Layouts/IndustriLayout.vue
+M	resources/js/Layouts/OfficerLayout.vue
+M	resources/js/Pages/Industri/Dashboard.vue
+M	resources/js/Pages/Industri/PilihSyarikat.vue
+M	resources/js/Pages/Officer/Dashboard.vue
+
+## totals
+all paths:          357
+source paths:       7
+public/build:       350
+source A:           0
+source D:           0
+build A:            349
+app|routes|database|views: 0
+
+## Blade blobs equal to baseline (B1 closed)
+SAME resources/views/layouts/industri.blade.php
+SAME resources/views/components/layouts/industri.blade.php
+SAME resources/views/industri/dashboard.blade.php
+SAME resources/views/officer/dashboard.blade.php
+SAME resources/views/components/layouts/officer.blade.php
+orphan pilih-syarikat.blade.php in build tree: 0
+
+## per-commit source files
+-- d553b56c feat(ui): company and officer dashboard revamp (TC-001..TC-003)
+   config/mylrmp-modules.php
+   resources/css/app.css
+   resources/js/Layouts/IndustriLayout.vue
+   resources/js/Layouts/OfficerLayout.vue
+   resources/js/Pages/Industri/Dashboard.vue
+   resources/js/Pages/Industri/PilihSyarikat.vue
+   resources/js/Pages/Officer/Dashboard.vue
+   resources/views/components/layouts/industri.blade.php
+   resources/views/components/layouts/officer.blade.php
+   resources/views/industri/dashboard.blade.php
+   resources/views/industri/pilih-syarikat.blade.php
+   resources/views/layouts/industri.blade.php
+   resources/views/officer/dashboard.blade.php
+-- 4fd2bec8 fix(ui): TC-004 — Blade paths out of scope, .rvp-* namespace fixes, KPI/tile polish
+   resources/css/app.css
+   resources/js/Layouts/IndustriLayout.vue
+   resources/js/Layouts/OfficerLayout.vue
+   resources/js/Pages/Industri/PilihSyarikat.vue
+   resources/js/Pages/Officer/Dashboard.vue
+   resources/views/components/layouts/industri.blade.php
+   resources/views/components/layouts/officer.blade.php
+   resources/views/industri/dashboard.blade.php
+   resources/views/industri/pilih-syarikat.blade.php
+   resources/views/layouts/industri.blade.php
+   resources/views/officer/dashboard.blade.php
+-- 3a40ec1a fix(ui): complete Q3 44px tap-target floor - topbar and sidebar, <=480px
+   resources/css/app.css
+   resources/js/Layouts/IndustriLayout.vue
+   resources/js/Layouts/OfficerLayout.vue
+-- a93306ba fix(ui): KPI row reserves one 3px top edge, chip sits under the value
+   resources/js/Layouts/IndustriLayout.vue
+   resources/js/Pages/Industri/Dashboard.vue
+-- 88b150a4 chore(build): rebuild public/build for a93306ba
+
+## working tree AT OBSERVATION TIME (16:31) was: M resources/js/Layouts/IndustriLayout.vue (R6 hunk, uncommitted)
+## working tree NOW (16:35):
+?? qa-evidence/

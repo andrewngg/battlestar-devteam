@@ -67,6 +67,45 @@ Directory ownership:
 - QA hand-off to DevOps requires: pass/fail per acceptance criterion.
 - Any source file sent to a translator must already be final and in English.
 
+## Git and GitHub
+
+- GitHub is reached through the `gh` CLI on this node. Settings live in
+  `config/github.yaml`; the token stays in the OS keyring. Never copy it into the
+  repo, a project directory, a log line, a PR body or a chat message.
+- Only [Git] and [DevOps] touch remotes. Other roles commit locally at most and
+  announce it; [Git] ships on their behalf.
+- Preflight once per run: `pwsh ./scripts/gh-doctor.ps1` must print PASSED before
+  any remote operation.
+- Ship with `pwsh ./scripts/gh-ship.ps1 -Branch {task-id}/{short-slug} -Title "..."`
+  - one step does push, draft PR and remote verification. Do not hand-roll
+  `git push` / `gh pr create` when the script applies.
+- Branch naming: `{task-id}/{short-slug}`, e.g. `T-014/offline-cache`.
+- `main` is protected: no direct push, no force-push, no self-merge. The default
+  model is fork-and-PR - task branches go to the fork, PRs target the upstream
+  base branch, and a human merges.
+- **Project code lives in the project's own repository**, not here. The target is
+  `config/github.yaml` (`<slug>_repo`, `<slug>_base_branch`, `<slug>_workdir`).
+  A patch file or changeset dropped into `projects/{slug}/` is **not** a
+  delivery: the change is committed on a task branch in the project clone,
+  pushed, and opened as a PR against the project's base branch.
+- This repo receives only the project's artefacts (brief, spec, design, review,
+  QA evidence, devops records, git ship log).
+- The PR body is the hand-off: test evidence, CR verdict and QA matrix live
+  there. No evidence, no approval.
+
+## Version tracking
+
+- Some owners track versions on a long-lived branch of the delivery repo (for mylrmp2:
+  `irfan_dev`). When the owner names such a branch, every verified round is committed on the
+  task branch, then fast-forwarded into the tracking branch and pushed, so the branch history
+  is the version record. No force-push, no history rewrite; if the tracking branch has
+  diverged, stop and escalate.
+- The draft PR stays the review surface while it still shows a diff; once the tracking branch
+  reaches the same commit the PR compares nothing — record it as superseded in the ship log
+  and tell the owner before closing it.
+- The Monitor watches the tracking branch head as well as the PR, so a new version is a
+  reportable event.
+
 ## Escalation
 
 - Blocked more than 2 hours -> post in the group and emit a CLI alert ->
@@ -77,8 +116,41 @@ Directory ownership:
 - Disagreement between CR and Dev -> the Leader decides; the decision and
   rationale are recorded in `04-cr/`.
 
+## Project closure
+
+- The Leader closes a project only after the last task card is done, reviewed and shipped.
+- On closure the Leader writes the final report in English and commissions **all three
+  translators** with that report as the single source:
+  [Trans-MS] -> `08-trans-ms/final-report.ms.md`,
+  [Trans-EN] -> `09-trans-en/final-report.en.md`,
+  [Trans-ZH] -> `10-trans-zh/final-report.zh.md`.
+- Each version keeps the same structure, tables and headings; every number, date and link is
+  identical in all three. Translators add no facts and never edit the source.
+- The Leader verifies the three files exist, are complete and consistent, then posts the
+  project-closed status naming all three paths. No closure status before that check.
+
+## Monitoring and follow-up
+
+- At closure the Leader maps the follow-up surfaces that actually exist for the project, not a
+  fixed list: delivery PR state, draft/ready, reviews, review comments and conversation; issue
+  tickets; CI checks and merge-blocked reasons; branch protection; the deployed or preview URL
+  and the routes in scope; the owner's channels (work email, team messenger) when named; the
+  owner's own tracker. The Leader then asks the owner in writing whether they want [Monitor]
+  follow-up, with the surfaces and a cadence (and quiet hours). The answer - yes or no - is
+  recorded in 00-brief/.
+- When yes, the Leader commissions [Monitor] with a watch spec (surfaces, cadence, quiet hours,
+  escalation trigger). [Monitor] watches only those surfaces and adds none on its own.
+- [Monitor] reports to [Leader], never to the user or a third party: every incoming message or
+  event (PR comment, review, issue, CI failure, site alarm, messenger message) is reported in
+  the same turn, before any reply, closure or fix. The Leader decides the action and opens a
+  task card when the message needs work.
+- Raw inbound is kept in `11-monitor/{date}-inbound.md`; alerts in `11-monitor/{date}-alerts.md`.
+
 ## Definition of Done
 
 A task is done only when: acceptance criteria met, tests green, review approved,
-QA signed off, artefacts committed to the project directory, and the final status
-posted to the group.
+**QA passed three consecutive clean runs** (each run re-executes every gate; zero OPEN,
+zero CONDITION; any fail or flake resets the count), artefacts committed to the project
+directory, and the final status posted to the group with the three language versions of the
+final report (MS, EN, ZH) on disk, together with the owner's monitoring decision (a
+commissioned [Monitor] watch spec or a recorded waiver).

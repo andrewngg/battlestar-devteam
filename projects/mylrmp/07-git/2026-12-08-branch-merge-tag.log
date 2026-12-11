@@ -1,0 +1,106 @@
+2026-12-08T13:05:16.3695286+08:00 [Git] ship branch=TC-001-003/gui-revamp sha=d553b56cb09ff2e07b6a1a750611091f24978ae1 remote=origin repo=developer-unijaya/mylrmp2 pr=https://github.com/developer-unijaya/mylrmp2/pull/796
+2026-12-08T13:05:16.3695286+08:00 [Git] commits ahead of origin/irfan_dev = 1
+2026-12-08T13:06:56.3217961+08:00 [Git] ship branch=TC-001-003/gui-revamp sha=d553b56cb09ff2e07b6a1a750611091f24978ae1 remote=origin repo=developer-unijaya/mylrmp2 pr=https://github.com/developer-unijaya/mylrmp2/pull/796
+2026-12-08T13:06:56.3217961+08:00 [Git] commits ahead of origin/irfan_dev = 1
+2026-12-08T13:30:08.4548521+08:00 [Git] ship branch=TC-001-003/gui-revamp sha=4fd2bec824a4543db11267b446ed335eebe20e4f remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T13:30:08.4548521+08:00 [Git] commits ahead of origin/irfan_dev = 2
+2026-12-08T13:30:22.3753158+08:00 [Git] TC-004 fix round ship - preflight gh-doctor -Project mylrmp: PASSED 13/13
+2026-12-08T13:30:22.3753158+08:00 [Git] pre-commit verify: git diff origin/irfan_dev --name-status = exactly 7 approved paths; 0 under resources/views
+2026-12-08T13:30:22.3753158+08:00 [Git] Blade restores blob-identical to origin/irfan_dev (5/5); orphan pilih-syarikat.blade.php absent from index and disk
+2026-12-08T13:30:22.3753158+08:00 [Git] SHA-256 parity vs 03-dev/changeset.md: d2bdf0cf 1b464866 24b36f10 0c7af54d 77f8d6b0 62ad6ee2 fdfb24a5 - all match
+2026-12-08T13:30:22.3753158+08:00 [Git] commit 4fd2bec824a4543db11267b446ed335eebe20e4f on TC-001-003/gui-revamp: fix(ui): TC-004 - Blade paths out of scope, .rvp-* namespace fixes, KPI/tile polish
+2026-12-08T13:30:22.3753158+08:00 [Git] post-commit: git diff --name-status origin/irfan_dev...HEAD = 7 paths; git status clean; 2 commits ahead of origin/irfan_dev=64c153fa
+2026-12-08T13:30:22.3753158+08:00 [Git] push: GIT_TERMINAL_PROMPT=0, direct model via scripts/gh-ship.ps1 -NoPR -> origin TC-001-003/gui-revamp - success
+2026-12-08T13:30:22.3753158+08:00 [Git] remote ref verified: origin/TC-001-003/gui-revamp = 4fd2bec824a4543db11267b446ed335eebe20e4f
+2026-12-08T13:30:22.3753158+08:00 [Git] PR #796: OPEN draft base=irfan_dev head=TC-001-003/gui-revamp @ 4fd2bec8; 2 commits, 7 changed files; 0 resources/views
+2026-12-08T13:30:22.3753158+08:00 [Git] CR 04-cr/pr-7-review-r2.md APPROVE (fix-round content); QA 05-qa/TC-001-004-report.md CONDITIONAL PASS, sign-off withheld (php/npm + 480px gates)
+2026-12-08T13:30:22.3753158+08:00 [Git] no force-push, no amend/rebase, no merge; PR remains draft
+2026-12-08T14:18:38.5437566+08:00 [Git] ship branch=TC-001-003/gui-revamp sha=3a40ec1ab4a87cc6914f39b44758f743ade0558e remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T14:18:38.5437566+08:00 [Git] commits ahead of origin/irfan_dev = 3
+2026-12-08T14:19:11.9800429+08:00 [Git] TASK TC-001-003 Q3 amendment ship - preflight gh-doctor -Project mylrmp: PASSED 13/13
+2026-12-08T14:19:11.9800429+08:00 [Git] pre-commit verify: git diff origin/irfan_dev --name-status = exactly 7 approved paths; 0 under resources/views
+2026-12-08T14:19:11.9800429+08:00 [Git] uncommitted round = 3 files (app.css, IndustriLayout.vue, OfficerLayout.vue), 32 insertions(+), 7 deletions(-)
+2026-12-08T14:19:11.9800429+08:00 [Git] commit 3a40ec1ab4a87cc6914f39b44758f743ade0558e: fix(ui): complete Q3 44px tap-target floor - topbar and sidebar, <=480px
+2026-12-08T14:19:11.9800429+08:00 [Git] body refs: 02-design/TC-001-003-amendment-q3.md; 04-cr/pr-7-review-r4.md (APPROVE); 05-qa/TC-001-004-report.md (CONDITIONAL PASS, 0 open)
+2026-12-08T14:19:11.9800429+08:00 [Git] post-commit: git status clean; diff vs origin/irfan_dev still 7 paths, 0 resources/views
+2026-12-08T14:19:11.9800429+08:00 [Git] push: GIT_TERMINAL_PROMPT=0, direct model via scripts/gh-ship.ps1 -NoPR -> origin TC-001-003/gui-revamp - success
+2026-12-08T14:19:11.9800429+08:00 [Git] remote ref verified: origin/TC-001-003/gui-revamp = 3a40ec1ab4a87cc6914f39b44758f743ade0558e
+2026-12-08T14:19:11.9800429+08:00 [Git] PR #796: OPEN draft base=irfan_dev head=TC-001-003/gui-revamp @ 3a40ec1a; body updated with scope, CR and QA matrix; 3 commits, 7 changed files; 0 resources/views
+2026-12-08T14:19:11.9800429+08:00 [Git] no force-push, no amend/rebase, no merge; PR remains draft
+2026-12-08T15:00:10+08:00 [Git] TC-006 closure artefacts - preflight pwsh ./scripts/gh-doctor.ps1: PASSED 13 checks (model=direct pr=draft-auto base=developer-unijaya/mylrmp2:irfan_dev)
+2026-12-08T15:00:10+08:00 [Git] validate.ps1 -Quiet: PASSED 203 checks (before commit)
+2026-12-08T15:00:10+08:00 [Git] commit 0536d9c on TC-006/final-report-translations: feat(team): project_close rule + mylrmp 3-language final report (TC-006) - 110 files, +4536/-5
+2026-12-08T15:00:10+08:00 [Git] scope: config/agents/01-leader.yaml, config/team-rules.md, projects/mylrmp/ (00-brief, 01-spec, 02-design, 03-dev, 04-cr, 05-qa, 07-git, 08-trans-ms, 09-trans-en, 10-trans-zh, log)
+2026-12-08T15:00:10+08:00 [Git] excluded: config/hub.yaml (node-local identity, predates TC-006), scripts/launch-role.ps1 (out of scope)
+2026-12-08T15:00:10+08:00 [Git] ship branch=TC-006/final-report-translations sha=0536d9c remote=fork repo=andrewunijaya-ship-it/battlestar-devteam pr=https://github.com/andrewngg/battlestar-devteam/pull/2
+2026-12-08T15:00:10+08:00 [Git] commits ahead of origin/main = 20
+2026-12-08T15:00:10+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations; verified draft=true state=OPEN
+2026-12-08T15:00:10+08:00 [Git] no force-push, no merge; PR remains draft for human merge
+2026-12-08T15:36:18.9194526+08:00 [Git] TASK handover-monitoring artefacts - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks
+2026-12-08T15:36:18.9194526+08:00 [Git] validate.ps1 -Quiet: PASSED 203 checks (before commit)
+2026-12-08T15:36:18.9194526+08:00 [Git] commit 93534a3 on TC-006/final-report-translations: feat(team): handover monitoring - Leader asks owner, Monitor reports to Leader; mylrmp PR #796 watch - 11 files, +328/-2
+2026-12-08T15:36:18.9194526+08:00 [Git] scope: config/agents/01-leader.yaml (handover_monitoring), config/agents/12-monitor.yaml (leader_link), config/team-rules.md (Monitoring and follow-up + DoD), projects/mylrmp/11-monitor/ (baseline, inbound, alerts, watch-state), 01-leader/12-monitor/11-git CLI logs, 2026-12-08 group log
+2026-12-08T15:36:18.9194526+08:00 [Git] Leader commit 5169679 (00-brief/D7-handover-monitoring.md, 00-brief/watch-spec-mylrmp.md) was already on the branch and is shipped by this push
+2026-12-08T15:36:18.9194526+08:00 [Git] commit 49caae5 on behalf of [Dev]: docs(dev): record PR #796 fix round 3 evidence (F1/F2/F3) - 3 files, +128
+2026-12-08T15:36:18.9194526+08:00 [Git] excluded: config/hub.yaml (node-local identity), scripts/launch-role.ps1 (out of scope)
+2026-12-08T15:36:18.9194526+08:00 [Git] ship branch=TC-006/final-report-translations sha=49caae5 remote=fork repo=andrewunijaya-ship-it/battlestar-devteam pr=https://github.com/andrewngg/battlestar-devteam/pull/2
+2026-12-08T15:36:18.9194526+08:00 [Git] commits ahead of origin/main = 24
+2026-12-08T15:36:18.9194526+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations; verified draft=true state=OPEN; body updated with monitoring scope and evidence
+2026-12-08T15:36:18.9194526+08:00 [Git] no force-push, no merge; PR remains draft for human merge
+2026-12-08T15:45:37.6715583+08:00 [Git] ship branch=TC-001-003/gui-revamp sha=88b150a44ebad33f6bb5f900c1d824204a0be0b7 remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T15:45:37.6715583+08:00 [Git] commits ahead of origin/irfan_dev = 5
+2026-12-08T15:46:27.6900406+08:00 [Git] TASK TC-007 V1 asset commit + fast-forward to irfan_dev - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks
+2026-12-08T15:46:27.6900406+08:00 [Git] pre-commit state: TC-001-003/gui-revamp @ a93306ba; public/build dirty = manifest.json modified (1333+/1329-) + 349 untracked asset files; public/build intentionally tracked (D8 s4)
+2026-12-08T15:46:27.6900406+08:00 [Git] commit 88b150a4 chore(build): rebuild public/build for a93306ba - 350 files, +10638/-1329 (manifest.json + 349 assets/*)
+2026-12-08T15:46:27.6900406+08:00 [Git] push task branch: scripts/gh-ship.ps1 -Branch TC-001-003/gui-revamp -NoPR -Project mylrmp -> origin; remote ref verified = 88b150a4
+2026-12-08T15:46:27.6900406+08:00 [Git] FF precheck: origin/irfan_dev..HEAD = 5, HEAD..origin/irfan_dev = 0, git merge-base --is-ancestor origin/irfan_dev HEAD = true - fast-forward safe
+2026-12-08T15:46:27.6900406+08:00 [Git] push: GIT_TERMINAL_PROMPT=0 git push origin HEAD:irfan_dev -> 64c153fa..88b150a4 (fast-forward, no force)
+2026-12-08T15:46:27.6900406+08:00 [Git] gh api verify: branches/irfan_dev = 88b150a4; branches/TC-001-003/gui-revamp = 88b150a4 (equal)
+2026-12-08T15:46:27.6900406+08:00 [Git] acceptance: git ls-tree -r irfan_dev public/build = 350 files (manifest.json + assets/*); irfan_dev log linear, no merge commit
+2026-12-08T15:46:27.6900406+08:00 [Git] V1 row for D8 section 7 (for [Leader] to record, 00-brief is Leader-owned): V1 = 88b150a4, 2026-12-08, TC-001..TC-003 + TC-004/TC-005 rounds + rebuilt public/build
+2026-12-08T15:46:27.6900406+08:00 [Git] PR #796: GitHub auto-marked MERGED at 2026-12-08T07:45:47Z (events merged+closed) with mergeCommit.oid = 88b150a4 (the head commit) as a side effect of the ff push to its base branch; no merge command was issued, no merge commit exists
+2026-12-08T15:46:27.6900406+08:00 [Git] PR #796 recorded as SUPERSEDED (compares nothing); closed by GitHub, not by the team; a merged PR cannot be reopened; comment posted https://github.com/developer-unijaya/mylrmp2/pull/796#issuecomment-7509981582
+2026-12-08T15:46:27.6900406+08:00 [Git] no force-push, no rebase, no merge command, no PR close by [Git], no tag, main untouched
+2026-12-08T15:51:21.1976735+08:00 [Git] ship branch=TC-006/final-report-translations sha=fbcc8a27d9624d2266db0020ade03201c4084def remote=fork repo=andrewunijaya-ship-it/battlestar-devteam pr=https://github.com/andrewngg/battlestar-devteam/pull/2
+2026-12-08T15:51:21.1976735+08:00 [Git] commits ahead of origin/main = 30
+2026-12-08T15:51:21.1976735+08:00 [Git] TASK D8 version-tracking artefacts - preflight pwsh ./scripts/validate.ps1: PASSED 203; pwsh ./scripts/gh-doctor.ps1: PASSED 12; pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13
+2026-12-08T15:51:21.1976735+08:00 [Git] commit fbcc8a2 feat(team): version tracking on irfan_dev (D8) + monitor watches the tracking branch - 31 files: config/team-rules.md (## Version tracking), logs (cli/hub/07-git), hub queue; D8 brief, watch-spec rev 2 and 11-monitor already carried by aeb1602 and 55634f7 on this branch
+2026-12-08T15:51:21.1976735+08:00 [Git] excluded on purpose: config/hub.yaml (node-local identity) and scripts/launch-role.ps1 (out of scope); Dev uncommitted files under projects/mylrmp/03-dev/ left for their own task
+2026-12-08T15:51:21.1976735+08:00 [Git] PR #2: OPEN draft base=main head=andrewunijaya-ship-it:TC-006/final-report-translations @ fbcc8a2; verified draft=true state=OPEN; remote fork ref = fbcc8a2
+2026-12-08T15:51:21.1976735+08:00 [Git] no force-push, no merge, no history rewrite; PR remains draft for human merge
+2026-12-08T16:19:16.3583330+08:00 [Git] ship branch=fix/tc001-kpi-960 sha=5fb318e5ffd6695480ea3561bc69bc5dad846e53 remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T16:19:16.3583330+08:00 [Git] commits ahead of origin/irfan_dev = 1
+2026-12-08T16:19:50+08:00 [Git] TASK QA run-1 fixes ship - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks (model=direct base=developer-unijaya/mylrmp2:irfan_dev)
+2026-12-08T16:19:50+08:00 [Git] verify: php artisan test --filter=BingkaiTugasTest -> 4 passed 1 skipped (49 assertions); the skipped case is the Vue harness, node is not on PATH for shell_exec's 'command -v node' on this node
+2026-12-08T16:19:50+08:00 [Git] verify D3 (qa-evidence/d3-remeasure.json): 1241 -> 4 equal cols 217.25x4; 1240/1200/1101/1100/1024/960 -> 2 equal cols; 480/390 -> 2 equal cols; docW == vw at every width, no horizontal scroll
+2026-12-08T16:19:50+08:00 [Git] build: public/build rebuilt 16:17:39 after app.css 16:17:16 and IndustriLayout.vue 16:03:20; manifest 344 entries / 363 refs / 0 missing; compiled IndustriLayout CSS carries @media (width<=1240px) and (width>=960px) repeat(2,minmax(0,1fr))
+2026-12-08T16:19:50+08:00 [Git] pre-commit state: 2 source files + public/build; app.css = .rvp-* block moved above the first 'Skrin:' anchor (ends-with contract), IndustriLayout.vue = +4 lines 2-up KPI 960-1240px
+2026-12-08T16:19:50+08:00 [Git] commit 5fb318e5 on fix/tc001-kpi-960: fix(ui): 2-up KPI band 960-1240px + .rvp-* banner above screen anchors (QA run-1 F-2/D3) - 303 files, +1655/-1650
+2026-12-08T16:19:50+08:00 [Git] scope: resources/css/app.css, resources/js/Layouts/IndustriLayout.vue, public/build (tracked by design, D8 s4); qa-evidence/ left untracked in the clone (QA dossier, not a delivery path)
+2026-12-08T16:19:50+08:00 [Git] push task branch: scripts/gh-ship.ps1 -Branch fix/tc001-kpi-960 -NoPR -Project mylrmp -> origin; remote ref verified = 5fb318e5
+2026-12-08T16:19:50+08:00 [Git] FF precheck: origin/irfan_dev..HEAD = 1, HEAD..origin/irfan_dev = 0, git merge-base --is-ancestor origin/irfan_dev HEAD = true - fast-forward safe
+2026-12-08T16:19:50+08:00 [Git] push: GIT_TERMINAL_PROMPT=0 git push origin HEAD:irfan_dev -> 88b150a4..5fb318e5 (fast-forward, no force)
+2026-12-08T16:19:50+08:00 [Git] gh api verify: branches/irfan_dev = 5fb318e5; branches/fix/tc001-kpi-960 = 5fb318e5 (equal); commits/irfan_dev message = the committed fix message
+2026-12-08T16:19:50+08:00 [Git] history: 88b150a4..5fb318e5 = 1 commit, 0 merge commits, parent = 88b150a4 - linear, no rebase, no amend
+2026-12-08T16:19:50+08:00 [Git] PR #796: MERGED (mergeCommit 88b150a4), head ref TC-001-003/gui-revamp untouched - no PR change needed; head move of the tracking branch to 5fb318e5 noted, the merged PR now compares nothing new
+2026-12-08T16:19:50+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/pending-20261208-161916.json for the next agent turn
+2026-12-08T16:19:50+08:00 [Git] no force-push, no merge command, no tag, main/master untouched
+2026-12-08T16:55:10+08:00 [Git] TASK QA evidence commit - validate pwsh ./scripts/validate.ps1: PASSED 203 checks
+2026-12-08T16:55:10+08:00 [Git] scope: config/agents/09-qa.yaml (signoff 3 consecutive runs), config/team-rules.md (DoD 3 consecutive clean runs), projects/mylrmp/05-qa (run-1 report + r0/r1 evidence), log entries - 117 files, +20075/-4
+2026-12-08T16:55:10+08:00 [Git] excluded: config/hub.yaml, scripts/launch-role.ps1, .launch/; other-role WIP left uncommitted (03-dev, 04-cr, 11-monitor)
+2026-12-08T16:55:10+08:00 [Git] commit 34af140 on TC-006/final-report-translations: qa: 3-consecutive-run signoff rule + run-1 evidence (build 88b150a4 FAIL, fixes in 5fb318e5)
+2026-12-08T16:55:10+08:00 [Git] push: scripts/gh-ship.ps1 -Branch TC-006/final-report-translations -AllowDirty -> fork; remote fork ref verified = 34af140
+2026-12-08T16:55:10+08:00 [Git] PR #2: draft=true state=OPEN head=34af140; body updated with QA run-1 (FAIL, not banked) + 3-run signoff rule; no force-push, no merge, no history rewrite
+2026-12-08T16:55:10+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/ for the next agent turn
+2026-12-08T17:08:40.0281328+08:00 [Git] ship branch=fix/tc001-kpi-960 sha=763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa remote=origin repo=developer-unijaya/mylrmp2 pr=
+2026-12-08T17:08:40.0281328+08:00 [Git] commits ahead of origin/irfan_dev = 1
+2026-12-08T17:09:00+08:00 [Git] TASK out-of-scope defect fix (TC-001 spec forms) - preflight pwsh ./scripts/gh-doctor.ps1 -Project mylrmp: PASSED 13 checks; model=direct base=developer-unijaya/mylrmp2:irfan_dev
+2026-12-08T17:09:00+08:00 [Git] scope: app/Support/OfficerRoles.php (new ada()), app/Support/Spec/BorangPortal.php (opsi() default branch guards empty ada()), app/Http/Controllers/Officer/AnnouncementController.php (same guard), database/seeders/DatabaseSeeder.php (registers DemoEimportAliranSeeder) - 4 files, +17/-2; qa-evidence/ left untracked and NOT committed
+2026-12-08T17:09:00+08:00 [Git] pre-commit verify: php -l clean on all 4 files (PHP 8.3.37); task-card evidence: reproduced RoleDoesNotExist 'Pegawai Import', opsi() returns OK after fix, /industri/borang/racun.variasi renders, BingkaiTugasTest+Navigasi 10 passed/2 skipped
+2026-12-08T17:09:00+08:00 [Git] commit 763795fa on fix/tc001-kpi-960: fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles
+2026-12-08T17:09:00+08:00 [Git] push task branch: scripts/gh-ship.ps1 -Branch fix/tc001-kpi-960 -NoPR -Project mylrmp -> origin; remote ref verified = 763795fa
+2026-12-08T17:09:00+08:00 [Git] FF precheck: origin/irfan_dev..HEAD = 1, HEAD..origin/irfan_dev = 0, merge-base --is-ancestor = true - fast-forward safe
+2026-12-08T17:09:00+08:00 [Git] push: GIT_TERMINAL_PROMPT=0 git push origin HEAD:irfan_dev -> 5fb318e5..763795fa (fast-forward, no force)
+2026-12-08T17:09:00+08:00 [Git] gh api verify: branches/irfan_dev = 763795fa; branches/fix/tc001-kpi-960 = 763795fa (equal); compare 5fb318e5...763795fa status=ahead ahead=1 behind=0 files=the 4 PHP files (no qa-evidence/)
+2026-12-08T17:09:00+08:00 [Git] history: 5fb318e5..763795fa = 1 commit, 0 merge commits, parent = 5fb318e5 - linear, no rebase, no amend, no tag, main/master untouched
+2026-12-08T17:09:00+08:00 [Git] hub_push: failed 404 - message queued in projects/mylrmp/log/hub/pending-20261208-170841.json for the next agent turn

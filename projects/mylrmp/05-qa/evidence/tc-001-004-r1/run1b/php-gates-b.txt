@@ -1,0 +1,29 @@
+== gate G2c: php artisan test --filter=BingkaiTugasTest ==
+16:32:11
+'command' is not recognized as an internal or external command,
+operable program or batch file.
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\BingkaiTugasTest[39m
+  [33;1m-[39;22m[90m [39m[90mevery part draws as designed[39m[90m [39m[33m→ node is not installed[39m[90m                                                        [39m [90m0.60s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe stylesheet ends with one empty anchor per screen in order[39m[90m                                               [39m [90m0.12s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery word the parts write has an english line[39m[90m                                                              [39m [90m0.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach part says how to use it and keeps its looks in the stylesheet[39m[90m                                          [39m [90m0.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old rail and the form dialog keep working for their users[39m[90m                                               [39m [90m0.11s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (49 assertions)[39m
+  [90mDuration:[39m [39m2.03s[39m
+
+
+== gate G2d: php artisan test tests/Feature/AgihanTeknikalTest.php (alone) ==
+16:32:15
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\AgihanTeknikalTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe system gives each unit to the evaluator with the fewest open parts and the oldest last assignment on a[39m[90m… [39m [90m3.16s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma unit with no evaluator waits for its ketua unit and an older application stays open to every evaluator[39m[90m    [39m [90m0.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery role takes its turn in both rounds with separate accounts[39m[90m                                             [39m [90m4.61s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone reviewer account that switches role takes the part from the demo account and walks the loop[39m[90m             [39m [90m3.35s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe super admin works on any part and a part taken over stays with the evaluators while a stage moved by ha[39m[90m…[39m [90m0.49s[39m  
+
+  [90mTests:[39m    [32;1m5 passed[39;22m[90m (224 assertions)[39m
+  [90mDuration:[39m [39m12.57s[39m
+

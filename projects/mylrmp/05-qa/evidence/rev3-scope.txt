@@ -1,0 +1,64 @@
+Rev 3 - scope and provenance (QA re-audit, rounds 3-4)
+Delivery tree: C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev
+Git clone:     C:/Users/Admin/work/mylrmp2 (branch TC-001-003/gui-revamp, HEAD a93306ba)
+Baseline:      C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev
+
+1. diff -rq -x node_modules -x .git baseline vs delivery = exactly 7 paths
+   M config/mylrmp-modules.php
+   M resources/css/app.css
+   M resources/js/Layouts/IndustriLayout.vue
+   M resources/js/Layouts/OfficerLayout.vue
+   M resources/js/Pages/Industri/Dashboard.vue
+   M resources/js/Pages/Industri/PilihSyarikat.vue
+   M resources/js/Pages/Officer/Dashboard.vue
+   Blade paths changed: 0. No app/, routes/, database/, resources/views/ path in the set.
+
+2. app.css is a pure append
+   baseline 744395 bytes -> delivery 747503 bytes (+3108)
+   delivery[0:744395] == baseline  -> True (byte-identical prefix)
+   append starts: "\n/* === TC-003 R3 revamp namespace (.rvp-*): additive, revertible as a block ===\n..."
+   git diff numstat vs origin/irfan_dev: 49 additions, 0 deletions.
+
+3. Official tree == git clone (cmp, byte equality) for all 7 delivered files: SAME x7.
+
+4. Git state (clone)
+   HEAD = 88b150a4 "chore(build): rebuild public/build for a93306ba"
+   Parent a93306ba "fix(ui): KPI row reserves one 3px top edge, chip sits under the value"
+   At measurement time the tree was a93306ba; the only later commit (88b150a4) changes public/build
+   only - `git diff --name-only a93306ba 88b150a4 -- resources/ config/` = 0 paths, so the measured
+   source bytes are the merged bytes.
+   origin/irfan_dev = origin/TC-001-003/gui-revamp = HEAD = 88b150a4.
+   PR #796: state MERGED at 2026-12-08T07:45:47Z, merge commit 88b150a4, base irfan_dev
+   (PR baseRefOid recorded 64c153fa), head 88b150a4. isDraft still true on the API object.
+   The PR was open+draft at the start of this audit and was merged into irfan_dev during it;
+   the AC3 defect below is therefore on irfan_dev, not only on a draft branch.
+   Working tree: clean (public/build now committed as 88b150a4).
+   The 7-path scope check uses the pristine tree (old irfan_dev 64c153fa) as baseline because
+   origin/irfan_dev now contains the change set; diff vs pristine is still exactly 7 paths.
+   git diff --numstat 64c153fa..88b150a4 (7 delivered files): 186 insertions / 35 deletions
+     config/mylrmp-modules.php                     24  22
+     resources/css/app.css                         49   0
+     resources/js/Layouts/IndustriLayout.vue       57   3
+     resources/js/Layouts/OfficerLayout.vue        3   3
+     resources/js/Pages/Industri/Dashboard.vue     13   2
+     resources/js/Pages/Industri/PilihSyarikat.vue 31   2
+     resources/js/Pages/Officer/Dashboard.vue       9   3
+
+5. Current hashes (sha256 prefix / wc -l) vs 03-dev/changeset.md
+   file                                            now                    changeset.md            match
+   config/mylrmp-modules.php                       d2bdf0cf / 583          d2bdf0cf / 583          yes
+   resources/css/app.css                           567a07dc / 8505         567a07dc / 8505          yes
+   resources/js/Layouts/IndustriLayout.vue         a02131d6 / 758          43a65e8e / 757          NO (stale)
+   resources/js/Layouts/OfficerLayout.vue          e7ca0ae1 / 266          e7ca0ae1 / 266          yes
+   resources/js/Pages/Industri/Dashboard.vue       22ee04dc / 251          77f8d6b0 / 253          NO (stale)
+   resources/js/Pages/Industri/PilihSyarikat.vue   62ad6ee2 / 79           62ad6ee2 / 79           yes
+   resources/js/Pages/Officer/Dashboard.vue        fdfb24a5 / 270          fdfb24a5 / 270          yes
+
+   Round 3-4 changed exactly those two files, so changeset.md (generated 14:06, before round 3) and the
+   two patch files are stale for them; the 188/36 stat is now 186/35. Documentation residue only -
+   the delivered bytes are the tree measured here. [Git] must not quote the stale hashes/stat in the PR body.
+
+6. Rounds 3-4 touch only the TC-001 KPI block + the chip markup:
+   IndustriLayout.vue diff hunk @@ -704,20 +704,13 @@ and @@ -725,8 +718,16 @@ (banner comment, 5 removed
+   rules, kpi-lbl nowrap/min-height, 2 new border rules).
+   Dashboard.vue: chip moved from .kpi-lbl to first child of .kpi-foot (same icon, text, condition).

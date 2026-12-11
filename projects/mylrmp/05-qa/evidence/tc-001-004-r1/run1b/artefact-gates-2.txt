@@ -1,0 +1,77 @@
+== 5. app.css round diff (F-2 fix) ==
+16	15	resources/css/app.css
+-- hunk headers --
+@@ -8442,15 +8441,0 @@ .co-fakta dd { margin: 2px 0 0; font-size: 15px; line-height: 1.5; color: var(--
+-/* ═══ Skrin: papan pemuka pegawai ═══ */
+-/* ═══ Skrin: peti masuk ═══ */
+-/* ═══ Skrin: pra-semak ═══ */
+-/* ═══ Skrin: papan pemuka syarikat ═══ */
+-/* ═══ Skrin: Borang A ═══ */
+-/* ═══ Skrin: jawab kuiri ═══ */
+-/* ═══ Skrin: Semakan Teknikal ═══ */
+-/* ═══ Skrin: Penilaian Label ═══ */
+@@ -8505,0 +8491,16 @@ @media (max-width: 480px) {
++/* ═══ Skrin: papan pemuka pegawai ═══ */
++/* ═══ Skrin: peti masuk ═══ */
+
+-- is the banner body byte-identical (block move, no edits)? --
+old banner lines: 48
+new banner lines: 49
+byte identical  : True
+old tail after banner: 
+old had anchors BEFORE banner: True
+new anchors AFTER banner   : True
+
+== 6. shipped chunk: every .kpi-row rule ==
+-rw-r--r-- 1 Admin 197121 14553 Dec  8 16:17 public/build/assets/IndustriLayout-BIHhN6A6.css
+file public/build/assets\IndustriLayout-BIHhN6A6.css 14553 bytes
+   l .pg-sub{color:var(--text-3);margin-top:4px;font-size:15px}.industri-shell .kpi-row{margin-bottom:var(--ruang-blok,28px);grid-template-columns:repeat(4,1fr);gap:16px;display:grid}
+   ng:0 16px}.industri-shell .main-content{padding:20px 16px 0}.industri-shell .kpi-row{margin-bottom:var(--ruang-blok,20px);grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+   x solid var(--el-biru);outline-offset:3px;border-radius:3px}.portal-shell.industri-shell .kpi-row .kpi{border-top-width:3px;border-top-color:#0000}
+   :#0000}.portal-shell.industri-shell .kpi-row .kpi.kpi-utama{border-top-color:var(--el-biru);box-shadow:0 6px 16px -8px var(--shadow-blue,#32325d40), var(--el-bayang,var(--stripe-shadow-sm))}
+   44px!important}.industri-shell .topbar-cari{margin-right:0}}@media (width<=1240px) and (width>=960px){.industri-shell .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+clamp 1240 in chunk: True | 1100px in chunk: False
+kpi-row rules: 5
+44px floor present: True
+
+== 7. manifest points at the new chunk ==
+[
+ [
+  "_IndustriLayout-BIHhN6A6.css",
+  {
+   "file": "assets/IndustriLayout-BIHhN6A6.css",
+   "src": "_IndustriLayout-BIHhN6A6.css"
+  }
+ ],
+ [
+  "_IndustriLayout-BOmi4M4Q.js",
+  {
+   "file": "assets/IndustriLayout-BOmi4M4Q.js",
+   "name": "IndustriLayout",
+   "imports": [
+    "resources/js/app.ts",
+    "_runtime-dom.esm-bundler-DXf9Bjm9.js",
+    "_AkaunAsal-DEpsizlY.js",
+    "_AlatOku-BPFyox9_.js",
+    "_SoalanSkrin-C9h3ck4J.js",
+    "_FlashMessages-BRro2tCe.js",
+    "_Jejak-DPk-2zmG.js",
+    "_PetaAliran-AU0K_C0l.js",
+    "_PratontonPautan-CdwIl5j7.js",
+    "_StatusTalian-MIn0UH80.js"
+   ],
+   "css": [
+    "assets/IndustriLayout-BIHhN6A6.css"
+   ]
+  }
+ ],
+ [
+  "resources/js/Pages/Industri/Applications/Create.vue",
+  {
+   "file": "assets/Create-yYUeuHWF.js",
+   "name": "Create",
+   "src": "resources/js/Pages/Industri/Applications/Create.vue",
+   "isDynamicEntry": true,
+   "imports": [
+ 
+

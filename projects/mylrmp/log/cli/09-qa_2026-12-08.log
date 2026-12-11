@@ -1,0 +1,84 @@
+2026-12-08T13:27:23.9801483+08:00 [09-qa] [QA] CONDITIONAL PASS TC-001-004: 16/24 criteria verified statically, 6 on runtime gates, 2 open (480px tap targets). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+[QA] Open: D1 480px selector vs spec ruling; D2 stale 03-dev patch set (mylrmp-tc001-003-vue.patch does not match the tree). Sign-off withheld; PR #796 stays draft.
+2026-12-08T13:27:23.9801483+08:00 [09-qa] artifact: projects/mylrmp/05-qa/
+
+=== [QA] run record — TC-001..TC-004 sign-off (static verification only) — 2026-12-08T13:27+08:00 ===
+delivery tree : C:/Users/Admin/work/mylrmp2  branch TC-001-003/gui-revamp  HEAD d553b56 (+ staged fix round)
+base          : origin/irfan_dev = 64c153fa
+inputs        : 01-spec/TC-00{1,2,3}-acceptance.md, 02-design/TC-00{1,2,3}/, 03-dev/changeset.md + patches + checks/,
+                04-cr/pr-7-review-r2.md (APPROVE)
+method        : static only — git plumbing, grep/awk audits, sha256sum, one read-only node script.
+                No server, no npm run dev, no php artisan serve, no build, no browser. No file in the delivery
+                tree was staged, committed, checked out or edited by QA.
+verdict       : CONDITIONAL PASS — SIGN-OFF WITHHELD. 24 ACs = 15 PASS (static) / 7 CONDITION (C1-C6) / 2 OPEN.
+scope         : 7 files, 162+/35-, 0 paths under app/ routes/ database/ resources/views/, 0 untracked.
+                views/ vs base empty; 5 restored Blade blobs hash-equal to origin/irfan_dev; orphan view absent.
+                HEAD still lists 13 paths in origin/irfan_dev...HEAD (uncommitted fix round = [Git] gate G1).
+TC-001        : AC1 PASS (473/473 lines, keys 10/10, labels 56/56, can gates 25/25 identical, tuples 38 identical,
+                order = Design Q2), AC2/AC3/AC4/AC5 CONDITION (Runtime), AC6 OPEN (CTA .topbar-right > .btn-primary
+                36x40 at app.css:7825+7831 and .hdr-soalan 40px tall at app.css:7814 are outside the 44px rule at
+                IndustriLayout.vue:739), AC7 PASS (static), AC8 PASS.
+TC-002        : AC1/AC2/AC4/AC6/AC7 PASS (static), AC3/AC5 CONDITION. Triple signal (pl-baris-emas + Sedang digunakan
+                pill + primary wording), spinner + Sedang bertukar…, all rows disabled, empty state, reduced motion.
+TC-003        : AC1/AC2/AC4/AC5/AC7/AC8/AC9 PASS (static), AC3 CONDITION, AC6 OPEN (.topbar-logo 34px-tall crest
+                app.css:475 and .prof-akaun ~40px wide are outside the 7-control rule at app.css:8491).
+                app.css diff = one hunk at EOF, 38 added / 0 deleted lines → .portal-shell rules byte-identical.
+                muted 0.35 kept at app.css:1344; no .module-grid / .prof-btn / display:none in the banner.
+manifest      : 7/7 sha256 match changeset.md (d2bdf0cf, 1b464866, 24b36f10, 0c7af54d, 77f8d6b0, 62ad6ee2, fdfb24a5);
+                static-check.mjs re-run → ALL CHECKS PASSED. [D2] mylrmp-tc001-003-vue.patch is STALE (reverse-check
+                exit 1, carries rvp-nav-item x7 absent from the tree); mylrmp-tc001-003.patch matches (exit 0);
+                03-dev/README.md's superseded-artefacts note is inverted; static-checks-tc001-003.txt records the
+                stale revision. [N-a] app.css line column 8494 vs 8495.
+conditions    : C1 php -l/artisan test/blade compile (no php, no vendor), C2 npm build/vue-tsc (no node_modules),
+                C3 DOM audit 1440/960/768/480 with fixtures, C4 TC-002 state machine observed, C5 480px tap-area audit,
+                C6 [Git] commits the staged tree unmodified.
+artifacts     : projects/mylrmp/05-qa/TC-001-004-report.md
+                projects/mylrmp/05-qa/evidence/{scope,nav-audit,ac-source-audit,changeset-integrity,patch-provenance,runtime-gates}.txt
+dual-write    : cli log + hub mirror (2026-12-08_group.log) + pending-20261208-132724.json (hub 404, designed offline path)
+hand-off      : [QA] CONDITIONAL PASS TC-001-004 (PR #796) — 15/24 ACs verified statically, 7 conditions, 2 open (AC6 480px
+                tap targets); sign-off withheld; [D1] needs a Spec/Design ruling or one selector per portal, [D2] needs the
+                stale patch set withdrawn, [Git] G1 must commit the staged tree unchanged.
+=== end run record ===
+2026-12-08T13:28:18.0951858+08:00 [09-qa] [QA] Correction to the QA line above: final matrix is 15/24 PASS (static), 7 conditions, 2 open (AC6 TC-001 + TC-003). No change to the verdict: CONDITIONAL PASS, sign-off withheld, PR #796 stays draft.
+2026-12-08T13:28:18.0951858+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md
+2026-12-08T13:28:59.7944868+08:00 ["[QA]"] launched backend=hermes exit=0
+2026-12-08T13:28:59.7944868+08:00 ["[QA]"] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 15/24 criteria (7 conditions, 2 open ΓÇö AC6 480px tap targets); report `projects/mylrmp/05-qa/TC-001-004-report.md`; sign-off...
+2026-12-08T13:28:59.8272178+08:00 [09-qa] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 15/24 criteria (7 conditions, 2 open ΓÇö AC6 480px tap targets); report `projects/mylrmp/05-qa/TC-001-004-report.md`; sign-off...
+2026-12-08T14:17:03.2371171+08:00 [09-qa] [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 open.nReport: projects/mylrmp/05-qa/TC-001-004-report.md.
+2026-12-08T14:17:03.2371171+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md + evidence/rev2-*.txt
+2026-12-08T14:17:12.8415145+08:00 [09-qa] [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 open — D1 closed (AC6 both portals PASS static), D2 closed (patch == diff, reverse-apply 0). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+2026-12-08T14:17:12.8415145+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md + evidence/rev2-ac6-audit.txt, rev2-d2-patches.txt, rev2-runtime-gates.txt
+2026-12-08T14:17:40.8175325+08:00 ["[QA]"] launched backend=hermes exit=0
+2026-12-08T14:17:40.8175325+08:00 ["[QA]"] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 OPEN ΓÇö AC6 TC-001+TC-003 PASS static, D2 closed. Report: pro...
+2026-12-08T14:17:40.8614880+08:00 [09-qa] "[QA]" task done - [QA] CONDITIONAL PASS TC-001-004: 17/24 criteria PASS (static), 7 environment-gated (C1/C2/C5), 0 OPEN ΓÇö AC6 TC-001+TC-003 PASS static, D2 closed. Report: pro...
+2026-12-08T15:48:14.6086460+08:00 [09-qa] [QA] FAIL TC-001..TC-004: 17/24 criteria, 1 fail (TC-001 AC3 @960px). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+Reason: at 960px the 242px sidebar stays in flow and 4 unequal KPI tracks (147.52/144.13/149.33/141.03); labels wrap, values 69 vs 58px. Evidence: projects/mylrmp/05-qa/evidence/rev3-kpi-960.png.
+@devops @Leader: PR #796 merged to irfan_dev 07:45:47Z (88b150a4) with this defect; no rollback ordered - QA sign-off FAIL, fix round 5 required.
+2026-12-08T15:48:14.6086460+08:00 [09-qa] artifact: projects/mylrmp/05-qa/
+2026-12-08T15:49:47.1565651+08:00 ["[QA]"] launched backend=hermes exit=0
+2026-12-08T15:49:47.1565651+08:00 ["[QA]"] "[QA]" task done - [QA] Rev 3 - FAIL, sign-off withheld (TC-001 AC3 FAIL, 3 conditions).
+2026-12-08T15:49:47.1883239+08:00 [09-qa] "[QA]" task done - [QA] Rev 3 - FAIL, sign-off withheld (TC-001 AC3 FAIL, 3 conditions).
+2026-12-08T16:02:01.1615247+08:00 [09-qa] [QA] FAIL TC-001-004: 17/24 criteria (6 CONDITION, 1 FAIL). Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+960px AC3 now PASS (2x2, 4 x 307.00px, offsets 58 x4). D3 OPEN: residual band 1101-1217px still wraps card 1 (label 21->32px, value offset 69 vs 58).
+Round 5 is uncommitted/unbuilt/unpushed (public/build has no 1100px rule) - Dev+Git: commit, npm run build, push, PR.
+2026-12-08T16:02:01.1615247+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report.md + evidence/rev4-*
+2026-12-08T16:03:42.8109766+08:00 ["[QA]"] launched backend=hermes exit=0
+2026-12-08T16:03:42.8109766+08:00 ["[QA]"] "[QA]" task done - [QA] Rev 4 - FAIL, sign-off withheld (D3 open, 3 conditions).
+2026-12-08T16:03:42.8426069+08:00 [09-qa] "[QA]" task done - [QA] Rev 4 - FAIL, sign-off withheld (D3 open, 3 conditions).
+2026-12-08T16:15:24.0521335+08:00 [09-qa] [QA] PASS TC-001-004: 18/24 PASS (static), 6 CONDITION, 0 FAIL, 0 OPEN. D3 CLOSED - 1241px 4 cols, labels one line, value offset 58 x4; 2x2 at 1240/1101/960/480; 26-width scan 960-1440 clean. C2 (npm run build + ship) still outstanding. Report: projects/mylrmp/05-qa/TC-001-004-report.md.
+2026-12-08T16:15:24.0521335+08:00 [09-qa] artifact: projects/mylrmp/05-qa/
+2026-12-08T16:32:03.2928297+08:00 [09-qa] [QA] FAIL TC-001-004: 14/24 criteria pass (7 CONDITION, 3 FAIL). Run 1 not banked - D3 clamp absent from build 88b150a4 (960-1239px), and BingkaiTugasTest:48 regressed by d553b56c. Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md
+2026-12-08T16:32:03.2928297+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report-r1.md
+2026-12-08T16:36:43.7727821+08:00 [09-qa] [QA] FAIL TC-001-004: 14/24 criteria on irfan_dev@88b150a4 (7 CONDITION, 3 FAIL) - run 1 NOT banked. D3 clamp in no artefact of the build (960-1239px 4-up), BingkaiTugasTest:48 regressed by d553b56c. Both fixed in 5fb318e5 - next sequence starts at r1 on that head. Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md
+2026-12-08T16:36:43.7727821+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report-r1.md
+2026-12-08T17:05:49.0126972+08:00 [09-qa] [QA] PASS TC-001-004: 15/24 criteria, 0 FAIL / 0 OPEN / 9 CONDITION - run 1 NOT banked (0/3). D3 + F-2 closed on irfan_dev@5fb318e5. Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md
+2026-12-08T17:17:03.1258107+08:00 [09-qa] [QA] PASS TC-001-004: 15/24 criteria (0 FAIL / 0 OPEN / 9 CONDITION) on irfan_dev@5fb318e5 - run 1 NOT banked (0/3).
+[QA] D3 and F-2 closed, re-executed independently from the pinned 5fb318e5 bytes; F-5 reproduced on base 64c153fa, so pre-existing. Head has since moved to 763795fa (4 PHP files) - not covered, the sequence restarts there.
+[QA] Report: projects/mylrmp/05-qa/TC-001-004-report-r1.md | corroboration: projects/mylrmp/05-qa/TC-001-004-r1-independent-check.md | evidence: projects/mylrmp/05-qa/evidence/tc-001-004-r1/run1b/
+2026-12-08T17:17:03.1258107+08:00 [09-qa] artifact: projects/mylrmp/05-qa/evidence/tc-001-004-r1/run1b/
+2026-12-08T17:18:58.1315290+08:00 ["[QA]"] launched backend=hermes exit=0
+2026-12-08T17:18:58.1315290+08:00 ["[QA]"] "[QA]" task done -   • `C:\Users\Admin\battlestar-devteam\projects\mylrmp\05-qa\TC-001-004-report-r1.md` — [patch] Could not find a match for old_string in the file Did you mean o...
+2026-12-08T17:18:58.2070515+08:00 [09-qa] "[QA]" task done -   • `C:\Users\Admin\battlestar-devteam\projects\mylrmp\05-qa\TC-001-004-report-r1.md` — [patch] Could not find a match for old_string in the file Did you mean o...
+2026-12-08T17:24:18+08:00 [09-qa] [QA] PASS-with-conditions TC-001-004: 15/24 criteria PASS, 9 CONDITION, 0 FAIL, 0 OPEN - run 1 of 3 does not bank. D3 CLOSED (4 equal tracks >=1241, 2x2 equal 960-1240, offsets 58, no h-scroll at 13 widths); F-2 CLOSED (anchors at EOF :8492-8506, banner :8443-8490, BingkaiTugasTest 4 passed/1 skipped + node gate exit 0). Blockers: C-0 CR has not reviewed head 5fb318e5; C-7 suite not green (F-1, F-5, F-8 all pre-existing); C-5 served-app clauses unexecuted.
+2026-12-08T17:24:18+08:00 [09-qa] artifact: projects/mylrmp/05-qa/TC-001-004-report-r1.md (+ evidence/tc-001-004-r1/run1b/)
+2026-12-08T17:24:18+08:00 [09-qa] ESCALATION: irfan_dev moved 5fb318e5 -> 763795fa at 17:07 during this run (4 PHP files: app/, database/; no CR review, no PR). The numbers above are for 5fb318e5 only; the tracking branch is now a build QA has not gated. Also F-8: resources/views/public/borang-srs/_label-svg.blade.php:330 compiles to invalid PHP (500 on every page that includes it).

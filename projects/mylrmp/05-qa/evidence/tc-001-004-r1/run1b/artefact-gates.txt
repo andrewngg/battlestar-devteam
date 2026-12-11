@@ -1,0 +1,351 @@
+== 1. build identity ==
+HEAD            5fb318e5ffd6695480ea3561bc69bc5dad846e53
+origin/irfan_dev 5fb318e5ffd6695480ea3561bc69bc5dad846e53
+branch          fix/tc001-kpi-960
+base            64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3
+tracked changes 0
+untracked       ?? qa-evidence/ 
+
+== 2. previous build 88b150a4 .. current 5fb318e5 ==
+R098	public/build/assets/Aduan-uwqRsZ4t.js	public/build/assets/Aduan-B7NC6_zp.js
+R094	public/build/assets/AgihanLabel-C_vFHyZr.js	public/build/assets/AgihanLabel-aQThtP02.js
+R095	public/build/assets/AkaunAsal-Csf2K9hy.js	public/build/assets/AkaunAsal-DEpsizlY.js
+R099	public/build/assets/AlatOku-D3nRDKQk.js	public/build/assets/AlatOku-BPFyox9_.js
+R095	public/build/assets/Analisis-FN2O2UCO.js	public/build/assets/Analisis-DqGQJkI4.js
+R098	public/build/assets/AppLayout-BmDMr0lP.js	public/build/assets/AppLayout-CrQ0Kj7P.js
+R082	public/build/assets/Arahan-DDZqPTl-.js	public/build/assets/Arahan-CPp_GDLw.js
+R085	public/build/assets/Bahagian-Dvpciuuk.js	public/build/assets/Bahagian-DptROMcf.js
+R095	public/build/assets/Bancian-CfJcu4UN.js	public/build/assets/Bancian-RP06bAhR.js
+R098	public/build/assets/BandingRekod-SVCDoACJ.js	public/build/assets/BandingRekod--kSBz40t.js
+R095	public/build/assets/BandingSebelah-BIctaDXz.js	public/build/assets/BandingSebelah-D6-98zaH.js
+R097	public/build/assets/BelumDihantar-DMl3d0mI.js	public/build/assets/BelumDihantar-BXc5gX0e.js
+R097	public/build/assets/Bersama-DcJJ3SgT.js	public/build/assets/Bersama-DJARYeOO.js
+R097	public/build/assets/Borang-DDMXcByi.js	public/build/assets/Borang-VTBS9s3e.js
+R096	public/build/assets/BorangLangkah-B-9CtdCV.js	public/build/assets/BorangLangkah-vfXM-oKa.js
+R097	public/build/assets/BorangLapangan-CCOVn790.js	public/build/assets/BorangLapangan--VkRQC6a.js
+R094	public/build/assets/BorangSpec-C6nUGlTB.js	public/build/assets/BorangSpec-DaJbXcLH.js
+R089	public/build/assets/Buka-BimXSm-9.js	public/build/assets/Buka-CH7jEgAu.js
+R083	public/build/assets/Buka-kwVoH6-_.js	public/build/assets/Buka-DkXkeO6W.js
+R082	public/build/assets/BukaPembatalan-CV1H1tqk.js	public/build/assets/BukaPembatalan-zygZeSDC.js
+R096	public/build/assets/Calculator-hOuLNfZf.js	public/build/assets/Calculator-DJea6CSJ.js
+R095	public/build/assets/Carian-JHPEGskM.js	public/build/assets/Carian-CDYiaKEO.js
+R099	public/build/assets/CarianPerawis-4wB8Gkyj.js	public/build/assets/CarianPerawis-Cofw-Q1g.js
+R097	public/build/assets/CartaOrganisasi-ekTP4UU7.js	public/build/assets/CartaOrganisasi-Dpbqq6Hh.js
+R066	public/build/assets/CatatanBorangRasmi-BIqk49Fg.js	public/build/assets/CatatanBorangRasmi-hsXbj9GI.js
+R099	public/build/assets/Checkbox-KcSfioN3.js	public/build/assets/Checkbox-BlKSl5cJ.js
+R097	public/build/assets/Claude-6oqaWFyd.js	public/build/assets/Claude-cUDV3BI6.js
+R097	public/build/assets/Complaint-DiFK6B45.js	public/build/assets/Complaint-UlRX-gOj.js
+R098	public/build/assets/Conduct-9aXRJxWZ.js	public/build/assets/Conduct-CF3EhqUy.js
+R087	public/build/assets/Create-FdZ1isuB.js	public/build/assets/Create-B3GOp3RX.js
+R096	public/build/assets/Create-BmcJ_9uT.js	public/build/assets/Create-Bx6qbM0N.js
+R096	public/build/assets/Create-BQh_qPYb.js	public/build/assets/Create-C3942HV5.js
+R089	public/build/assets/Create-D-FdBwWQ.js	public/build/assets/Create-CaYeQ6f5.js
+R089	public/build/assets/Create-BoOyaLJM.js	public/build/assets/Create-DOImKS_1.js
+R096	public/build/assets/Create-5GSUjYVF.js	public/build/assets/Create-Dcvo6rjN.js
+R096	public/build/assets/Create-BHwR6JLB2.js	public/build/assets/Create-WjZucO2u2.js
+R098	public/build/assets/Create-CgCyD14G.js	public/build/assets/Create-yYUeuHWF.js
+R097	public/build/assets/Dashboard-CJzqoU_y.js	public/build/assets/Dashboard-Bkq-0sHn.js
+R096	public/build/assets/Dashboard-BR1DauTX.js	public/build/assets/Dashboard-BoSe74o_.js
+R097	public/build/assets/Dashboard-De_PGqUQ.js	public/build/assets/Dashboard-C0tb8yyz.js
+R099	public/build/assets/DataTable-C-zRSqq6.js	public/build/assets/DataTable-AFJNZkRU.js
+R099	public/build/assets/DatePicker-cjaRSEVC.js	public/build/assets/DatePicker-DICBgLkU.js
+R094	public/build/assets/DialogBorang-B7ecjZ6M.js	public/build/assets/DialogBorang-yiHQv2EU.js
+R096	public/build/assets/Directory-YQ9LMLnY.js	public/build/assets/Directory-Cw_XsmSG.js
+R099	public/build/assets/DrafLabel-DJA8-oPx.js	public/build/assets/DrafLabel-B2QyIezf.js
+R096	public/build/assets/EInfoPemantauan-BEw-T-Lv.js	public/build/assets/EInfoPemantauan-ESCqtLyH.js
+R097	public/build/assets/Edit-rxj2AOM-.js	public/build/assets/Edit-BNTCubHI.js
+R095	public/build/assets/EmelPenyemak-CuHOqnzp.js	public/build/assets/EmelPenyemak-CnlQt6dh.js
+R077	public/build/assets/FlashMessages-2Y38rjJk.js	public/build/assets/FlashMessages-BRro2tCe.js
+R099	public/build/assets/Follower-6XoZ6YB3.js	public/build/assets/Follower-DqPEgH02.js
+R087	public/build/assets/Form-DApT-kR0.js	public/build/assets/Form-BX0KCw23.js
+R089	public/build/assets/Form-CJ6iAiiG.js	public/build/assets/Form-BqOFR18a.js
+R089	public/build/assets/Form-CiqQdrz6.js	public/build/assets/Form-CCvr_Gm0.js
+R096	public/build/assets/Form-BzirKZ1m.js	public/build/assets/Form-CYCedNFb.js
+R085	public/build/assets/Form-u-GifXb9.js	public/build/assets/Form-D4PTYCiN.js
+R084	public/build/assets/Form-Bbv09PY2.js	public/build/assets/Form-Dh2wqfdg.js
+R086	public/build/assets/Form-DwOpyaXP.js	public/build/assets/Form-DjVgz6UX.js
+R086	public/build/assets/Form-0e0GOgJE.js	public/build/assets/Form-DjexoZGZ.js
+R086	public/build/assets/Form-Cpr34LIi.js	public/build/assets/Form-cp2DC-z-.js
+R092	public/build/assets/Form-D8-8hARt.js	public/build/assets/Form-xFDEFj4x.js
+R094	public/build/assets/FormField-Bl0yTQiw.js	public/build/assets/FormField-ByQTXSTg.js
+R091	public/build/assets/Gerbang-CBh4WpCt.js	public/build/assets/Gerbang-lZlxZ5Td.js
+R092	public/build/assets/GuestLayout-C_JuGs68.js	public/build/assets/GuestLayout-zAsJu0Eg.js
+R098	public/build/assets/HalamanTandatangan-BWkuo7Hw.js	public/build/assets/HalamanTandatangan-B6tX-e1O.js
+R097	public/build/assets/Harga-BPJzuFfZ.js	public/build/assets/Harga-BW8r1xQ3.js
+R090	public/build/assets/HargaBaja-DgTaa9YJ.js	public/build/assets/HargaBaja-DMWK4mIM.js
+R089	public/build/assets/History-BVDEuUUa.js	public/build/assets/History-BASR1dll.js
+R098	public/build/assets/Home-BU7kv8S7.js	public/build/assets/Home-DbGlZ3Cs.js
+R097	public/build/assets/Htp-Db29rDHo.js	public/build/assets/Htp-BgCvivBX.js
+R096	public/build/assets/Icon-BZay9FLJ.js	public/build/assets/Icon-BMiqGjWP.js
+R097	public/build/assets/Imbas-CAxFSapc.js	public/build/assets/Imbas-BqeoVlSJ.js
+R094	public/build/assets/Imbasan-B-mz2LXw.js	public/build/assets/Imbasan-Dde1l-8G.js
+R096	public/build/assets/Index-QfENpUtJ.js	public/build/assets/Index-8xUioGV3.js
+R095	public/build/assets/Index-DJg2GleM.js	public/build/assets/Index-9AJIqrZL.js
+R080	public/build/assets/Index-BnDR60hl.js	public/build/assets/Index-B3Ro-kn3.js
+R083	public/build/assets/Index-CykSqkhI.js	public/build/assets/Index-BK9-r1-U.js
+R079	public/build/assets/Index-DmgeYgn1.js	public/build/assets/Index-BNolmF4i.js
+R087	public/build/assets/Index-D7u1GQN5.js	public/build/assets/Index-BOy3_ceJ.js
+R074	public/build/assets/Index-DehzizNg.js	public/build/assets/Index-BPhJU-n9.js
+R096	public/build/assets/Index-zs7uu-E9.js	public/build/assets/Index-BTPzLFWO.js
+R094	public/build/assets/Index-CHstF_IG.js	public/build/assets/Index-Ba32ePtj.js
+R091	public/build/assets/Index-CxXlE7tC.js	public/build/assets/Index-BgsivNBo.js
+R093	public/build/assets/Index-Bq5c4JiN.js	public/build/assets/Index-BjohbtXi.js
+R096	public/build/assets/Index-CJi9azMa.js	public/build/assets/Index-BmDSqPgc.js
+R096	public/build/assets/Index-0RtIllqR.js	public/build/assets/Index-BmbabfO6.js
+R095	public/build/assets/Index-BgoU3kxy.js	public/build/assets/Index-BneAV-e0.js
+R090	public/build/assets/Index-BV_K6tYg.js	public/build/assets/Index-Bt7CxIxC.js
+R092	public/build/assets/Index-BlHO1qc_.js	public/build/assets/Index-C9jh61aF.js
+R092	public/build/assets/Index-BOO0G0t_.js	public/build/assets/Index-CDPDPYyD.js
+R094	public/build/assets/Index-BFPMo4GG.js	public/build/assets/Index-CFas7KRP.js
+R083	public/build/assets/Index-frrhoXbz.js	public/build/assets/Index-CJCu0CW3.js
+R094	public/build/assets/Index-XYmGyXWF.js	public/build/assets/Index-CPclxJ6S.js
+R092	public/build/assets/Index-Dks_fHdT.js	public/build/assets/Index-CTwci6LD.js
+R097	public/build/assets/Index-D73PUzlv.js	public/build/assets/Index-CYQJ8pym.js
+R096	public/build/assets/Index-DOtoYdnD2.js	public/build/assets/Index-CeA34O_A2.js
+R099	public/build/assets/Index-BpuNl_jM.js	public/build/assets/Index-CeylkV8H.js
+R094	public/build/assets/Index-Y_WRvDlz.js	public/build/assets/Index-Cf24ivbz.js
+R081	public/build/assets/Index-CBCVXkqc.js	public/build/assets/Index-CffJ1q8h.js
+R096	public/build/assets/Index-DJsGg1sL.js	public/build/assets/Index-Ckz4TyIG.js
+R092	public/build/assets/Index-DOhpWIfr.js	public/build/assets/Index-CroBp1DS.js
+R098	public/build/assets/Index-BYeFiMns.js	public/build/assets/Index-CsWcXPX7.js
+R083	public/build/assets/Index-CwaTS_t7.js	public/build/assets/Index-Ctios_yz.js
+R096	public/build/assets/Index-BEzh5IgD.js	public/build/assets/Index-Cy53itZn.js
+R094	public/build/assets/Index-VBZgSirW2.js	public/build/assets/Index-D1wkCpuW2.js
+R098	public/build/assets/Index-UFi0lGSK.js	public/build/assets/Index-DCyZYBzB.js
+R082	public/build/assets/Index-D9gVjKDQ.js	public/build/assets/Index-DEL2KRT7.js
+R097	public/build/assets/Index-BqV5-f1t.js	public/build/assets/Index-DKiSiHb2.js
+R095	public/build/assets/Index-B8SOWWAV.js	public/build/assets/Index-DM6P7cnJ.js
+R096	public/build/assets/Index-D2QE2Vbw.js	public/build/assets/Index-DQ-xzMWI.js
+R083	public/build/assets/Index-C2aU1Y-g.js	public/build/assets/Index-DQLpvY0r.js
+R098	public/build/assets/Index-chuN9CpY.js	public/build/assets/Index-DVMjWt3r.js
+R081	public/build/assets/Index-CzGr6HAj.js	public/build/assets/Index-DYWTw_VF.js
+R098	public/build/assets/Index-DPb-aHqI.js	public/build/assets/Index-DYpq6_2L.js
+R096	public/build/assets/Index-G0lRyYNY.js	public/build/assets/Index-DdI8GP76.js
+R083	public/build/assets/Index-CGA6qkyf2.js	public/build/assets/Index-DgvojbnI2.js
+R095	public/build/assets/Index-B3GujTsK.js	public/build/assets/Index-Dh4VD6Wh.js
+R094	public/build/assets/Index-C3Y-41Mh.js	public/build/assets/Index-DnFAY8fs.js
+R093	public/build/assets/Index-CbaAy3nh2.js	public/build/assets/Index-EAJhbgsz2.js
+R093	public/build/assets/Index-C0XUgot5.js	public/build/assets/Index-F-B-eGtR.js
+R094	public/build/assets/Index-BX1IE-Qg.js	public/build/assets/Index-FTiE7xJR.js
+R084	public/build/assets/Index-BwtQLEfc.js	public/build/assets/Index-NmfjBodY.js
+R095	public/build/assets/Index-DwjRBsq8.js	public/build/assets/Index-OX2LBJoI.js
+R083	public/build/assets/Index-jbihwfq3.js	public/build/assets/Index-azu707UN.js
+R092	public/build/assets/Index-BftbCHru.js	public/build/assets/Index-daUbjshx.js
+R093	public/build/assets/Index-94UQ-Azm.js	public/build/assets/Index-ftV1e-oe.js
+R096	public/build/assets/Index-gQkx1X4-.js	public/build/assets/Index-iU0wnwGv.js
+R096	public/build/assets/Index-OT3UAFkS2.js	public/build/assets/Index-nbVKj_1A2.js
+R075	public/build/assets/Index-D1doNzu6.js	public/build/assets/Index-wztzSRFs.js
+R098	public/build/assets/IndustriLayout-CA0ylcNu.css	public/build/assets/IndustriLayout-BIHhN6A6.css
+R097	public/build/assets/IndustriLayout-CBVPEpsD.js	public/build/assets/IndustriLayout-BOmi4M4Q.js
+R097	public/build/assets/InfoMedan-0t_T13T0.js	public/build/assets/InfoMedan-vjZTofuq.js
+R099	public/build/assets/Input-DQIx7Om_.js	public/build/assets/Input-BdPdoARf.js
+R096	public/build/assets/Inventori-CA0G1Vua.js	public/build/assets/Inventori-DpUN3D4I.js
+R098	public/build/assets/IsiContoh-Br3_ZR3j.js	public/build/assets/IsiContoh-CL9kpzyf.js
+R090	public/build/assets/JadualHasil-22CrnvxZ.js	public/build/assets/JadualHasil-BtVVkWLM.js
+R096	public/build/assets/JadualKumpul-DguvsVMq.js	public/build/assets/JadualKumpul-CLwZYRAl.js
+R094	public/build/assets/JadualMenunggu-DeU6gkib.js	public/build/assets/JadualMenunggu-BHVvJY3S.js
+R095	public/build/assets/Jejak-BOLj3tjm.js	public/build/assets/Jejak-DPk-2zmG.js
+R089	public/build/assets/Jemputan-LHjL5O7f.js	public/build/assets/Jemputan-DO1WS9js.js
+R091	public/build/assets/Kad-CZxqVNub.js	public/build/assets/Kad-BDrmUQ53.js
+R098	public/build/assets/KadPembatalan-BfldxIwz.js	public/build/assets/KadPembatalan-BHGxKEFB.js
+R095	public/build/assets/KadTindakanIklan-Q3fdIo8r.js	public/build/assets/KadTindakanIklan-Bd_58ilW.js
+R098	public/build/assets/KawalanBorang-Df9bL6c9.js	public/build/assets/KawalanBorang-CnVcPf8J.js
+R097	public/build/assets/KebenaranEksport-Bx8Y4bvX.js	public/build/assets/KebenaranEksport-DuUfqZaQ.js
+R097	public/build/assets/KebenaranIklan-C-PSfxzj.js	public/build/assets/KebenaranIklan-C7D8XU4S.js
+R098	public/build/assets/Kemajuan-S6ctfkVF.js	public/build/assets/Kemajuan-DDyArn-E.js
+R088	public/build/assets/KepalaAwam-u997goVU.js	public/build/assets/KepalaAwam-DHedJz9a.js
+R098	public/build/assets/Keterangan-4ajBtqM6.js	public/build/assets/Keterangan-DUTTSuNx.js
+R094	public/build/assets/KodPengesahan-BwEqKoub.js	public/build/assets/KodPengesahan-qrmpHm5d.js
+R091	public/build/assets/KodQrCetak-CBDEvB2U.js	public/build/assets/KodQrCetak-s5B0TNgK.js
+R098	public/build/assets/Lagi-DLusqrFI.js	public/build/assets/Lagi-Dg84SmfW.js
+R095	public/build/assets/Langkah-BCJuwvzg.js	public/build/assets/Langkah-DRP-NSz_.js
+R093	public/build/assets/LangkahAliran-DE_9xmHh.js	public/build/assets/LangkahAliran-D6Y9XR2H.js
+R089	public/build/assets/LangkahBaris-py_tQr-z.js	public/build/assets/LangkahBaris-BJFmV75p.js
+R096	public/build/assets/Laporan-B18jMf0D.js	public/build/assets/Laporan-DJpoyo4R.js
+R091	public/build/assets/Laporan-BLM39kLL.js	public/build/assets/Laporan-DwBZLkXm.js
+R090	public/build/assets/Laporan-DbsbvxU6.js	public/build/assets/Laporan-DysOKrLo.js
+R098	public/build/assets/LaporanMesyuarat-D06Mop-3.js	public/build/assets/LaporanMesyuarat-CqY0cjeD.js
+R088	public/build/assets/Log-CyNh_Wwv.js	public/build/assets/Log-DHHymZUh.js
+R097	public/build/assets/Login-D5pOMISD.js	public/build/assets/Login-CHS2cOnh.js
+R095	public/build/assets/Login-DDFQXZcO.js	public/build/assets/Login-Ckxm-TO3.js
+R093	public/build/assets/Login-DbvG5Ivj.js	public/build/assets/Login-D8uIrgE-.js
+R099	public/build/assets/MaklumBalas-B6bhAoMr.js	public/build/assets/MaklumBalas-OuS8a5wf.js
+R094	public/build/assets/MaklumBalasElesen-qFEOLoKM.js	public/build/assets/MaklumBalasElesen-CTq3Msh2.js
+R097	public/build/assets/Masuk-D2hswgSZ.js	public/build/assets/Masuk-CLdndt-w.js
+R095	public/build/assets/Mewakili-C8Q7-JaL.js	public/build/assets/Mewakili-YlyTsLUi.js
+R098	public/build/assets/MudahAlihLayout-R540UB4m.js	public/build/assets/MudahAlihLayout-BwFfUQM8.js
+R092	public/build/assets/NilaiMedan-CiUFISzF.js	public/build/assets/NilaiMedan-UPTHHgCH.js
+R096	public/build/assets/NotaKesKhas-DP131Fpb.js	public/build/assets/NotaKesKhas-mHfSW-wk.js
+R096	public/build/assets/OfficerLayout-D-OmLpws.js	public/build/assets/OfficerLayout-DuPscz4w.js
+R098	public/build/assets/OutputPendaftaran-B6xELmKh.js	public/build/assets/OutputPendaftaran-DcVG99yl.js
+R095	public/build/assets/PadTandatangan-BoduQB9_.js	public/build/assets/PadTandatangan-C5f2h30d.js
+R095	public/build/assets/PageHeader-BIuyIGA1.js	public/build/assets/PageHeader-BWKuLDPK.js
+R097	public/build/assets/Pagination-OiQ5QdL3.js	public/build/assets/Pagination-D8eC8Nvi.js
+R099	public/build/assets/PanelLogLapangan-k4ZSXPBr.js	public/build/assets/PanelLogLapangan-B0XGAkb7.js
+R098	public/build/assets/Pangkalan-C5-cqswM.js	public/build/assets/Pangkalan-CBOQave1.js
+R099	public/build/assets/PapanKemajuan-v9_IJRx1.js	public/build/assets/PapanKemajuan-CCZw-1w-.js
+R095	public/build/assets/PapanMesyuarat-BZpogBmx.js	public/build/assets/PapanMesyuarat-BB3Hsrrj.js
+R097	public/build/assets/Penafian-DhRfcx2F.js	public/build/assets/Penafian-D71GPsBq.js
+R098	public/build/assets/PenilaianLabel-B8ZZ0Edj.js	public/build/assets/PenilaianLabel-D9cZWWz_.js
+R099	public/build/assets/PenilaianTox-C1XRUn8Z.js	public/build/assets/PenilaianTox-BeoFS6HJ.js
+R095	public/build/assets/Perkataan-BRW0Bo0g.js	public/build/assets/Perkataan-C4qBJia9.js
+R098	public/build/assets/Permohonan-W9A6e0iJ.js	public/build/assets/Permohonan-ePX2jTQS.js
+R098	public/build/assets/PermohonanButiran-CZ3nyhad.js	public/build/assets/PermohonanButiran-6CLqp3Cp.js
+R093	public/build/assets/PertanyaanBioaktif-frXFGBrH.js	public/build/assets/PertanyaanBioaktif-D2_yV1KH.js
+R096	public/build/assets/Pertimbangan-1l2XpVkH.js	public/build/assets/Pertimbangan-CgZ0r0De.js
+R099	public/build/assets/PetaAliran-BgRi_D7S.js	public/build/assets/PetaAliran-AU0K_C0l.js
+R083	public/build/assets/PetaElesen-B_YuYIeX.js	public/build/assets/PetaElesen-BYZ2zVqw.js
+R095	public/build/assets/PetaLaman-BvK5xd7v.js	public/build/assets/PetaLaman-Cb7wRwPJ.js
+R094	public/build/assets/PilihPermit-ir5LwWwJ.js	public/build/assets/PilihPermit-BUmV3IqT.js
+R096	public/build/assets/PilihPeta-CtpJncxZ.js	public/build/assets/PilihPeta-CQMk2sXA.js
+R091	public/build/assets/PilihProduk-DYgmCmgP.js	public/build/assets/PilihProduk-DW2cDw3a.js
+R094	public/build/assets/PilihSyarikat-jfQoHkuf.js	public/build/assets/PilihSyarikat-Cj1I4HeA.js
+R091	public/build/assets/PilihanBorang-C3Tjg0Aa.js	public/build/assets/PilihanBorang-Caw7LsVU.js
+R099	public/build/assets/Popover-t9vdg52f.js	public/build/assets/Popover-RAXy-HdV.js
+R099	public/build/assets/PratontonAnotasi-BR7khTfN.js	public/build/assets/PratontonAnotasi-CUhp7F6m.js
+R084	public/build/assets/PratontonPautan-BrXkpLZl.js	public/build/assets/PratontonPautan-CdwIl5j7.js
+R096	public/build/assets/PratontonPdf-5o7Qkf8r.js	public/build/assets/PratontonPdf-CwDh1vfI.js
+R092	public/build/assets/Prices-qOlnALDu.js	public/build/assets/Prices-DgYj6CUs.js
+R098	public/build/assets/Privasi-CfOG8jBM.js	public/build/assets/Privasi-UiKM0E03.js
+R097	public/build/assets/ProductDetail-B_gyvBww.js	public/build/assets/ProductDetail-SWrEeOwO.js
+R094	public/build/assets/ProductSearch-5wE-1nbn.js	public/build/assets/ProductSearch-atN6Qq28.js
+R098	public/build/assets/Produk-7FKBJ5jv.js	public/build/assets/Produk-DYvHiSIk.js
+R098	public/build/assets/Profile-BZBZB2MH.js	public/build/assets/Profile-BIs5JzfI.js
+R098	public/build/assets/Profile-CjQy82N4.js	public/build/assets/Profile-DOlddmO3.js
+R097	public/build/assets/Pruf-D80z4RaV.js	public/build/assets/Pruf-CtxPqqg-.js
+R099	public/build/assets/PublicLayout-Br4yElxu.js	public/build/assets/PublicLayout-LdDn6CRu.js
+R098	public/build/assets/Ralat-DkYpvjY7.js	public/build/assets/Ralat-C8AteTXc.js
+R098	public/build/assets/Register-xCze7_cF.js	public/build/assets/Register-Bs-mRmHf.js
+R095	public/build/assets/RekodBorang-DhBEGVD0.js	public/build/assets/RekodBorang-C5eFstOx.js
+R096	public/build/assets/RekodLrmp-Ce3ayn2g.js	public/build/assets/RekodLrmp-CwTHO1eg.js
+R093	public/build/assets/Result-D8mUv9Q-.js	public/build/assets/Result-CRIH2ZDR.js
+R093	public/build/assets/SahkanPegawai-BAmPWgEp.js	public/build/assets/SahkanPegawai-DwTMER_g.js
+R098	public/build/assets/Saringan-gAO6IzGx.js	public/build/assets/Saringan-D4Sedphz.js
+R095	public/build/assets/Saringan-Wd3yUMBu.js	public/build/assets/Saringan-DD7UiRFf.js
+R099	public/build/assets/Select-CN1MXdi1.js	public/build/assets/Select-BtpuRo2c.js
+R096	public/build/assets/SemakAduan-DRL8taMj.js	public/build/assets/SemakAduan-BpS-vnX6.js
+R091	public/build/assets/SemakCetakan-DuTr7_Bk.js	public/build/assets/SemakCetakan-fFy41r1h.js
+R097	public/build/assets/SemakSaiz-D_C2YJo3.js	public/build/assets/SemakSaiz-BGi1k4AC.js
+R096	public/build/assets/Semakan-DASyiX_0.js	public/build/assets/Semakan-BunStevW.js
+R099	public/build/assets/SemakanTeknikal-BstV2Zmz.js	public/build/assets/SemakanTeknikal-djMoay21.js
+R094	public/build/assets/SenaraiAnotasi-DKipK8rj.js	public/build/assets/SenaraiAnotasi-SZ9tWx9H.js
+R094	public/build/assets/SenaraiNotifikasi-BRjlHru8.js	public/build/assets/SenaraiNotifikasi-ZIw_JcDD.js
+R087	public/build/assets/Serbuan-CsHvnsyE.js	public/build/assets/Serbuan-C8tBFsKS.js
+R099	public/build/assets/Show-D33zhQPw.js	public/build/assets/Show-B-GjQJfX.js
+R098	public/build/assets/Show-Krd85cy0.js	public/build/assets/Show-B5uKT1Q3.js
+R083	public/build/assets/Show-CevEyiDX.js	public/build/assets/Show-BElWADty.js
+R085	public/build/assets/Show-BNmMapQq.js	public/build/assets/Show-BLFhk0Nj.js
+R088	public/build/assets/Show-scM_iOCT.js	public/build/assets/Show-BLrmXTyL.js
+R097	public/build/assets/Show-C7XNz19c.js	public/build/assets/Show-BPDxJvoH.js
+R098	public/build/assets/Show-C1nJ605K.js	public/build/assets/Show-BPMQyYM3.js
+R095	public/build/assets/Show-Bgxk9nMg.js	public/build/assets/Show-BRJWJCUY.js
+R097	public/build/assets/Show-1w_Rb3ra.js	public/build/assets/Show-BahAl3j4.js
+R098	public/build/assets/Show-DACzP7WS.js	public/build/assets/Show-BiAB8EQ4.js
+R096	public/build/assets/Show-D8z4vWyj.js	public/build/assets/Show-BxojgJo2.js
+R097	public/build/assets/Show-DKKWMl7E.js	public/build/assets/Show-C506MGcH.js
+R096	public/build/assets/Show-DCF4OHfE.js	public/build/assets/Show-C89DCg2R.js
+R099	public/build/assets/Show-B6qM1d48.js	public/build/assets/Show-CDEnbMDW.js
+R096	public/build/assets/Show-C3L8x6_7.js	public/build/assets/Show-CPXX6pJW.js
+R082	public/build/assets/Show-hDrVLo1d.js	public/build/assets/Show-CmjkpsL1.js
+R090	public/build/assets/Show-BK95YE5N.js	public/build/assets/Show-DAGDHnmv.js
+R087	public/build/assets/Show-CXf26Z6Z.js	public/build/assets/Show-DD1eU_M9.js
+R096	public/build/assets/Show-xjg0TBWS.js	public/build/assets/Show-DM9u0zo6.js
+R095	public/build/assets/Show-CaCxGKPq.js	public/build/assets/Show-DMhdS2Pg.js
+R098	public/build/assets/Show-CusNdzyl.js	public/build/assets/Show-DRhQN78P.js
+R098	public/build/assets/Show-C_6SZRCy.js	public/build/assets/Show-DSKgTmTj.js
+R094	public/build/assets/Show-P-e6vTLh.js	public/build/assets/Show-DfDAqy9q.js
+R086	public/build/assets/Show-CmfTceHh.js	public/build/assets/Show-Du-3gNf7.js
+R089	public/build/assets/Show-C7-KHxDg.js	public/build/assets/Show-GKjv85IP.js
+R088	public/build/assets/Show-Bxl84Ag8.js	public/build/assets/Show-JG_5jZhV.js
+R092	public/build/assets/Show-CXo9TtCR.js	public/build/assets/Show-KyukXeCK.js
+R090	public/build/assets/Show-CBF6Oo6O.js	public/build/assets/Show-L1XyZppG.js
+R087	public/build/assets/Show-D7HupcKJ.js	public/build/assets/Show-SupjwXc0.js
+R085	public/build/assets/Show-DmYzZJeY.js	public/build/assets/Show-Td8MOQNg.js
+R091	public/build/assets/Show-ByhzNDWM.js	public/build/assets/Show-gSfTSBDx.js
+R099	public/build/assets/Show-sSFYhC7-.js	public/build/assets/Show-wWkDeaz1.js
+R096	public/build/assets/Sit-CtzXhmkE.js	public/build/assets/Sit-CiML8Rlu.js
+R098	public/build/assets/SkrinDraf-ryzCfxRL.js	public/build/assets/SkrinDraf-BF2iEGK-.js
+R076	public/build/assets/Slip-C0IIDU45.js	public/build/assets/Slip-CTM8BnCP.js
+R076	public/build/assets/Slip-BJgVZYZ_.js	public/build/assets/Slip-DyNBLF5M.js
+R095	public/build/assets/SlipSampel-Ct7fe9Gw.js	public/build/assets/SlipSampel-CI7R5wiV.js
+R097	public/build/assets/Soalan-DiRI6w2v.js	public/build/assets/Soalan-HGSia0MW.js
+R097	public/build/assets/SoalanBengkel-Dtu96dEP.js	public/build/assets/SoalanBengkel-CwxDBPin.js
+R099	public/build/assets/SoalanJawab-B6ON0uum.js	public/build/assets/SoalanJawab-CuhKm5PC.js
+R097	public/build/assets/SoalanPopup-CeCLyzyS.js	public/build/assets/SoalanPopup-wHkRoUwq.js
+R099	public/build/assets/SoalanSkrin-CrlYyRdJ.js	public/build/assets/SoalanSkrin-C9h3ck4J.js
+R097	public/build/assets/Statistik-B6KTFFIY.js	public/build/assets/Statistik-nMU_wyLM.js
+R092	public/build/assets/StatusTalian-DM6niifd.js	public/build/assets/StatusTalian-MIn0UH80.js
+R095	public/build/assets/Stiker-n8Ynxvrz.js	public/build/assets/Stiker-Ct0IcWoW.js
+R098	public/build/assets/Suffix-Bzkro8Xu.js	public/build/assets/Suffix-DqAPh2-k.js
+R099	public/build/assets/Tag-CdheTFdP.js	public/build/assets/Tag-BCRT62ki.js
+R093	public/build/assets/Takwim-CKaqozdR.js	public/build/assets/Takwim-CT4KGGcB.js
+R095	public/build/assets/TarikhMs-Cfgvvp93.js	public/build/assets/TarikhMs-4fGbtTLN.js
+R094	public/build/assets/TegahanLabel-B89RFll3.js	public/build/assets/TegahanLabel-DTBWYJTd.js
+R090	public/build/assets/Temujanji-C9JzCnBd.js	public/build/assets/Temujanji-uiNRBQmm.js
+R098	public/build/assets/Tetapan-BM_b9DrI.js	public/build/assets/Tetapan-ax5d7bxM.js
+R087	public/build/assets/TiadaAkses-BAO9FyJp.js	public/build/assets/TiadaAkses-zpyalSHf.js
+R096	public/build/assets/Tugasan-K4PVq1rM.js	public/build/assets/Tugasan-DjSWcd3l.js
+R093	public/build/assets/TukarBahasa-CzXSry08.js	public/build/assets/TukarBahasa--YJlz_Nc.js
+R098	public/build/assets/Utama-DPXpigvk.js	public/build/assets/Utama-B15Va7DB.js
+R093	public/build/assets/Verify--PHkNA3o.js	public/build/assets/Verify-BJoRS28n.js
+R087	public/build/assets/Warta-Bap7Mp-4.js	public/build/assets/Warta-BPUCEh4B.js
+D	public/build/assets/app-B4y_Hg84.css
+R096	public/build/assets/app-tUufpwgM.js	public/build/assets/app-C3e0LJYY.js
+A	public/build/assets/app-DhgFMB-F.css
+R074	public/build/assets/composables-BGn0vheP.js	public/build/assets/composables-QaoMymzu.js
+R098	public/build/assets/focus-detector-DnYMly2q.js	public/build/assets/focus-detector-MHPIJ5aW.js
+R099	public/build/assets/kesanPilihan-DedEF_L9.js	public/build/assets/kesanPilihan-hiTc3WWO.js
+R099	public/build/assets/pdf-k2dzcmnT.js	public/build/assets/pdf-CZioiJ4P.js
+R051	public/build/assets/pdfjs-DQttQ1XH.js	public/build/assets/pdfjs-CcHSIUeL.js
+R097	public/build/assets/petaLeaflet-DKWmlKdb.js	public/build/assets/petaLeaflet-BPa4UVdD.js
+R098	public/build/assets/petaPaparan-DwzdpxHE.js	public/build/assets/petaPaparan-CBSZpPwr.js
+R095	public/build/assets/tarikh-VOodKqdE.js	public/build/assets/tarikh-tlbj3_yx.js
+R094	public/build/assets/use-keyboard-DxMT9IQ7.js	public/build/assets/use-keyboard-HXt1kilN.js
+R086	public/build/assets/use-message-DiWhOFk8.js	public/build/assets/use-message-D8liIgme.js
+R093	public/build/assets/useAutoSimpan-D3m9xzsz.js	public/build/assets/useAutoSimpan-CqeMyBtP.js
+R099	public/build/assets/useBorang-BO9d-CWk.js	public/build/assets/useBorang-BqxdrIlH.js
+R069	public/build/assets/useDeleteAction-CbIHW7Fr.js	public/build/assets/useDeleteAction-1d0wC6Yb.js
+R079	public/build/assets/usePermissions-QkNYUBUX.js	public/build/assets/usePermissions-C63FzoWz.js
+R098	public/build/assets/useSenarai-D27LyToE.js	public/build/assets/useSenarai-DpWKSl_I.js
+M	public/build/manifest.json
+M	resources/css/app.css
+M	resources/js/Layouts/IndustriLayout.vue
+(count: 303, public/build: 301)
+
+== 3. the build fix commit ==
+5fb318e5 fix(ui): 2-up KPI band 960-1240px + .rvp-* banner above screen anchors (QA run-1 F-2/D3)
+ .../{Aduan-uwqRsZ4t.js => Aduan-B7NC6_zp.js}       |    2 +-
+ ...anLabel-C_vFHyZr.js => AgihanLabel-aQThtP02.js} |    2 +-
+ ...AkaunAsal-Csf2K9hy.js => AkaunAsal-DEpsizlY.js} |    2 +-
+ .../{AlatOku-D3nRDKQk.js => AlatOku-BPFyox9_.js}   |    2 +-
+ .../{Analisis-FN2O2UCO.js => Analisis-DqGQJkI4.js} |    2 +-
+ ...AppLayout-BmDMr0lP.js => AppLayout-CrQ0Kj7P.js} |    2 +-
+ .../{Arahan-DDZqPTl-.js => Arahan-CPp_GDLw.js}     |    2 +-
+ .../{Bahagian-Dvpciuuk.js => Bahagian-DptROMcf.js} |    2 +-
+ .../{Bancian-CfJcu4UN.js => Bancian-RP06bAhR.js}   |    2 +-
+ ...gRekod-SVCDoACJ.js => BandingRekod--kSBz40t.js} |    2 +-
+ ...elah-BIctaDXz.js => BandingSebelah-D6-98zaH.js} |    2 +-
+ ...antar-DMl3d0mI.js => BelumDihantar-BXc5gX0e.js} |    2 +-
+ .../{Bersama-DcJJ3SgT.js => Bersama-DJARYeOO.js}   |    2 +-
+ .../{Borang-DDMXcByi.js => Borang-VTBS9s3e.js}     |    2 +-
+ ...ngkah-B-9CtdCV.js => BorangLangkah-vfXM-oKa.js} |    2 +-
+ ...ngan-CCOVn790.js => BorangLapangan--VkRQC6a.js} |    2 +-
+ ...rangSpec-C6nUGlTB.js => BorangSpec-DaJbXcLH.js} |    2 +-
+ .../assets/{Buka-BimXSm-9.js => Buka-CH7jEgAu.js}  |    2 +-
+ .../assets/{Buka-kwVoH6-_.js => Buka-DkXkeO6W.js}  |    2 +-
+
+== 4. source diff of the fix ==
+diff --git a/resources/js/Layouts/IndustriLayout.vue b/resources/js/Layouts/IndustriLayout.vue
+index ef1236e9..b20f9b88 100644
+--- a/resources/js/Layouts/IndustriLayout.vue
++++ b/resources/js/Layouts/IndustriLayout.vue
+@@ -755,4 +755,8 @@ const iconFor = (name?: string | null): string => ICONS[name ?? ''] ?? ICONS.lis
+   /* Space budget: drop the search wrapper's reserved 16px at phone width. */
+   .industri-shell .topbar-cari { margin-right: 0; }
+ }
++/* 960-1240px: four KPI cards cannot hold a two-word Malay label beside the sidebar; CR R6 B1 - the sidebar leaves <230px cards above that, so go 2x2 early. */
++@media (max-width: 1240px) and (min-width: 960px) {
++  .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
++}
+ </style>
+

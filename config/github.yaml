@@ -1,0 +1,37 @@
+# config/github.yaml - GitHub connection for the GitHub-facing roles ([Git], [DevOps])
+# Read by scripts/gh-doctor.ps1 and scripts/gh-ship.ps1 (flat keys, regex-parsed).
+# Auth is the gh CLI keyring: no token is ever stored in this repo or copied into a project.
+
+github:
+  login: andrewunijaya-ship-it
+  auth_method: gh-cli-keyring
+  scopes_required: repo,read:org,workflow,gist
+  identity_name: BattleStar Workforce
+  identity_email: 365911709+andrewunijaya-ship-it@users.noreply.github.com
+
+repos:
+  upstream: andrewngg/battlestar-devteam
+  fork: andrewunijaya-ship-it/battlestar-devteam
+  base_branch: main
+
+push:
+  # fork-pr : push task branches to the fork, open a PR against upstream (default)
+  # direct  : push task branches straight to the upstream repo (needs write access)
+  model: fork-pr
+  remote: fork
+  branch_pattern: "{task-id}/{short-slug}"
+
+pr:
+  # draft-auto : open a draft PR as soon as the branch is pushed
+  # manual     : push the branch only, [Leader] orders the PR
+  mode: draft-auto
+  labels: ""
+  reviewers: ""
+
+# Per-project delivery targets. Code changes for a project ship to the project's
+# own repository and branch, never to this repo. Flat keys: <slug>_<field>.
+projects:
+  mylrmp_repo: developer-unijaya/mylrmp2
+  mylrmp_base_branch: irfan_dev
+  mylrmp_workdir: C:/Users/Admin/work/mylrmp2
+  mylrmp_model: direct

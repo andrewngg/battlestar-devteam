@@ -1,0 +1,21 @@
+{
+ "sfc": "resources/js/Layouts/IndustriLayout.vue",
+ "style_block_lines": [
+  344,
+  762
+ ],
+ "style_chars": 20084,
+ "braces": [
+  139,
+  139
+ ],
+ "clamp_1240": 1,
+ "clamp_1100": 0,
+ "app_css_lines": 8507,
+ "skrin_anchors": 8,
+ "media_queries_in_style": 5,
+ "harnesses": [
+  "harness-company.html",
+  "harness-officer.html"
+ ]
+}

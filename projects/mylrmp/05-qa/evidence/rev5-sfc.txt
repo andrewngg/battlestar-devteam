@@ -1,0 +1,7 @@
+@vue/compiler-sfc 3.5.40
+PASS resources/js/Layouts/IndustriLayout.vue          | parse ok (script:false setup:true template:true styles:1) | script ok | template ok | style ok bytes=20086
+PASS resources/js/Layouts/OfficerLayout.vue           | parse ok (script:false setup:true template:true styles:0) | script ok | template ok
+PASS resources/js/Pages/Industri/Dashboard.vue        | parse ok (script:false setup:true template:true styles:0) | script ok | template ok
+PASS resources/js/Pages/Industri/PilihSyarikat.vue    | parse ok (script:false setup:true template:true styles:1) | script ok | template ok | style ok (scoped) bytes=840
+PASS resources/js/Pages/Officer/Dashboard.vue         | parse ok (script:false setup:true template:true styles:0) | script ok | template ok
+RESULT: 5/5 SFC compile PASS

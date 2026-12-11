@@ -1,0 +1,228 @@
+{
+  "project": "mylrmp",
+  "role": "12-monitor",
+  "watch_spec": "projects/mylrmp/00-brief/watch-spec-mylrmp.md",
+  "repo": "developer-unijaya/mylrmp2",
+  "watch_spec_rev": 3,
+  "pr": 796,
+  "last_ok_tick": "2026-12-09T12:01:41+08:00",
+  "last_ok_tick_channel": "cron",
+  "last_tick_result": "ok - rev-3 tick 1 (12:00 slot, dispatched twice): andrew_dev head 163e8b84 identical to the rev-3 baseline (compare identical 0/0), checks total_count 0 state none, issues disabled; zero triggers, zero alerts",
+  "state": "MERGED",
+  "isDraft": true,
+  "headRefName": "TC-001-003/gui-revamp",
+  "headRefOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+  "baseRefName": "irfan_dev",
+  "reviewDecision": "",
+  "mergeable": "UNKNOWN",
+  "mergeStateStatus": "UNKNOWN",
+  "mergedAt": "2026-12-08T07:45:47Z",
+  "mergedWithoutCommand": true,
+  "mergeCommitOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+  "prSuperseded": false,
+  "prSupersededReason": "WITHDRAWN 2026-12-09T11:03:15+08:00. The superseded finding rested on irfan_dev containing 88b150a4; the branch was rewound to 64c153fa and compare 88b150a4...irfan_dev now returns status=behind, ahead_by=0, behind_by=5. The base no longer contains the head. PR itself untouched (state=MERGED, mergeCommit.oid=88b150a4).",
+  "taskBranchHead": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+  "taskBranchAdvancedThisRound": false,
+  "irfanDevHead": null,
+  "irfanDevHeadNote": "Retired under rev 3 - irfan_dev is not a watched surface.",
+  "observedIrfanDevHead": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+  "seenIrfanDevShas": [
+    "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+    "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+    "5fb318e5ffd6695480ea3561bc69bc5dad846e53",
+    "763795fac9c5d4fa7b7d77a726b9f88adb5ffbfa",
+    "163e8b84a0d141da4c0ff5a4655d4290b735f475"
+  ],
+  "seenIrfanDevShasNote": "Frozen history of the retired surface - not advanced by rev-3 ticks (irfan_dev is no longer polled).",
+  "liveSurface": "andrew_dev (delivery-branch head) - further pushes are the version events",
+  "statusChecks": [],
+  "seenReviewIds": [],
+  "seenCommentIds": [
+    "IC_kwDOTe7kQ88AAAABv6E5jg"
+  ],
+  "seenIssueNumbers": [],
+  "seenInboundRefs": [
+    "hub:2026-12-08T15:48:14.6086460+08:00#09-qa",
+    "hub:2026-12-08T16:19:16.4012801+08:00#11-git",
+    "hub:2026-12-08T16:19:53.1056399+08:00#11-git",
+    "hub:2026-12-08T16:20:09.6504949+08:00#11-git",
+    "hub:2026-12-08T16:36:43.7727821+08:00#09-qa"
+  ],
+  "reverifyTick": {
+    "at": "2026-12-08T18:03:17+08:00",
+    "delta_since": "2026-12-08T18:03:11+08:00",
+    "delta": "none",
+    "triggers": [],
+    "state_advanced": false,
+    "note": "Duplicate slot: dispatched in parallel with the boundary cron tick 18:02:58-18:03:11 that owns the E12 report for head 163e8b84 (and the E11 observation on the reverted fix 763795fa). Re-read all five surfaces read-only at 18:03:20-18:04:11, re-derived every handed-in value from gh, found the same facts; raised no second alert and did not re-report the SHA. Only this object was written; irfanDevHead/seenIrfanDevShas were left as the owning tick set them."
+  },
+  "hasIssuesEnabled": false,
+  "issuesSurface": "disabled",
+  "lastChecked": {
+    "at": "2026-12-09T12:01:41+08:00",
+    "watchSpecRev": 3,
+    "source": "andrew_dev",
+    "andrewDevHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+    "andrewDevHeadDate": "2026-12-08T09:22:31Z",
+    "andrewDevHeadSubject": "Revert \"fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles\"",
+    "andrewDevCompareFromLastSeen": {
+      "from": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+      "status": "identical",
+      "ahead_by": 0,
+      "behind_by": 0
+    },
+    "andrewDevChecks": {
+      "total": 0,
+      "failing": [],
+      "state": "none"
+    },
+    "buildPathsOnNewVersion": "not evaluated - no new version commit this tick",
+    "hasIssuesEnabled": false,
+    "issues": "disabled - issue list skipped per 3.4",
+    "retiredSurfaces": "irfan_dev 64c153fa and PR #796 (MERGED 88b150a4) not polled under rev 3",
+    "delta": "none. andrew_dev head identical to the rev-3 opening frame; checks none; issues disabled.",
+    "triggers": []
+  },
+  "watchedSurfaces": [
+    "andrew_dev head (live)",
+    "andrew_dev checks on head",
+    "andrew_dev build paths on new version commits (observation)",
+    "repo/config:hasIssuesEnabled",
+    "issues (conditional - skipped while disabled)"
+  ],
+  "outOfScope": [
+    "irfan_dev (retired under rev 3, restored to 64c153fa)",
+    "PR #796 (terminal, MERGED 88b150a4)",
+    "deploy/preview URL",
+    "email",
+    "messenger (WhatsApp/Telegram/Slack/Teams)",
+    "owner tracker",
+    "other repos",
+    "other PRs"
+  ],
+  "cadence": "0 9-18 * * 1-5 Europe/Kuala_Lumpur (Asia/Kuala_Lumpur, UTC+08)",
+  "quietHours": "18:00-09:00 +08 Mon-Fri, all day Sat+Sun",
+  "cronJobId": "4a684a1e9695",
+  "baselineTickUtc": "2026-12-08T07:32:41Z",
+  "baselineSnapshot": "projects/mylrmp/11-monitor/2026-12-08-baseline.md",
+  "openSpecQuestion": "E5 says 'report once, then close the watch'; rev 2 plus the D8 tick instruction say the watch continues on irfan_dev. Watch kept OPEN on irfan_dev; the E5 close clause was held, not executed. [Leader] to record or amend in 00-brief/. Second question opened 2026-12-09: rev 2 has no trigger for 'irfan_dev rewound to a SHA already in seenIrfanDevShas'. E14 was applied on the descendant test (ahead_by=0, behind_by=8), which is the reading that matches D8's no-reset rule; [Leader] to confirm.",
+  "notes": "Dedupe ledger. An item is reported once, on the tick that first sees its id. Re-reading is idempotent: same state in, zero messages out. State is NOT advanced on a failed tick (E10) and the irfan_dev ledger is NOT advanced on divergence (E14). 2026-12-09T11:03 tick: irfan_dev head moved 163e8b84 (2026-12-08T09:22:31Z) -> 64c153fa (2026-12-01T03:58:02Z), 8 commits backward onto the rev-2 baseline SHA; compare 163e8b84...irfan_dev = behind 0/8 and compare 88b150a4...irfan_dev = behind 0/5, so the branch no longer contains V1 (a93306ba + build 88b150a4), V2 (5fb318e5), the fix 763795fa or its revert 163e8b84 - only pre-V1 content up to PR #794 remains. Both commits still resolve as objects and 88b150a4 is head of TC-001-003/gui-revamp only, so the ref was moved, not history deleted. PR #796 untouched: MERGED, isDraft true, head 88b150a4, 0 reviews, 1 known comment, issues disabled. 2026-12-09T11:07:21+08:00 duplicate slot (11:00 dispatched twice; owner 11:03): no second alert. NEW evidence filed in openIncident.pushEvidence - the activity ledger shows an explicit force_push by andrewunijaya-ship-it on refs/heads/irfan_dev at 2026-12-09T02:28:57Z (10:28:57 +08), 2s after branch_creation andrew_dev -> 163e8b84. The rewind therefore happened between the 10:02 and 11:03 ticks: nothing missed, nothing in quiet hours. public/build/manifest.json exists at the new head (sha 1703c12e), so no build-absence observation. | 2026-12-09 retarget (rev 3): watch moved to andrew_dev @ 163e8b84; irfan_dev restored to 64c153fa and retired; E14 incident closed as owner-directed (D9); PR #796 recorded terminal. | 2026-12-09T12:01:41+08:00 first rev-3 tick (12:00 slot, dispatched twice - see duplicateSlotRev3): andrew_dev head 163e8b84 unchanged from the opening frame, compare 163e8b84...andrew_dev identical 0/0, check-runs total_count 0, hasIssuesEnabled false. The change detector's diff listed the five commits already on the head (163e8b84 revert, 763795fa, 5fb318e5, 88b150a4, a93306ba) - all reported in the 2026-12-08 rev-2 ticks, so no E12 and no E11 observation. E15 not evaluated: no new version commit. Zero triggers, zero alerts, one tick line with proposed action none.",
+  "duplicateSlot": {
+    "at": "2026-12-09T11:07:21+08:00",
+    "owner": "cron tick 2026-12-09T11:03:12-11:03:15 (+08) - raised E14 and delivered its line at 11:03:59",
+    "delta_since": "2026-12-09T11:03:15+08:00",
+    "delta": "none on the five surfaces; this run adds the force_push/andrew_dev operation record only",
+    "triggers": [],
+    "secondAlertRaised": false,
+    "state_advanced": false,
+    "note": "11:00 slot dispatched twice. Re-derived every value read-only at 11:05-11:07 and got the same facts, so no second E14 and no repeated rewind summary. irfanDevHead/seenIrfanDevShas left exactly as the owning tick set them; only openIncident.pushEvidence, duplicateSlot, last_ok_tick and notes were written."
+  },
+  "rev3Tick1": {
+    "at": "2026-12-09T12:01:41+08:00",
+    "channel": "cron",
+    "slot": "12:00",
+    "surfacesEvaluated": [
+      "andrew_dev head",
+      "andrew_dev checks on head",
+      "repo/config:hasIssuesEnabled"
+    ],
+    "surfacesSkipped": [
+      "andrew_dev build paths - no new version commit",
+      "irfan_dev, PR #796 - retired surfaces"
+    ],
+    "head": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+    "compare": {
+      "status": "identical",
+      "ahead_by": 0,
+      "behind_by": 0
+    },
+    "checks": {
+      "total": 0,
+      "state": "none"
+    },
+    "hasIssuesEnabled": false,
+    "triggers": [],
+    "alertsRaised": 0,
+    "proposedAction": "none",
+    "stateAdvanced": true,
+    "note": "Head identical to the rev-3 baseline written at 11:20. seenAndrewDevShas stays at one entry; only last_ok_tick, lastChecked, this object and notes advanced."
+  },
+  "duplicateSlotRev3": {
+    "at": "2026-12-09T12:01:41+08:00",
+    "note": "The 12:00 slot was dispatched twice, as the 11:00 slot was. The sibling dispatch wrote the CLI/hub lines at 12:01:41.576 and advanced last_ok_tick/last_tick_result at 12:01:44.850. This run re-derived all values read-only (12:01:16-12:01:41) and got the same facts: head 163e8b84, compare identical, checks 0, issues disabled. No second line was posted and no second alert exists; this run owns the artefact record (11-monitor/2026-12-09-inbound.md tick block) and the state detail, which the sibling did not write.",
+    "secondAlertRaised": false,
+    "extraMessagePosted": false
+  },
+  "retargetedAt": "2026-12-09T11:20:00+08:00",
+  "retargetReason": "Owner instruction: the monitor now focuses on andrew_dev. irfan_dev was restored to 64c153fa on owner instruction after the revamp commits were copied to andrew_dev; decision record 00-brief/D9-watch-andrew-dev.md.",
+  "deliveryBranch": {
+    "name": "andrew_dev",
+    "head": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+    "headShort": "163e8b84",
+    "headDate": "2026-12-08T09:22:31Z",
+    "headSubject": "Revert \"fix(spec): tolerate missing seeded roles (500 on spec forms) + seed e-IMPORT roles\"",
+    "protected": false,
+    "containsRevampLine": true,
+    "taskHeadBranches": [
+      "TC-001-003/gui-revamp",
+      "fix/tc001-kpi-960"
+    ]
+  },
+  "seenAndrewDevShas": [
+    "163e8b84a0d141da4c0ff5a4655d4290b735f475"
+  ],
+  "seenAndrewDevShasNote": "Rev 3 opening frame written by [Leader] on retarget - not an alert. The next tick reports only deltas after this SHA.",
+  "retiredBranches": {
+    "irfan_dev": {
+      "head": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+      "headDate": "2026-12-01T03:58:02Z",
+      "previousHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+      "state": "restored (pre-revamp tip)",
+      "retiredAt": "2026-12-09T11:20:00+08:00",
+      "note": "Rewound on owner instruction after andrew_dev was created at 163e8b84. Not watched under rev 3."
+    }
+  },
+  "retiredPr": {
+    "number": 796,
+    "state": "MERGED",
+    "mergeCommitOid": "88b150a44ebad33f6bb5f900c1d824204a0be0b7",
+    "note": "Terminal. Recorded once; no longer polled under rev 3."
+  },
+  "incidentsClosed": [
+    {
+      "id": "E14-irfan_dev-64c153fa",
+      "trigger": "E14",
+      "openedAt": "2026-12-09T11:03:15+08:00",
+      "source": "irfan_dev",
+      "alertedHead": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+      "priorHead": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+      "proposedAction": "escalate",
+      "alertFile": "projects/mylrmp/11-monitor/2026-12-09-alerts.md",
+      "inboundRef": "projects/mylrmp/11-monitor/2026-12-09-inbound.md (Tick 2026-12-09T11:03:12+08:00)",
+      "statusLineEveryMin": 30,
+      "lastStatusAt": "2026-12-09T11:03:15+08:00",
+      "dedupeRule": "No second E14 alert for head 64c153fa while this incident is open; 30-minute status lines instead. A new head on irfan_dev (E12), a fresh rewind (E14) or an issues flip (E9) still reports normally.",
+      "pushEvidence": {
+        "source": "repos/developer-unijaya/mylrmp2/activity?per_page=15 (GET)",
+        "method": "force_push",
+        "actor": "andrewunijaya-ship-it",
+        "pushedAtUtc": "2026-12-09T02:28:57Z",
+        "pushedAtLocal": "2026-12-09T10:28:57+08:00",
+        "afterSha": "64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3",
+        "rescueBranch": {
+          "name": "andrew_dev",
+          "createdAtUtc": "2026-12-09T02:28:55Z",
+          "sha": "163e8b84a0d141da4c0ff5a4655d4290b735f475",
+          "note": "old head preserved 2s before the rewind; fix/tc001-kpi-960 also carries 163e8b84"
+        },
+        "repoPushedAt": "2026-12-09T02:28:57Z",
+        "reportedAt": "2026-12-09T11:07:21+08:00",
+        "attribution": "actor as GitHub reports it; no intent assigned, no write performed by [Monitor]"
+      },
+      "status": "closed",
+      "closedAt": "2026-12-09T11:20:00+08:00",
+      "resolution": "Accepted, not a breach: the rewind 163e8b84 -> 64c153fa was ordered by the owner (irfan_dev restored after the revamp line was copied to andrew_dev). D8's irfan_dev-version rule is superseded by D9; no further E14 status lines."
+    }
+  ],
+  "changeDetectorJobId": "e191f5f1ed7a"
+}

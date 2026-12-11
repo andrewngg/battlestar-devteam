@@ -1,0 +1,48 @@
+# QA static evidence - TC-001 nav integrity (industri_nav reorder)
+# captured: 2026-12-08T13:24:52+08:00
+
+## normalised, comment-stripped line multisets (baseline vs worktree)
+base_lines=473  current_lines=473
+only_in_base:
+  (end)
+only_in_current:
+  (end)
+
+## structural counts
+keys  base=10  current=10
+labels base=56  current=56
+external=true base=5  current=5
+can= gates base=40  current=40
+
+## can= gate multiset diff (expected: none)
+IDENTICAL
+
+## (label,route) tuple set diff (expected: none)
+IDENTICAL (38 tuples)
+
+## industri_nav order after the change (lines 434-580), vs Design Q2
+'code' => 'RACUN', 'key' => 'racun', 'icon' => 'dokumen',
+'code' => 'e-Premis', 'key' => 'epremis', 'icon' => 'building',
+'code' => 'e-HTP', 'key' => 'ehtp', 'icon' => 'flask',
+'code' => 'e-PCO', 'key' => 'epco', 'icon' => 'shield',
+'code' => 'e-Iklan', 'key' => 'eiklan', 'icon' => 'card',
+'code' => 'e-Exam', 'key' => 'eexam', 'icon' => 'exam',
+'code' => 'e-Lesen LRMP', 'key' => 'elesenluar', 'icon' => 'licence',
+'code' => 'i-Services', 'key' => 'iservices', 'icon' => 'phone',
+'code' => 'e-Import', 'key' => 'eimport', 'icon' => 'ship', 'status' => 'separ
+'code' => 'BAJA', 'key' => 'baja', 'icon' => 'daun', 'status' => 'separa',
+expected: RACUN, e-Premis, e-HTP, e-PCO, e-Iklan, e-Exam, e-Lesen LRMP, i-Services, e-Import, BAJA
+
+## account leaves in render order
+563:                ['label' => 'Profil Syarikat', 'icon' => 'user',  'route' => 'industri.profile', 'pattern'
+565:                ['label' => 'Ejen Syarikat', 'icon' => 'users', 'route' => 'industri.ejen.index', 'pattern
+566:                ['label' => 'Bayaran Dalam Talian', 'icon' => 'card', 'route' => 'industri.payments.index'
+567:                ['label' => 'Temujanji Pelanggan',  'icon' => 'calendar', 'route' => 'industri.konsultasi.
+569:                ['label' => 'Pratonton Borang SRS', 'icon' => 'dokumen', 'route' => 'borang-srs.index', 'e
+571:                ['label' => 'Aplikasi Mudah Alih',  'icon' => 'phone', 'route' => 'mudah-alih.utama', 'ext
+
+## PHP syntax: delimiter balance in the changed config file
+[] open=327 close=327
+() open=106 close=106
+{} open=1 close=1
+NOTE: balance is a heuristic, not a parse. php -l is a pending gate (no PHP binary on this node).

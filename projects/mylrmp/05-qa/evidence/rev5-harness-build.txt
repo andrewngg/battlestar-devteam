@@ -1,0 +1,4 @@
+harness: C:/Users/Admin/AppData/Local/Temp/kpi-harness/rev5-shell.html 24940 bytes
+layout <style> chars: 20086
+layout sha256[:16]: 946f31a091d64dcc lines: 763
+rule present 1240: True | rule 1100 remaining: False

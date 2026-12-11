@@ -1,0 +1,83 @@
+== 1. build identity ==
+HEAD            5fb318e5ffd6695480ea3561bc69bc5dad846e53
+origin/irfan_dev 5fb318e5ffd6695480ea3561bc69bc5dad846e53
+branch          fix/tc001-kpi-960
+base            64c153fa 64c153fadacfe6e0bb6de9cf4b606e2181cf2ac3
+worktree clean?  0 tracked changes (0 = clean)
+
+== 2. change-set scope 64c153fa..5fb318e5 ==
+paths total=357  public/build=350  source=7
+-- source paths (name-status) --
+M	config/mylrmp-modules.php
+M	resources/css/app.css
+M	resources/js/Layouts/IndustriLayout.vue
+M	resources/js/Layouts/OfficerLayout.vue
+M	resources/js/Pages/Industri/Dashboard.vue
+M	resources/js/Pages/Industri/PilihSyarikat.vue
+M	resources/js/Pages/Officer/Dashboard.vue
+-- added/deleted among source --
+added=0
+deleted=0
+-- backend/API/view paths touched (must be 0) --
+  count=0
+
+== 3. legacy Blade reverts (AC: views byte-identical to base) ==
+  resources/views/industri/dashboard.blade.php : base=c54a2bf18d784a88e0eae0cc6e7af799f75743b4 disk=c54a2bf18d784a88e0eae0cc6e7af799f75743b4 IDENTICAL
+  resources/views/industri/pilih-syarikat.blade.php : on disk=ABSENT base=64c153fa:resources/views/industri/pilih-syarikat.blade.php
+  resources/views/pegawai/dashboard.blade.php : on disk=ABSENT base=64c153fa:resources/views/pegawai/dashboard.blade.php
+  resources/views/layouts/industri.blade.php : base=b11b83185ec6c90b9f1afe8bf029d14f6617ecaa disk=b11b83185ec6c90b9f1afe8bf029d14f6617ecaa IDENTICAL
+  resources/views/layouts/pegawai.blade.php : on disk=ABSENT base=64c153fa:resources/views/layouts/pegawai.blade.php
+  pilih-syarikat.blade.php in HEAD tree: 0
+
+== 4. shipped bundle: manifest, presence, hashes ==
+manifest entries: 344
+manifest -> file missing: 0
+resources/css/app.css      -> assets/app-DhgFMB-F.css              629951 B  sha256=45d70e22bf196b3e65a91e36bbe78929ad101ee8f1c88acae7399581023b034a
+resources/js/app.ts        -> assets/app-C3e0LJYY.js               787347 B  sha256=12cc4afbfb197d72985b27a91c1a0484e7f7893d6b0bbde51a6dd721721f69b4
+_IndustriLayout-BIHhN6A6.css -> assets/IndustriLayout-BIHhN6A6.css    14553 B  sha256=f0092749195f19be4c01a3c2110a05f426078c4fe41e847072b5feeb0b476abe
+kpi clamp in chunk: True
+old 1100 clamp in chunk: False
+kpi-row rules in chunk:
+    .industri-shell .kpi-row{margin-bottom:var(--ruang-blok,28px);grid-template-columns:repeat(4,1fr);gap:16px;display:grid}
+    .industri-shell .kpi-row{margin-bottom:var(--ruang-blok,20px);grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    (width<=1240px) and (width>=960px){.industri-shell .kpi-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+== 5. source clamp (committed SFC) vs shipped chunk ==
+759:@media (max-width: 1240px) and (min-width: 960px) {
+source 1100-clamp hits (expect 0)=0
+SFC lines: 762
+
+== 6. F-2: the stylesheet tail (independent of phpunit) ==
+file lines: 8506
+ends with the 8 anchors: True
+anchors present once each: True
+first anchor offset: 743470
+rvp banner start offset: 742000
+rvp banner end marker offset: 743444
+banner fully above first anchor: True
+--- last 200 chars ---
+'-semak ═══ */\n\n/* ═══ Skrin: papan pemuka syarikat ═══ */\n\n/* ═══ Skrin: Borang A ═══ */\n\n/* ═══ Skrin: jawab kuiri ═══ */\n\n/* ═══ Skrin: Semakan Teknikal ═══ */\n\n/* ═══ Skrin: Penilaian Label ═══ */\n'
+
+== 7. nav model counts (AC1 static, unchanged since d553b56c) ==
+bytes: 64241
+'label'      57
+'route'      160
+'can'        41
+'external'   5
+blob at HEAD: e217e51fa2d13ea58285c964004e58d279033129
+blob at base: 9716b6dc573bbbbf1bef4a15dfc2b19c8ccd74de
+
+== 8. public/build tracked on purpose ==
+15-/auth.json
+16-/node_modules
+17:# /public/build is intentionally TRACKED — Hostinger shared host has no Node
+18:# (see deploy.sh step 9). Rebuild locally + `git add -f public/build && commit`
+19-# whenever front-end assets change; otherwise the manifest stays stale and
+20-# Vite throws "Unable to locate file in Vite manifest: resources/js/app.ts".
+21:# /public/build
+22-/public/hot
+23-/public/storage
+--
+39-
+40-# The live site builds into these and swaps the new build in whole (AppServiceProvider).
+tracked build files at HEAD: 350

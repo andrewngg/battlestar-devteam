@@ -84,6 +84,25 @@ if ($rules) {
         Check ($rules.Contains($needle)) "team-rules: $needle"
     }
     Check ($rules -notmatch '[\u4e00-\u9fff]') "team-rules is English-only"
+    Check ($rules.Contains("## Git and GitHub")) "team-rules: ## Git and GitHub"
+}
+
+Write-Host "github"
+$ghCfg = Read-Text (Join-Path $RepoRoot "config\github.yaml")
+Check ($null -ne $ghCfg) "config/github.yaml exists"
+if ($ghCfg) {
+    foreach ($key in @("login", "auth_method", "identity_name", "identity_email", "upstream", "fork", "base_branch", "model", "remote", "mode")) {
+        Check ($ghCfg -match ("(?m)^\s*" + [regex]::Escape($key) + ":")) "github.yaml: $key"
+    }
+    Check ($ghCfg -notmatch 'gh[pousr]_[A-Za-z0-9]{20,}') "github.yaml carries no token"
+    Check ($ghCfg -match "(?m)^\s*model:\s*(fork-pr|direct)\s*$") "github.yaml: model is fork-pr or direct"
+    Check ($ghCfg -match "(?m)^\s*mode:\s*(draft-auto|manual)\s*$") "github.yaml: pr mode is draft-auto or manual"
+    Check ($ghCfg -match "(?m)^projects:") "github.yaml: projects block"
+    Check ($ghCfg -match "(?m)^\s+\w+_repo:\s*\S+") "github.yaml: at least one project target"
+    Check ($ghCfg -match "(?m)^\s+\w+_base_branch:\s*\S+") "github.yaml: project base branch"
+}
+foreach ($rel in @("scripts\gh-doctor.ps1", "scripts\gh-ship.ps1")) {
+    Check (Test-Path -LiteralPath (Join-Path $RepoRoot $rel)) $rel
 }
 
 $hub = Read-Text (Join-Path $RepoRoot "config\hub.yaml")

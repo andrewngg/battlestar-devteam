@@ -1,0 +1,109 @@
+# QA Rev 2 - D2 provenance re-check (artefact defect)
+# node workforce-win11 - 2026-12-08 - static only
+# tree C:/Users/Admin/work/mylrmp2 - branch TC-001-003/gui-revamp - HEAD 4fd2bec8
+# base origin/irfan_dev = 64c153fa
+# All commands run by QA on the live tree; nothing added, staged, committed or checked out.
+
+## 1. Both patches are byte-identical to the live diff
+
+$ git diff origin/irfan_dev > live-origin.diff
+$ wc -c live-origin.diff
+27735 C:/Users/Admin/AppData/Local/hermes/cache/scratch/live-origin.diff
+
+$ sha256sum live-origin.diff 03-dev/mylrmp-tc001-003.patch 03-dev/mylrmp-tc001-003-vue.patch
+3c2c109621cd57bfb7d10fa833db2767cff6b3feaadeed840f358b3c54807f4c  live-origin.diff
+3c2c109621cd57bfb7d10fa833db2767cff6b3feaadeed840f358b3c54807f4c  mylrmp-tc001-003.patch
+3c2c109621cd57bfb7d10fa833db2767cff6b3feaadeed840f358b3c54807f4c  mylrmp-tc001-003-vue.patch
+
+$ diff -q mylrmp-tc001-003.patch mylrmp-tc001-003-vue.patch
+(no output) exit=0
+
+$ md5sum mylrmp-tc001-003.patch mylrmp-tc001-003-vue.patch
+a4d426a6c97d2656416e98449995f2d3  mylrmp-tc001-003.patch
+a4d426a6c97d2656416e98449995f2d3  mylrmp-tc001-003-vue.patch
+-> matches changeset.md "Patch / tree relationship" and CR r4 section 5.
+
+## 2. Reverse-apply on the delivered tree (the D2 test)
+
+$ git apply --check --reverse 03-dev/mylrmp-tc001-003.patch        -> exit 0
+$ git apply --check --reverse 03-dev/mylrmp-tc001-003-vue.patch    -> exit 0
+$ git apply --check          03-dev/mylrmp-tc001-003.patch         -> exit 1 (7 files:
+      config/mylrmp-modules.php:457, app.css:8454, IndustriLayout.vue:224,
+      OfficerLayout.vue:149, Industri/Dashboard.vue:151, PilihSyarikat.vue:32,
+      Officer/Dashboard.vue:190) - expected: the tree IS the post-image.
+Same two-state result as checks/patch-apply.txt.
+
+## 3. Stat records agree with the live diff (numbers identical)
+
+$ git diff origin/irfan_dev --stat
+ config/mylrmp-modules.php                     | 46 +++++++++++----------
+ resources/css/app.css                         | 49 ++++++++++++++++++++++
+ resources/js/Layouts/IndustriLayout.vue       | 59 +++++++++++++++++++++++++--
+ resources/js/Layouts/OfficerLayout.vue        |  6 +--
+ resources/js/Pages/Industri/Dashboard.vue     | 19 +++++++--
+ resources/js/Pages/Industri/PilihSyarikat.vue | 33 ++++++++++++++++++-
+ resources/js/Pages/Officer/Dashboard.vue      | 12 ++++--
+ 7 files changed, 188 insertions(+), 36 deletions(-)
+
+Both 03-dev/*.stat.txt files print the same per-file counts and the same 188/36 total
+(their number columns are padded differently - they were produced with git apply --stat -
+but every count is identical).
+
+## 4. File hashes and line counts vs changeset.md
+
+$ sha256sum <the 7 files> ; wc -l
+d2bdf0cfc7fbeed2...  583  config/mylrmp-modules.php          changeset: d2bdf0cfc7fbeed2 / 583
+567a07dcdf245a85... 8505  resources/css/app.css              changeset: 567a07dcdf245a85 / 8505
+43a65e8e7c482fde...  757  resources/js/Layouts/IndustriLayout.vue   43a65e8e7c482fde / 757
+e7ca0ae16744671a...  266  resources/js/Layouts/OfficerLayout.vue    e7ca0ae16744671a / 266
+77f8d6b004c13487...  253  resources/js/Pages/Industri/Dashboard.vue 77f8d6b004c13487 / 253
+62ad6ee2158acefc...   79  resources/js/Pages/Industri/PilihSyarikat.vue 62ad6ee2158acefc / 79
+fdfb24a54f0c5c1d...  270  resources/js/Pages/Officer/Dashboard.vue  fdfb24a54f0c5c1d / 270
+All 7 match the changeset table, including the line counts (Rev 1 nit N-a is closed:
+app.css is declared 8505 and measures 8505).
+
+## 5. Change-set membership / shape
+
+$ git status --porcelain -uall
+ M resources/css/app.css
+ M resources/js/Layouts/IndustriLayout.vue
+ M resources/js/Layouts/OfficerLayout.vue
+-> 3 modified, 0 staged, 0 untracked.
+
+$ git diff --name-status origin/irfan_dev
+M config/mylrmp-modules.php
+M resources/css/app.css
+M resources/js/Layouts/IndustriLayout.vue
+M resources/js/Layouts/OfficerLayout.vue
+M resources/js/Pages/Industri/Dashboard.vue
+M resources/js/Pages/Industri/PilihSyarikat.vue
+M resources/js/Pages/Officer/Dashboard.vue
+-> exactly the 7 approved paths; 0 under resources/views/, app/, routes/, database/.
+
+app.css vs origin/irfan_dev: 49 insertions, 0 deletions, 1 hunk (@@ -8454) - insertion-only
+inside the .rvp-* banner; baseline 480 block (app.css:7828-7834) untouched.
+
+## 6. Static check (independent run by QA, not read from the record)
+
+$ node 03-dev/checks/static-check.mjs
+ALL CHECKS PASSED                                              exit=0
+$ node 03-dev/checks/static-check.mjs --rev 4fd2bec8
+25 CHECK(S) FAILED                                             exit=1
+(the negative control fails on .hdr-cari, .status-talian, the sidebar set and rvp-sidebar,
+i.e. the check can fail where the amendment was missing)
+
+## 7. Documentation residue (nit, no artefact impact)
+
+- The TC-005 section of 03-dev/README.md (lines 224-256) is accurate: md5 a4d426a6..., 188/36,
+  supersedes the earlier topbar-only round.
+- The "Provenance artefacts (D2 resolved)" note at the top of the same file (lines 12-18) was
+  not refreshed: it still cites md5 a8a0c6a2a516696aad55d89d3cea686b and "164 insertions,
+  35 deletions", which describe the pre-widening round. It must not be quoted in the PR body.
+- 03-dev/checks/static-checks-tc001-003.txt and static-check-tc001-003.mjs are the legacy
+  records of that same superseded revision; checks/README.md points to the current
+  static-checks.txt / static-checks-negative-control.txt, but the legacy pair carries no
+  "superseded" label.
+
+Verdict: D2 is CLOSED on the binding criterion - both patches are byte-identical to
+git diff origin/irfan_dev and reverse-apply cleanly. The residue above is documentation-only
+(recorded as N-b); it cannot change the delivered bytes.

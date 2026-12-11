@@ -1,0 +1,26 @@
+# QA run-1a - gate 2: PHP gates on 88b150a4 (2026-12-08, node workforce-win11)
+PHP 8.3.37 (cli) (built: Nov 18 2026 00:57:04) (ZTS Visual C++ 2019 x64)
+## php -l on the only changed PHP file
+No syntax errors detected in config/mylrmp-modules.php
+
+## G2a php artisan test --filter=Navigasi
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m6 passed[39;22m[90m (138 assertions)[39m
+  [90mDuration:[39m [39m31.42s[39m
+
+
+## G2b php artisan test --filter=EjenSyarikatTest
+  [90mTests:[39m    [31;1m2 failed[39;22m[90m,[39m[39m [39m[32;1m5 passed[39;22m[90m (375 assertions)[39m
+  [90mDuration:[39m [39m9.54s[39m
+
+
+## G2c php artisan test --filter=BingkaiTugasTest
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (49 assertions)[39m
+  [90mDuration:[39m [39m2.94s[39m
+
+
+## G2d php artisan test tests/Feature/AgihanTeknikalTest.php (file alone)
+  [90mTests:[39m    [32;1m5 passed[39;22m[90m (224 assertions)[39m
+  [90mDuration:[39m [39m12.14s[39m
+

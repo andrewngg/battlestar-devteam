@@ -1,0 +1,272 @@
+{
+ "480": {
+  "vw": 480,
+  "vis": "visible",
+  "tf": "none",
+  "rect": [
+   0,
+   242
+  ],
+  "totalNodes": 21,
+  "rows": [
+   {
+    "sel": ".brand-anchor",
+    "w": 151,
+    "h": 44,
+    "txt": "myLRMPJabatan Pertania"
+   },
+   {
+    "sel": ".nav-a.active",
+    "w": 216,
+    "h": 44,
+    "txt": "\u25a3Papan Pemuka"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Permohonan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Produk"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3E-Lesen"
+   },
+   {
+    "sel": ".nav-a.nav-parent",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Lesen\u203a"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Pembekal"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Ejen"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Pembayaran"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Laporan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Notifikasi"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Bantuan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Profil"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Tetapan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Arkib"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Panduan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Hubungi"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Log Keluar"
+   },
+   {
+    "sel": ".sidebar-togol",
+    "w": 222,
+    "h": 44,
+    "txt": "Kecilkan menu"
+   }
+  ],
+  "minH": 44,
+  "minW": 151,
+  "bad": [],
+  "docW": 470,
+  "docClient": 470,
+  "backdrop": [
+   470,
+   844
+  ]
+ },
+ "390": {
+  "vw": 390,
+  "vis": "visible",
+  "tf": "none",
+  "rect": [
+   0,
+   242
+  ],
+  "totalNodes": 21,
+  "rows": [
+   {
+    "sel": ".brand-anchor",
+    "w": 151,
+    "h": 44,
+    "txt": "myLRMPJabatan Pertania"
+   },
+   {
+    "sel": ".nav-a.active",
+    "w": 216,
+    "h": 44,
+    "txt": "\u25a3Papan Pemuka"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Permohonan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Produk"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3E-Lesen"
+   },
+   {
+    "sel": ".nav-a.nav-parent",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Lesen\u203a"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Pembekal"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Ejen"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Pembayaran"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Laporan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Notifikasi"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Bantuan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Profil"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Tetapan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Arkib"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Panduan"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Hubungi"
+   },
+   {
+    "sel": ".nav-a",
+    "w": 220,
+    "h": 44,
+    "txt": "\u25a3Log Keluar"
+   },
+   {
+    "sel": ".sidebar-togol",
+    "w": 222,
+    "h": 44,
+    "txt": "Kecilkan menu"
+   }
+  ],
+  "minH": 44,
+  "minW": 151,
+  "bad": [],
+  "docW": 380,
+  "docClient": 380,
+  "backdrop": [
+   380,
+   844
+  ]
+ }
+}

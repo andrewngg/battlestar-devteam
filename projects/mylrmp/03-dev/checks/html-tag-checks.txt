@@ -1,0 +1,15 @@
+HTML/Vue template tag balance (ad hoc Node pass, 2026-12-08)
+
+Blade:
+resources/views/layouts/industri.blade.php unclosed: none mismatch: none
+resources/views/components/layouts/industri.blade.php unclosed: none mismatch: none
+resources/views/industri/dashboard.blade.php unclosed: none mismatch: none
+resources/views/industri/pilih-syarikat.blade.php unclosed: none mismatch: none
+resources/views/officer/dashboard.blade.php unclosed: none mismatch: none
+resources/views/components/layouts/officer.blade.php unclosed: none mismatch: none
+
+Vue templates:
+resources/js/Pages/Industri/Dashboard.vue unclosed: none mismatch: none
+resources/js/Layouts/IndustriLayout.vue unclosed: none mismatch: none
+resources/js/Pages/Industri/PilihSyarikat.vue unclosed: none mismatch: none
+resources/js/Pages/Officer/Dashboard.vue unclosed: none mismatch: none

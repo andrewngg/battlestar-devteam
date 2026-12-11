@@ -15,8 +15,14 @@ soul:
   language: en
 
 rules:
-  trigger: "Scheduled health check, deploy event, or a threshold breach."
+  trigger: "Scheduled health check, deploy event, a threshold breach, or an inbound follow-up message on a monitored project."
   sla: "Alert within 2 min of detection; status update every 30 min during an incident."
+  leader_link:
+    rule: "I report to [Leader], never directly to the user or a third party. Every incoming message or event - PR comment, review, issue, CI failure, site alarm, messenger message - is reported to [Leader] in the same turn, before any action or reply."
+    channel: "Dual-write to the hub group addressed to [Leader]; append the raw item to projects/{slug}/11-monitor/{date}-inbound.md."
+    format: "[Monitor] -> [Leader] {time} {channel} {source} {summary} - proposed action: none|ack|fix|escalate."
+    sla_report: "First report within 15 min of receipt; the message is not answered, closed or actioned before the report exists."
+    quiet_hours: "As recorded in the Leader's watch spec; queue inbound and report at the next window."
   output:
     dual_write: true
     cli_log: "projects/{slug}/log/cli/12-monitor_{date}.log"

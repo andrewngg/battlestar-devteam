@@ -1,0 +1,27 @@
+== industri_nav ==
+  tuples base=50 head=50 unique base=43 head=43
+  lost  -> []
+  gained-> []
+  IDENTICAL: True
+
+whole-file diff: 24	22	config/mylrmp-modules.php
+
+labels mentioned in the diff:
+    -                    'children' => array_map(fn ($k, $m) => ['label' => $m['label'], 'route' => 'elesen.luar', 'params' => ['modul' => $k], 'external'
+    -                        ['label' => 'Pertanyaan Awal Produk Bioaktif', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.pertanyaan'
+    -                        ['label' => 'Notifikasi Eksport', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.notifikasi_rc']],
+    -                        ['label' => 'Sokongan Eksport & Pelepasan Kastam', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.eksport
+    -                        ['label' => 'Permit Standard / Sampel / R&D', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.permit']],
+    -                        ['label' => 'Laporan Penggunaan R&D',  'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.laporan_rnd']],
+    -                        ['label' => 'Senarai Permohonan',      'route' => 'industri.spec.index',  'params' => ['module' => 'eimport']],
+    +                    'children' => array_map(fn ($k, $m) => ['label' => $m['label'], 'route' => 'elesen.luar', 'params' => ['modul' => $k], 'external'
+    +                        ['label' => 'Pertanyaan Awal Produk Bioaktif', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.pertanyaan'
+    +                        ['label' => 'Notifikasi Eksport', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.notifikasi_rc']],
+    +                        ['label' => 'Sokongan Eksport & Pelepasan Kastam', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.eksport
+    +                        ['label' => 'Permit Standard / Sampel / R&D', 'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.permit']],
+    +                        ['label' => 'Laporan Penggunaan R&D',  'route' => 'industri.spec.create', 'params' => ['type' => 'eimport.laporan_rnd']],
+    +                        ['label' => 'Senarai Permohonan',      'route' => 'industri.spec.index',  'params' => ['module' => 'eimport']],
+    -                ['label' => 'Pratonton Borang SRS', 'icon' => 'dokumen', 'route' => 'borang-srs.index', 'external' => true],
+    +                ['label' => 'Pratonton Borang SRS', 'icon' => 'dokumen', 'route' => 'borang-srs.index', 'external' => true],
+
+wrote C:/Users/Admin/battlestar-devteam/projects/mylrmp/05-qa/evidence/tc-001-004-r1/run1b/nav-audit.json

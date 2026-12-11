@@ -1,0 +1,105 @@
+Rev 4 KPI measurement - static harness, same method as Rev 3 (Chromium getBoundingClientRect/getComputedStyle)
+Harness: projects/mylrmp/05-qa/evidence/rev4-harness.html
+  loads the DELIVERY tree's real resources/css/app.css + the real IndustriLayout.vue <style> block;
+  body margin 0, .sidebar in flow at >=960 / off-canvas below (the app.css rule decides), .main-content
+  32/36px, 1400px filler under the KPI row so the 4px scrollbar is present, same DOM as Rev 3.
+Viewport: CDP Emulation.setDeviceMetricsOverride, innerWidth verified on every read.
+Label single-line width measured by an independent nowrap span with the label's own computed
+font-family/size/weight/letter-spacing/text-transform: 163.58px at every width (matches Rev 3).
+
+width | cols | card w (px)      | lbl heights | val top offsets | scrollW<=inner | verdict
+------+------+------------------+-------------+-----------------+----------------+--------
+1440  |    4 | 265.50 / 265.50 / 265.50 / 265.50 | 21, 21, 21, 21 | 58, 58, 58, 58  | True           | PASS
+1280  |    4 | 225.50 / 225.50 / 225.50 / 225.50 | 21, 21, 21, 21 | 58, 58, 58, 58  | True           | PASS
+1101  |    4 | 180.75 / 180.75 / 180.75 / 180.75 | 32, 21, 21, 21 | 69, 58, 58, 58  | True           | FAIL
+1100  |    2 | 377.00 / 377.00 / 377.00 / 377.00 | 21, 21, 21, 21 | 58, 58, 58, 58  | True           | PASS
+1024  |    2 | 339.00 / 339.00 / 339.00 / 339.00 | 21, 21, 21, 21 | 58, 58, 58, 58  | True           | PASS
+960   |    2 | 307.00 / 307.00 / 307.00 / 307.00 | 21, 21, 21, 21 | 58, 58, 58, 58  | True           | PASS
+480   |    2 | 211.00 / 211.00 / 211.00 / 211.00 | 21, 21, 21, 21 | 52, 52, 52, 52  | True           | PASS
+390   |    2 | 166.00 / 166.00 / 166.00 / 166.00 | 32, 21, 21, 21 | 63, 52, 52, 52  | True           | FAIL
+959   |    2 | 450.50 / 450.50 / 450.50 / 450.50 | 21, 21, 21, 21 | 58, 58, 58, 58  | True           | PASS
+768   |    2 | 355.00 / 355.00 / 355.00 / 355.00 | 21, 21, 21, 21 | 58, 58, 58, 58  | True           | PASS
+
+4-up band above 1100 (the round-5 rule stops at 1100):
+  1101: card 180.75 content 134.75 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1110: card 183.00 content 137.00 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1120: card 185.50 content 139.50 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1130: card 188.00 content 142.00 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1140: card 190.50 content 144.50 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1150: card 193.00 content 147.00 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1160: card 195.50 content 149.50 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1170: card 198.00 content 152.00 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1180: card 200.50 content 154.50 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  1200: card 205.50 content 159.50 | lblH [32, 21, 21, 21] | valOff [69, 58, 58, 58] | equal width True -> FAIL
+  -- behaviour changes here --
+  1240: card 215.50 content 169.50 | lblH [21, 21, 21, 21] | valOff [58, 58, 58, 58] | equal width True -> PASS
+  1280: card 225.50 content 179.50 | lblH [21, 21, 21, 21] | valOff [58, 58, 58, 58] | equal width True -> PASS
+
+Success criteria for the 960px re-measure (the item Rev 3 failed):
+  4 equal card widths in a 2x2 grid : [307, 307, 307, 307] -> PASS
+  .kpi-lbl heights equal per row    : row1 [21, 21] row2 [21, 21]
+  .kpi-val tops equal per row       : row1 [90, 90] row2 [273, 273]
+  no horizontal overflow            : scrollWidth 960 <= innerWidth 960 -> PASS
+
+Per-width detail from the JSON:
+== 1440px innerWidth=1440 clientWidth=1440 scrollWidth=1440 mq959=False mq960_1100=False sidebar=248px(static) row=1110px gap=16px mb=24px
+   grid-template-columns: 265.5px 265.5px 265.5px 265.5px
+   card1: w=265.5 h=167 contentW=219.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=265.5 h=167 contentW=219.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=38 chip=120.3x15 link=189.13x18
+   card3: w=265.5 h=167 contentW=219.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=265.5 h=167 contentW=219.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=18 chip=None link=None
+== 1280px innerWidth=1280 clientWidth=1280 scrollWidth=1280 mq959=False mq960_1100=False sidebar=248px(static) row=950px gap=16px mb=24px
+   grid-template-columns: 225.5px 225.5px 225.5px 225.5px
+   card1: w=225.5 h=185 contentW=179.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=225.5 h=185 contentW=179.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=56 chip=120.3x15 link=179.5x36
+   card3: w=225.5 h=185 contentW=179.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=225.5 h=185 contentW=179.5 lblH=21 valTop=90 off=58 font=42px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=18 chip=None link=None
+== 1101px innerWidth=1101 clientWidth=1101 scrollWidth=1101 mq959=False mq960_1100=False sidebar=248px(static) row=771px gap=16px mb=24px
+   grid-template-columns: 180.75px 180.75px 180.75px 180.75px
+   card1: w=180.75 h=185 contentW=134.75 lblH=32 valTop=101 off=69 font=42px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=180.75 h=185 contentW=134.75 lblH=21 valTop=90 off=58 font=42px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=56 chip=120.3x15 link=134.75x36
+   card3: w=180.75 h=185 contentW=134.75 lblH=21 valTop=90 off=58 font=42px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=180.75 h=185 contentW=134.75 lblH=21 valTop=90 off=58 font=42px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=36 chip=None link=None
+== 1100px innerWidth=1100 clientWidth=1100 scrollWidth=1100 mq959=False mq960_1100=True sidebar=248px(static) row=770px gap=16px mb=24px
+   grid-template-columns: 377px 377px
+   card1: w=377 h=147 contentW=331 lblH=21 valTop=90 off=58 font=42px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=377 h=147 contentW=331 lblH=21 valTop=90 off=58 font=42px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=18 chip=120.3x15 link=189.13x18
+   card3: w=377 h=147 contentW=331 lblH=21 valTop=253 off=58 font=42px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=377 h=147 contentW=331 lblH=21 valTop=253 off=58 font=42px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=18 chip=None link=None
+== 1024px innerWidth=1024 clientWidth=1024 scrollWidth=1024 mq959=False mq960_1100=True sidebar=248px(static) row=694px gap=16px mb=24px
+   grid-template-columns: 339px 339px
+   card1: w=339 h=167 contentW=293 lblH=21 valTop=90 off=58 font=42px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=339 h=167 contentW=293 lblH=21 valTop=90 off=58 font=42px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=38 chip=120.3x15 link=189.13x18
+   card3: w=339 h=147 contentW=293 lblH=21 valTop=273 off=58 font=42px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=339 h=147 contentW=293 lblH=21 valTop=273 off=58 font=42px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=18 chip=None link=None
+== 960px innerWidth=960 clientWidth=960 scrollWidth=960 mq959=False mq960_1100=True sidebar=248px(static) row=630px gap=16px mb=24px
+   grid-template-columns: 307px 307px
+   card1: w=307 h=167 contentW=261 lblH=21 valTop=90 off=58 font=42px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=307 h=167 contentW=261 lblH=21 valTop=90 off=58 font=42px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=38 chip=120.3x15 link=189.13x18
+   card3: w=307 h=147 contentW=261 lblH=21 valTop=273 off=58 font=42px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=307 h=147 contentW=261 lblH=21 valTop=273 off=58 font=42px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=18 chip=None link=None
+== 480px innerWidth=480 clientWidth=480 scrollWidth=480 mq959=True mq960_1100=False sidebar=248px(fixed) row=438px gap=16px mb=16px
+   grid-template-columns: 211px 211px
+   card1: w=211 h=161 contentW=177 lblH=21 valTop=72 off=52 font=32px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=211 h=161 contentW=177 lblH=21 valTop=72 off=52 font=32px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=56 chip=120.3x15 link=177x36
+   card3: w=211 h=123 contentW=177 lblH=21 valTop=249 off=52 font=32px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=211 h=123 contentW=177 lblH=21 valTop=249 off=52 font=32px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=18 chip=None link=None
+== 390px innerWidth=390 clientWidth=390 scrollWidth=390 mq959=True mq960_1100=False sidebar=248px(fixed) row=348px gap=16px mb=16px
+   grid-template-columns: 166px 166px
+   card1: w=166 h=161 contentW=132 lblH=32 valTop=83 off=63 font=32px colour=rgb(6, 27, 49) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card2: w=166 h=161 contentW=132 lblH=21 valTop=72 off=52 font=32px colour=rgb(67, 56, 202) top=3px solid rgb(79, 70, 229) foot=56 chip=120.3x15 link=132x36
+   card3: w=166 h=141 contentW=132 lblH=21 valTop=249 off=52 font=32px colour=rgb(0, 104, 55) top=3px solid rgba(0, 0, 0, 0) foot=None chip=None link=None
+   card4: w=166 h=141 contentW=132 lblH=21 valTop=249 off=52 font=32px colour=rgb(200, 30, 30) top=3px solid rgba(0, 0, 0, 0) foot=36 chip=None link=None
+
+Colour / border re-check (AC3 'primary visually distinct'):
+  1440/960/1100/480: primary value rgb(67,56,202), Diluluskan rgb(0,104,55), Ditolak rgb(200,30,30),
+  Jumlah rgb(6,27,49); primary card carries 3px solid rgb(79,70,229) on top, the other three a 3px
+  transparent reserved edge (no shift). Unchanged by round 5.
+
+Verdicts:
+  1440 PASS, 1280 PASS, 1240 PASS, 1218 PASS
+  1101..1217 FAIL - 4-up persists above the new rule: card 1 label wraps 21->32px and its value drops
+        to offset 69 while cards 2-4 stay at 58. Onset of the pass band is 1218px (card 209.5px at 1217
+        still wraps, 210px at 1218 does not).
+  1100 PASS (2-up 377px), 1024 PASS, 960 PASS (2x2, 307px), 959 PASS, 768 PASS, 480 PASS
+  390 FAIL - 2-up 166px cards leave 132px of content; card 1 label wraps 21->32px, value offset 63 vs 52.

@@ -1,0 +1,19 @@
+classes seen: 216
+total pass: 1825  total fail: 45
+
+  18  Tests\Feature\BorangSrsTest                          (of 37 tests)
+   6  Tests\Feature\EpayTest                               (of 6 tests)
+   4  Tests\Feature\ImportMypesticideDataTest              (of 5 tests)
+   3  Tests\Feature\MudahAlihAliranTest                    (of 11 tests)
+   3  Tests\Feature\PortalSmokeTest                        (of 3 tests)
+   2  Tests\Feature\IndustriNavTest                        (of 6 tests)
+   2  Tests\Feature\PublicDirectoryTest                    (of 4 tests)
+   1  Tests\Feature\InertiaPropsContractTest               (of 1 tests)
+   1  Tests\Feature\LicenceLifecycleTest                   (of 6 tests)
+   1  Tests\Feature\MaklumBalasTest                        (of 52 tests)
+   1  Tests\Feature\ModuleDashboardTest                    (of 4 tests)
+   1  Tests\Feature\ModuleSkeletonTest                     (of 6 tests)
+   1  Tests\Feature\MudahAlihLapanganTest                  (of 8 tests)
+   1  Tests\Feature\MyTasksTest                            (of 2 tests)
+
+FAIL classes in order: ['Tests\\Feature\\BorangSrsTest', 'Tests\\Feature\\EpayTest', 'Tests\\Feature\\ImportMypesticideDataTest', 'Tests\\Feature\\IndustriNavTest', 'Tests\\Feature\\InertiaPropsContractTest', 'Tests\\Feature\\LicenceLifecycleTest', 'Tests\\Feature\\MaklumBalasTest', 'Tests\\Feature\\ModuleDashboardTest', 'Tests\\Feature\\ModuleSkeletonTest', 'Tests\\Feature\\MudahAlihAliranTest', 'Tests\\Feature\\MudahAlihLapanganTest', 'Tests\\Feature\\MyTasksTest', 'Tests\\Feature\\PortalSmokeTest', 'Tests\\Feature\\PublicDirectoryTest']

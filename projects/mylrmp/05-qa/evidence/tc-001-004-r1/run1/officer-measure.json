@@ -1,0 +1,602 @@
+{
+ "1440": {
+  "innerWidth": 1440,
+  "clientW": 1440,
+  "scrollW": 1440,
+  "bodyScrollW": 1440,
+  "hScroll": false,
+  "sidebar": {
+   "w": 264,
+   "position": "static",
+   "display": "flex"
+  },
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-logo",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 743.16,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 600,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 61.53,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "navRowCount": 16,
+  "navMinH": 24,
+  "navMinW": 61.95,
+  "tileCount": 11,
+  "tilesVisible": 11,
+  "tileW": [
+   265.5,
+   265.5,
+   265.5,
+   265.5,
+   265.5,
+   265.5,
+   265.5,
+   265.5,
+   265.5,
+   265.5,
+   265.5
+  ],
+  "tileStats": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "gridCols": "265.5px 265.5px 265.5px 265.5px",
+  "statFontSizes": [
+   "28px",
+   "16px"
+  ]
+ },
+ "960": {
+  "innerWidth": 960,
+  "clientW": 960,
+  "scrollW": 960,
+  "bodyScrollW": 960,
+  "hScroll": false,
+  "sidebar": {
+   "w": 264,
+   "position": "static",
+   "display": "flex"
+  },
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-logo",
+    "w": 0,
+    "h": 0,
+    "disp": "none",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 46.53,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "navRowCount": 16,
+  "navMinH": 24,
+  "navMinW": 61.95,
+  "tileCount": 11,
+  "tilesVisible": 11,
+  "tileW": [
+   305,
+   305,
+   305,
+   305,
+   305,
+   305,
+   305,
+   305,
+   305,
+   305,
+   305
+  ],
+  "tileStats": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "gridCols": "305px 305px",
+  "statFontSizes": [
+   "28px",
+   "16px"
+  ]
+ },
+ "768": {
+  "innerWidth": 768,
+  "clientW": 768,
+  "scrollW": 768,
+  "bodyScrollW": 768,
+  "hScroll": false,
+  "sidebar": {
+   "w": 264,
+   "position": "fixed",
+   "display": "flex"
+  },
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-logo",
+    "w": 33.22,
+    "h": 24,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 41.02,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "notif-btn",
+    "w": 40,
+    "h": 40,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 46.53,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "navRowCount": 16,
+  "navMinH": 24,
+  "navMinW": 61.95,
+  "tileCount": 11,
+  "tilesVisible": 11,
+  "tileW": [
+   361,
+   361,
+   361,
+   361,
+   361,
+   361,
+   361,
+   361,
+   361,
+   361,
+   361
+  ],
+  "tileStats": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "gridCols": "361px 361px",
+  "statFontSizes": [
+   "28px",
+   "16px"
+  ]
+ },
+ "480": {
+  "innerWidth": 480,
+  "clientW": 480,
+  "scrollW": 480,
+  "bodyScrollW": 480,
+  "hScroll": false,
+  "sidebar": {
+   "w": 264,
+   "position": "fixed",
+   "display": "flex"
+  },
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-logo",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 44,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "notif-btn",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 46.53,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "navRowCount": 16,
+  "navMinH": 44,
+  "navMinW": 61.95,
+  "tileCount": 11,
+  "tilesVisible": 11,
+  "tileW": [
+   448,
+   448,
+   448,
+   448,
+   448,
+   448,
+   448,
+   448,
+   448,
+   448,
+   448
+  ],
+  "tileStats": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "gridCols": "448px",
+  "statFontSizes": [
+   "26px",
+   "16px"
+  ]
+ },
+ "390": {
+  "innerWidth": 390,
+  "clientW": 390,
+  "scrollW": 390,
+  "bodyScrollW": 390,
+  "hScroll": false,
+  "sidebar": {
+   "w": 264,
+   "position": "fixed",
+   "display": "flex"
+  },
+  "ctrls": [
+   {
+    "sel": "topbar-menu",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-logo",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "topbar-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "hdr-cari",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-oku",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-peta",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "btn-ghost hdr-soalan",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "status-talian",
+    "w": 107.8,
+    "h": 44,
+    "disp": "block",
+    "vis": "visible"
+   },
+   {
+    "sel": "notif-btn",
+    "w": 44,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   },
+   {
+    "sel": "prof-akaun",
+    "w": 46.53,
+    "h": 44,
+    "disp": "flex",
+    "vis": "visible"
+   }
+  ],
+  "navRowCount": 16,
+  "navMinH": 44,
+  "navMinW": 61.95,
+  "tileCount": 11,
+  "tilesVisible": 11,
+  "tileW": [
+   358,
+   358,
+   358,
+   358,
+   358,
+   358,
+   358,
+   358,
+   358,
+   358,
+   358
+  ],
+  "tileStats": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "gridCols": "358px",
+  "statFontSizes": [
+   "26px",
+   "16px"
+  ]
+ }
+}

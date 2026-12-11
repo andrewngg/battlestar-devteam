@@ -1,0 +1,170 @@
+{
+ "959": {
+  "w": 959,
+  "clientW": 959,
+  "scrollW": 959,
+  "cols": "450.5px 450.5px",
+  "sidebarPos": "fixed",
+  "sidebarW": 242,
+  "cards": [
+   {
+    "w": 450.5,
+    "h": 147,
+    "top": 160.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   },
+   {
+    "w": 450.5,
+    "h": 147,
+    "top": 160.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   },
+   {
+    "w": 450.5,
+    "h": 147,
+    "top": 323.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   },
+   {
+    "w": 450.5,
+    "h": 147,
+    "top": 323.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   }
+  ]
+ },
+ "768": {
+  "w": 768,
+  "clientW": 768,
+  "scrollW": 768,
+  "cols": "355px 355px",
+  "sidebarPos": "fixed",
+  "sidebarW": 242,
+  "cards": [
+   {
+    "w": 355,
+    "h": 167,
+    "top": 160.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   },
+   {
+    "w": 355,
+    "h": 167,
+    "top": 160.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   },
+   {
+    "w": 355,
+    "h": 147,
+    "top": 343.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   },
+   {
+    "w": 355,
+    "h": 147,
+    "top": 343.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 58
+   }
+  ]
+ },
+ "480": {
+  "w": 480,
+  "clientW": 480,
+  "scrollW": 480,
+  "cols": "211px 211px",
+  "sidebarPos": "fixed",
+  "sidebarW": 242,
+  "cards": [
+   {
+    "w": 211,
+    "h": 161,
+    "top": 152.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 52
+   },
+   {
+    "w": 211,
+    "h": 161,
+    "top": 152.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 52
+   },
+   {
+    "w": 211,
+    "h": 123,
+    "top": 329.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 52
+   },
+   {
+    "w": 211,
+    "h": 123,
+    "top": 329.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 52
+   }
+  ]
+ },
+ "390": {
+  "w": 390,
+  "clientW": 390,
+  "scrollW": 390,
+  "cols": "166px 166px",
+  "sidebarPos": "fixed",
+  "sidebarW": 242,
+  "cards": [
+   {
+    "w": 166,
+    "h": 161,
+    "top": 152.8,
+    "lblH": 32,
+    "lines": 2,
+    "valOffset": 63
+   },
+   {
+    "w": 166,
+    "h": 161,
+    "top": 152.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 52
+   },
+   {
+    "w": 166,
+    "h": 141,
+    "top": 329.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 52
+   },
+   {
+    "w": 166,
+    "h": 141,
+    "top": 329.8,
+    "lblH": 21,
+    "lines": 1,
+    "valOffset": 52
+   }
+  ]
+ }
+}

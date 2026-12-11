@@ -1,0 +1,82 @@
+Rev 5 - scope / provenance (round 6, clamp 960-1240px) - 2026-12-08 - node workforce-win11
+
+== 1. round-6 change under test (git diff, working tree)
+ resources/js/Layouts/IndustriLayout.vue | 4 ++++
+ 1 file changed, 4 insertions(+)
+diff --git a/resources/js/Layouts/IndustriLayout.vue b/resources/js/Layouts/IndustriLayout.vue
+index ef1236e9..b20f9b88 100644
+--- a/resources/js/Layouts/IndustriLayout.vue
++++ b/resources/js/Layouts/IndustriLayout.vue
+@@ -755,4 +755,8 @@ const iconFor = (name?: string | null): string => ICONS[name ?? ''] ?? ICONS.lis
+   /* Space budget: drop the search wrapper's reserved 16px at phone width. */
+   .industri-shell .topbar-cari { margin-right: 0; }
+ }
++/* 960-1240px: four KPI cards cannot hold a two-word Malay label beside the sidebar; CR R6 B1 - the sidebar leaves <230px cards above that, so go 2x2 early. */
++@media (max-width: 1240px) and (min-width: 960px) {
++  .industri-shell .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
++}
+ </style>
+
+== 2. delivery tree vs pristine baseline (diff -rq, node_modules/.git excluded)
+Files C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev/config/mylrmp-modules.php and C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev/config/mylrmp-modules.php differ
+Files C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev/resources/css/app.css and C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev/resources/css/app.css differ
+Files C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev/resources/js/Layouts/IndustriLayout.vue and C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev/resources/js/Layouts/IndustriLayout.vue differ
+Files C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev/resources/js/Layouts/OfficerLayout.vue and C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev/resources/js/Layouts/OfficerLayout.vue differ
+Files C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev/resources/js/Pages/Industri/Dashboard.vue and C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev/resources/js/Pages/Industri/Dashboard.vue differ
+Files C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev/resources/js/Pages/Industri/PilihSyarikat.vue and C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev/resources/js/Pages/Industri/PilihSyarikat.vue differ
+Files C:/Users/Admin/AppData/Local/Temp/pristine/mylrmp2-irfan_dev/resources/js/Pages/Officer/Dashboard.vue and C:/Users/Admin/Downloads/mylrmp2-irfan_dev/mylrmp2-irfan_dev/resources/js/Pages/Officer/Dashboard.vue differ
+paths: 7
+blade paths changed: 0
+backend paths changed (app/ routes/ database/): 0
+
+== 3. numstat vs baseline commit 64c153fa (the 7 delivered files)
+24	22	config/mylrmp-modules.php
+49	0	resources/css/app.css
+61	3	resources/js/Layouts/IndustriLayout.vue
+3	3	resources/js/Layouts/OfficerLayout.vue
+13	2	resources/js/Pages/Industri/Dashboard.vue
+31	2	resources/js/Pages/Industri/PilihSyarikat.vue
+9	3	resources/js/Pages/Officer/Dashboard.vue
+
+== 4. app.css additivity (baseline vs delivery bytes)
+baseline bytes=744395 delivery bytes=747503 delta=3108 prefix_identical=True
+append starts:  /* === TC-003 R3 revamp namespace (.rvp-*): additive, revertible as a block ===    Delete
+
+== 5. delivery tree == clone working tree (cmp, 7 files)
+  SAME resources/js/Layouts/IndustriLayout.vue
+  SAME resources/js/Layouts/OfficerLayout.vue
+  SAME resources/js/Pages/Industri/Dashboard.vue
+  SAME resources/js/Pages/Industri/PilihSyarikat.vue
+  SAME resources/js/Pages/Officer/Dashboard.vue
+  SAME resources/css/app.css
+  SAME config/mylrmp-modules.php
+
+== 6. delivered file hashes (sha256[:8]) and line counts
+  946f31a0  resources/js/Layouts/IndustriLayout.vue  762 lines
+  e7ca0ae1  resources/js/Layouts/OfficerLayout.vue  266 lines
+  22ee04dc  resources/js/Pages/Industri/Dashboard.vue  251 lines
+  62ad6ee2  resources/js/Pages/Industri/PilihSyarikat.vue  79 lines
+  fdfb24a5  resources/js/Pages/Officer/Dashboard.vue  270 lines
+  567a07dc  resources/css/app.css  8505 lines
+  d2bdf0cf  config/mylrmp-modules.php  583 lines
+
+== 7. git / PR state (the fix is NOT shipped)
+branch: fix/tc001-kpi-960   HEAD: 88b150a4
+working tree:
+ M resources/js/Layouts/IndustriLayout.vue
+?? qa-evidence/
+origin branches matching fix/*:
+42ffa7754cfea621d6e237ea560ca6725ddc65d3	refs/heads/fix/borang-srs-jajaran
+origin/irfan_dev: 88b150a4
+commits on branch above origin/irfan_dev: 0
+
+== 8. built bundle (public/build) staleness
+  -rw-r--r-- 1 Admin 197121 14439 2026-12-08_15:42:37 public/build/assets/IndustriLayout-CA0ylcNu.css
+  -rw-r--r-- 1 Admin 197121 45556 2026-12-08_16:03:20 resources/js/Layouts/IndustriLayout.vue
+  '1100px' occurrences in built IndustriLayout chunk: 0
+  '1240px' occurrences in built IndustriLayout chunk: 0
+  .kpi-row rules in built chunk:
+    .kpi-row{margin-bottom:var(--ruang-blok,28px);grid-template-columns:repeat(4,1fr);gap:16px;display:grid}
+    .kpi-row{margin-bottom:var(--ruang-blok,20px);grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .kpi-row .kpi{border-top-width:3px;border-top-color:#0000}
+    .kpi-row .kpi.kpi-utama{border-top-color:var(--el-biru);box-shadow:0 6px 16px -8px var(--shadow-blue,#32325d40), var(--el-bayang,var(--stripe-shadow-sm))}

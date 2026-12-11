@@ -1,0 +1,63 @@
+Fix round 3 verification - 2026-12-08 - branch TC-001-003/gui-revamp - HEAD 3a40ec1a (no commit)
+
+## 1. SFC compile (node @vue/compiler-sfc)
+SFC_OK resources/js/Layouts/IndustriLayout.vue
+SFC_OK resources/js/Pages/Industri/Dashboard.vue
+
+## 2. Specificity (new selector vs app.css override)
+(0,4,0) .portal-shell:is(.pegawai-shell, .industri-shell) .kpi-row .kpi
+(0,5,0) .portal-shell.industri-shell .kpi-row .kpi.kpi-utama
+
+## 3. Removed remap rules / banner / chip-in-label (expect no matches)
+NO_MATCH_OK
+--- Dashboard.vue KPI markup ---
+        <!-- KPI grid -->
+        <div class="kpi-row">
+            <div class="kpi">
+                <div class="kpi-lbl">{{ t('Jumlah Permohonan') }}</div>
+                <div class="kpi-val">{{ total }}</div>
+            </div>
+            <div class="kpi accent-blue kpi-utama">
+                <div class="kpi-lbl">{{ t('Dalam Proses') }}</div>
+                <div class="kpi-val v-blue">{{ dalamProses }}</div>
+                <div class="kpi-foot">
+                    <template v-if="tindakan.length > 0">
+                        <span class="kpi-chip">
+                            <svg width="12" height="12" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/>
+                            </svg>
+                            {{ t('PERLU TINDAKAN') }}
+                        </span>
+                        <Link href="/industri/permohonan" class="kpi-pautan">
+                            <strong>{{ tindakan.length }}</strong>&nbsp;{{ t('menunggu tindakan anda') }}
+                            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4"/>
+                            </svg>
+                        </Link>
+                    </template>
+                    <template v-else>
+                        {{ t('Tiada tindakan segera') }}
+                    </template>
+                </div>
+            </div>
+            <div class="kpi accent-brand">
+                <div class="kpi-lbl">{{ t('Diluluskan') }}</div>
+                <div class="kpi-val v-brand">{{ approved }}</div>
+            </div>
+            <div class="kpi accent-red">
+                <div class="kpi-lbl">{{ t('Ditolak') }}</div>
+                <div class="kpi-val v-red">{{ rejected }}</div>
+                <div v-if="rejected > 0" class="kpi-foot">{{ t('Semak sebab penolakan') }}</div>
+            </div>
+        </div>
+
+## 4. Working tree (build artefacts were already dirty before this round)
+ M public/build/manifest.json
+ M resources/js/Layouts/IndustriLayout.vue
+ M resources/js/Pages/Industri/Dashboard.vue
+?? public/build/assets/
+
+## 5. diff stat vs HEAD for the two SFCs
+ resources/js/Layouts/IndustriLayout.vue   | 14 ++++----------
+ resources/js/Pages/Industri/Dashboard.vue | 16 +++++++---------
+ 2 files changed, 11 insertions(+), 19 deletions(-)

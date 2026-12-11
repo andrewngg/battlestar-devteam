@@ -1,0 +1,3094 @@
+{
+ "1440": {
+  "vw": 1440,
+  "docW": 1430,
+  "docClient": 1430,
+  "mainScroll": 1162,
+  "mainClient": 1162,
+  "gridCols": "260.5px 260.5px 260.5px 260.5px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 260.5,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 260.5,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 260.5,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 260.5,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 1,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 491.55,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 167.44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 167
+ },
+ "1280": {
+  "vw": 1280,
+  "docW": 1270,
+  "docClient": 1270,
+  "mainScroll": 1002,
+  "mainClient": 1002,
+  "gridCols": "220.5px 220.5px 220.5px 220.5px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 220.5,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 220.5,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 220.5,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 220.5,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 1,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 331.55,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 167.44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 185
+ },
+ "1241": {
+  "vw": 1241,
+  "docW": 1231,
+  "docClient": 1231,
+  "mainScroll": 963,
+  "mainClient": 963,
+  "gridCols": "210.75px 210.75px 210.75px 210.75px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 210.75,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 210.75,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 210.75,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 210.75,
+    "h": 185,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 1,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 425.98,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 185
+ },
+ "1240": {
+  "vw": 1240,
+  "docW": 1230,
+  "docClient": 1230,
+  "mainScroll": 962,
+  "mainClient": 962,
+  "gridCols": "437px 437px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 437,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 437,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 437,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 437,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 424.98,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 310
+ },
+ "1200": {
+  "vw": 1200,
+  "docW": 1190,
+  "docClient": 1190,
+  "mainScroll": 922,
+  "mainClient": 922,
+  "gridCols": "417px 417px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 417,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 417,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 417,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 417,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 384.98,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 310
+ },
+ "1101": {
+  "vw": 1101,
+  "docW": 1091,
+  "docClient": 1091,
+  "mainScroll": 823,
+  "mainClient": 823,
+  "gridCols": "367.5px 367.5px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 367.5,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 367.5,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 367.5,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 367.5,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 285.98,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 310
+ },
+ "1100": {
+  "vw": 1100,
+  "docW": 1090,
+  "docClient": 1090,
+  "mainScroll": 822,
+  "mainClient": 822,
+  "gridCols": "367px 367px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 367,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 367,
+    "h": 147,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 367,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 367,
+    "h": 147,
+    "top": 267,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 284.98,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 310
+ },
+ "1024": {
+  "vw": 1024,
+  "docW": 1014,
+  "docClient": 1014,
+  "mainScroll": 746,
+  "mainClient": 746,
+  "gridCols": "329px 329px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 329,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 329,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 329,
+    "h": 147,
+    "top": 287,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 329,
+    "h": 147,
+    "top": 287,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 208.98,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 330
+ },
+ "960": {
+  "vw": 960,
+  "docW": 950,
+  "docClient": 950,
+  "mainScroll": 682,
+  "mainClient": 682,
+  "gridCols": "297px 297px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 297,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 297,
+    "h": 167,
+    "top": 104,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 297,
+    "h": 147,
+    "top": 287,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 297,
+    "h": 147,
+    "top": 287,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 330
+ },
+ "959": {
+  "vw": 959,
+  "docW": 949,
+  "docClient": 949,
+  "mainScroll": 923,
+  "mainClient": 923,
+  "gridCols": "437.5px 437.5px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 437.5,
+    "h": 147,
+    "top": 92,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 437.5,
+    "h": 147,
+    "top": 92,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 437.5,
+    "h": 147,
+    "top": 255,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 437.5,
+    "h": 147,
+    "top": 255,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 310
+ },
+ "768": {
+  "vw": 768,
+  "docW": 758,
+  "docClient": 758,
+  "mainScroll": 732,
+  "mainClient": 732,
+  "gridCols": "342px 342px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 342,
+    "h": 167,
+    "top": 92,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 342,
+    "h": 167,
+    "top": 92,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 342,
+    "h": 147,
+    "top": 275,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 342,
+    "h": 147,
+    "top": 275,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 58,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 90.78,
+    "h": 40,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 174.23,
+    "h": 40,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 226,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 230,
+     "h": 34,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 230,
+     "h": 37,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 330
+ },
+ "480": {
+  "vw": 480,
+  "docW": 470,
+  "docClient": 470,
+  "mainScroll": 444,
+  "mainClient": 444,
+  "gridCols": "198px 198px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 198,
+    "h": 161,
+    "top": 92,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 52,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 198,
+    "h": 161,
+    "top": 92,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 52,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 198,
+    "h": 123,
+    "top": 269,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 52,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 198,
+    "h": 123,
+    "top": 269,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 52,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 44,
+    "h": 44,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 44,
+    "h": 44,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 19,
+   "rows": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 44,
+     "tag": "a",
+     "txt": "myLRMPJabatan Pertanian"
+    },
+    {
+     "sel": ".nav-a.active",
+     "w": 216,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Papan Pemuka"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Permohonan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Produk"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3E-Lesen"
+    },
+    {
+     "sel": ".nav-a.nav-parent",
+     "w": 220,
+     "h": 44,
+     "tag": "button",
+     "txt": "\u25a3Lesen\u203a"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Pembekal"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Ejen"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Pembayaran"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Laporan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Notifikasi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Bantuan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Profil"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Tetapan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Arkib"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Panduan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Hubungi"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 220,
+     "h": 44,
+     "tag": "a",
+     "txt": "\u25a3Log Keluar"
+    },
+    {
+     "sel": ".sidebar-togol",
+     "w": 222,
+     "h": 44,
+     "tag": "button",
+     "txt": "Kecilkan menu"
+    }
+   ]
+  },
+  "rowH": 300
+ },
+ "390": {
+  "vw": 390,
+  "docW": 380,
+  "docClient": 380,
+  "mainScroll": 354,
+  "mainClient": 354,
+  "gridCols": "153px 153px",
+  "gap": "16px",
+  "cards": [
+   {
+    "w": 153,
+    "h": 187,
+    "top": 92,
+    "labelH": 32,
+    "labelLines": 2,
+    "valOffset": 63,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 153,
+    "h": 187,
+    "top": 92,
+    "labelH": 32,
+    "labelLines": 2,
+    "valOffset": 63,
+    "valFont": "16px",
+    "borderTop": "rgb(79, 70, 229)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 153,
+    "h": 141,
+    "top": 295,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 52,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 153,
+    "h": 141,
+    "top": 295,
+    "labelH": 21,
+    "labelLines": 1,
+    "valOffset": 52,
+    "valFont": "16px",
+    "borderTop": "rgba(0, 0, 0, 0)/3px",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "rows": 2,
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".hdr-soalan",
+    "w": 44,
+    "h": 44,
+    "tag": "a",
+    "txt": "Soalan"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".btn-primary",
+    "w": 44,
+    "h": 44,
+    "tag": "a",
+    "txt": "Buat Permohonan"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 44,
+    "h": 44,
+    "tag": "button",
+    "txt": "Akaun"
+   }
+  ],
+  "sidebar": {
+   "n": 0,
+   "rows": []
+  },
+  "rowH": 344
+ }
+}

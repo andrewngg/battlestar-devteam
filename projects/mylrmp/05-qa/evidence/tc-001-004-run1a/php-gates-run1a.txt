@@ -1,0 +1,28 @@
+=== navigasi ===
+
+  [30;43;1m WARN [39;49;22m[39m Tests\Feature\NavigasiTest[39m
+  [32;1m✓[39;22m[90m [39m[90mevery link a role is shown opens for that role[39m[90m                                                             [39m [90m23.65s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma page under a module the officer cannot open keeps only the tabs they can[39m[90m                                  [39m [90m0.18s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe module bar says what the module is for and groups its pages[39m[90m                                             [39m [90m0.16s[39m  
+  [33;1m-[39;22m[90m [39m[90ma card that opens a draft screen or another module stays off the sidebar[39m[90m [39m[33m→ No module card opens a draft scr[39m[90m…[39m [90m0.10s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer sidebar lists the modules a role may open with their pages grouped[39m[90m                              [39m [90m0.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe e lesen module gives way to a link to each e lesen module[39m[90m                                               [39m [90m0.47s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma penilai teknikal of unit toksikologi has i monitoring in the sidebar with the poisoning case reports only[39m[90m [39m [90m1.07s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m6 passed[39;22m[90m (138 assertions)[39m
+  [90mDuration:[39m [39m27.00s[39m
+
+NAV_EXIT=0
+=== agihan notification test ===
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\AgihanTeknikalTest[39m
+  [32;1m✓[39;22m[90m [39m[90mthe system gives each unit to the evaluator with the fewest open parts and the oldest last assignment on a[39m[90m… [39m [90m2.11s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma unit with no evaluator waits for its ketua unit and an older application stays open to every evaluator[39m[90m    [39m [90m0.45s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery role takes its turn in both rounds with separate accounts[39m[90m                                             [39m [90m3.26s[39m  
+  [32;1m✓[39;22m[90m [39m[90mone reviewer account that switches role takes the part from the demo account and walks the loop[39m[90m             [39m [90m2.84s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe super admin works on any part and a part taken over stays with the evaluators while a stage moved by ha[39m[90m…[39m [90m0.41s[39m  
+
+  [90mTests:[39m    [32;1m5 passed[39;22m[90m (224 assertions)[39m
+  [90mDuration:[39m [39m9.39s[39m
+
+AGIHAN_EXIT=0

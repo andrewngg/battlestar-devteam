@@ -1,0 +1,822 @@
+{
+ "1440": {
+  "vw": 1440,
+  "docW": 1430,
+  "docClient": 1430,
+  "main": [
+   1140,
+   1140
+  ],
+  "sidebar": {
+   "vis": "visible",
+   "x": 8,
+   "w": 264,
+   "n": 16,
+   "minH": 35,
+   "bad": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "txt": "myLRMPJabatan Pertan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 1"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 2"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 3"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 4"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 5"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 6"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 7"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 8"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 9"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 10"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 11"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 12"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 13"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 14"
+    }
+   ]
+  },
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 600,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 53,
+    "h": 44,
+    "txt": "Akaun"
+   }
+  ],
+  "tbBad": [
+   {
+    "sel": ".hdr-cari",
+    "w": 600,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   }
+  ],
+  "gridCols": "256.5px 256.5px 256.5px 256.5px",
+  "gridDisp": "grid",
+  "tiles": 11,
+  "tileW": [
+   256.5
+  ],
+  "tileH": [
+   202
+  ],
+  "tileRows": 3
+ },
+ "1024": {
+  "vw": 1024,
+  "docW": 1014,
+  "docClient": 1014,
+  "main": [
+   724,
+   724
+  ],
+  "sidebar": {
+   "vis": "visible",
+   "x": 8,
+   "w": 264,
+   "n": 16,
+   "minH": 35,
+   "bad": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "txt": "myLRMPJabatan Pertan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 1"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 2"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 3"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 4"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 5"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 6"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 7"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 8"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 9"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 10"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 11"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 12"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 13"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 14"
+    }
+   ]
+  },
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 372.69,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "txt": "Akaun"
+   }
+  ],
+  "tbBad": [
+   {
+    "sel": ".hdr-cari",
+    "w": 372.69,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "txt": "Akaun"
+   }
+  ],
+  "gridCols": "152.5px 152.5px 152.5px 152.5px",
+  "gridDisp": "grid",
+  "tiles": 11,
+  "tileW": [
+   152.5
+  ],
+  "tileH": [
+   222.25
+  ],
+  "tileRows": 3
+ },
+ "960": {
+  "vw": 960,
+  "docW": 950,
+  "docClient": 950,
+  "main": [
+   660,
+   660
+  ],
+  "sidebar": {
+   "vis": "visible",
+   "x": 8,
+   "w": 264,
+   "n": 16,
+   "minH": 35,
+   "bad": [
+    {
+     "sel": ".brand-anchor",
+     "w": 151,
+     "h": 38,
+     "txt": "myLRMPJabatan Pertan"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 1"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 2"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 3"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 4"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 5"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 6"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 7"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 8"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 9"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 10"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 11"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 12"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 13"
+    },
+    {
+     "sel": ".nav-a",
+     "w": 276,
+     "h": 35,
+     "txt": "\u25a3Item 14"
+    }
+   ]
+  },
+  "topbar": [
+   {
+    "sel": ".hdr-cari",
+    "w": 40,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "txt": "Akaun"
+   }
+  ],
+  "tbBad": [
+   {
+    "sel": ".hdr-cari",
+    "w": 40,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "txt": "Akaun"
+   }
+  ],
+  "gridCols": "287px 287px",
+  "gridDisp": "grid",
+  "tiles": 11,
+  "tileW": [
+   287
+  ],
+  "tileH": [
+   181.75,
+   202
+  ],
+  "tileRows": 6
+ },
+ "768": {
+  "vw": 768,
+  "docW": 758,
+  "docClient": 758,
+  "main": [
+   732,
+   732
+  ],
+  "sidebar": {
+   "vis": "hidden",
+   "x": -264,
+   "w": 264,
+   "n": 0,
+   "minH": null,
+   "bad": []
+  },
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 40,
+    "h": 40,
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 40,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "txt": "Akaun"
+   },
+   {
+    "sel": ".topbar-logo",
+    "w": 40.44,
+    "h": 21,
+    "txt": "myLRMP"
+   }
+  ],
+  "tbBad": [
+   {
+    "sel": ".topbar-menu",
+    "w": 40,
+    "h": 40,
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 40,
+    "h": 40,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 40,
+    "h": 40,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 40,
+    "h": 40,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 40,
+    "h": 40,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 38,
+    "h": 44,
+    "txt": "Akaun"
+   },
+   {
+    "sel": ".topbar-logo",
+    "w": 40.44,
+    "h": 21,
+    "txt": "myLRMP"
+   }
+  ],
+  "gridCols": "343px 343px",
+  "gridDisp": "grid",
+  "tiles": 11,
+  "tileW": [
+   343
+  ],
+  "tileH": [
+   181.75
+  ],
+  "tileRows": 6
+ },
+ "480": {
+  "vw": 480,
+  "docW": 470,
+  "docClient": 470,
+  "main": [
+   444,
+   444
+  ],
+  "sidebar": {
+   "vis": "hidden",
+   "x": -264,
+   "w": 264,
+   "n": 0,
+   "minH": null,
+   "bad": []
+  },
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 44,
+    "h": 44,
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 44,
+    "h": 44,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 44,
+    "h": 44,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 44,
+    "h": 44,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 44,
+    "h": 44,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 44,
+    "h": 44,
+    "txt": "Akaun"
+   },
+   {
+    "sel": ".topbar-logo",
+    "w": 44,
+    "h": 44,
+    "txt": "myLRMP"
+   }
+  ],
+  "tbBad": [],
+  "gridCols": "412px",
+  "gridDisp": "grid",
+  "tiles": 11,
+  "tileW": [
+   412
+  ],
+  "tileH": [
+   181.75
+  ],
+  "tileRows": 11
+ },
+ "390": {
+  "vw": 390,
+  "docW": 380,
+  "docClient": 380,
+  "main": [
+   354,
+   354
+  ],
+  "sidebar": {
+   "vis": "hidden",
+   "x": -264,
+   "w": 264,
+   "n": 0,
+   "minH": null,
+   "bad": []
+  },
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 44,
+    "h": 44,
+    "txt": "Buka menu"
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 44,
+    "h": 44,
+    "txt": "Cari"
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 44,
+    "h": 44,
+    "txt": "Aksesibiliti"
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 44,
+    "h": 44,
+    "txt": "Peta aliran"
+   },
+   {
+    "sel": ".btn-ghost.notif-btn",
+    "w": 44,
+    "h": 44,
+    "txt": "Notifikasi"
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 44,
+    "h": 44,
+    "txt": "Akaun"
+   },
+   {
+    "sel": ".topbar-logo",
+    "w": 44,
+    "h": 44,
+    "txt": "myLRMP"
+   }
+  ],
+  "tbBad": [],
+  "gridCols": "322px",
+  "gridDisp": "grid",
+  "tiles": 11,
+  "tileW": [
+   322
+  ],
+  "tileH": [
+   181.75
+  ],
+  "tileRows": 11
+ },
+ "drawer_open": {
+  "480": {
+   "vis": "visible",
+   "tf": "none",
+   "n": 16,
+   "minH": 44,
+   "bad": [],
+   "docW": 470,
+   "docClient": 470
+  },
+  "390": {
+   "vis": "visible",
+   "tf": "none",
+   "n": 16,
+   "minH": 44,
+   "bad": [],
+   "docW": 380,
+   "docClient": 380
+  }
+ }
+}

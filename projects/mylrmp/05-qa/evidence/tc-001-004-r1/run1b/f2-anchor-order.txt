@@ -1,0 +1,28 @@
+== F-2 anchor-order audit on build 5fb318e5 ==
+-- anchors (Skrin:) in resources/css/app.css --
+8492:/* ═══ Skrin: papan pemuka pegawai ═══ */
+8494:/* ═══ Skrin: peti masuk ═══ */
+8496:/* ═══ Skrin: pra-semak ═══ */
+8498:/* ═══ Skrin: papan pemuka syarikat ═══ */
+8500:/* ═══ Skrin: Borang A ═══ */
+8502:/* ═══ Skrin: jawab kuiri ═══ */
+8504:/* ═══ Skrin: Semakan Teknikal ═══ */
+8506:/* ═══ Skrin: Penilaian Label ═══ */
+-- rvp banner start --
+8443:/* === TC-003 R3 revamp namespace (.rvp-*): additive, revertible as a block ===
+8444:   Delete this block and the rvp-* template classes to revert. No .portal-shell
+8447:   KPI 28px > secondary 16px), Q8 (.rvp-* namespace), AC6 (44px at 480px). */
+8448:.rvp-nav .nav-parent { padding: 7px 12px; min-height: 40px; }
+8449:.rvp-nav .nav-nama   { font-size: 14px; font-weight: 600; }
+
+-- tail 8 lines --
+
+/* ═══ Skrin: Borang A ═══ */
+
+/* ═══ Skrin: jawab kuiri ═══ */
+
+/* ═══ Skrin: Semakan Teknikal ═══ */
+
+/* ═══ Skrin: Penilaian Label ═══ */
+
+-- git blame of banner first line --

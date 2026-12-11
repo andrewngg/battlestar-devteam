@@ -1,0 +1,100 @@
+{
+ "959": {
+  "innerWidth": 959,
+  "scrollWidth": 959,
+  "clientWidth": 959,
+  "mq959": true,
+  "mq960_1100": false,
+  "sidebar": 248,
+  "sidebarPos": "fixed",
+  "cols": "450.5px 450.5px",
+  "rowW": 917,
+  "cards": [
+   {
+    "i": 1,
+    "w": 450.5,
+    "h": 147,
+    "lblH": 21,
+    "valTop": 78,
+    "valOff": 58,
+    "font": "42px"
+   },
+   {
+    "i": 2,
+    "w": 450.5,
+    "h": 147,
+    "lblH": 21,
+    "valTop": 78,
+    "valOff": 58,
+    "font": "42px"
+   },
+   {
+    "i": 3,
+    "w": 450.5,
+    "h": 147,
+    "lblH": 21,
+    "valTop": 241,
+    "valOff": 58,
+    "font": "42px"
+   },
+   {
+    "i": 4,
+    "w": 450.5,
+    "h": 147,
+    "lblH": 21,
+    "valTop": 241,
+    "valOff": 58,
+    "font": "42px"
+   }
+  ]
+ },
+ "768": {
+  "innerWidth": 768,
+  "scrollWidth": 768,
+  "clientWidth": 768,
+  "mq959": true,
+  "mq960_1100": false,
+  "sidebar": 248,
+  "sidebarPos": "fixed",
+  "cols": "355px 355px",
+  "rowW": 726,
+  "cards": [
+   {
+    "i": 1,
+    "w": 355,
+    "h": 167,
+    "lblH": 21,
+    "valTop": 78,
+    "valOff": 58,
+    "font": "42px"
+   },
+   {
+    "i": 2,
+    "w": 355,
+    "h": 167,
+    "lblH": 21,
+    "valTop": 78,
+    "valOff": 58,
+    "font": "42px"
+   },
+   {
+    "i": 3,
+    "w": 355,
+    "h": 147,
+    "lblH": 21,
+    "valTop": 261,
+    "valOff": 58,
+    "font": "42px"
+   },
+   {
+    "i": 4,
+    "w": 355,
+    "h": 147,
+    "lblH": 21,
+    "valTop": 261,
+    "valOff": 58,
+    "font": "42px"
+   }
+  ]
+ }
+}

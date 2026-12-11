@@ -1,0 +1,312 @@
+{
+ "480": {
+  "vw": 480,
+  "docW": 480,
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".notif-btn",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".topbar-right > .btn-primary",
+    "w": 44,
+    "h": 44
+   }
+  ],
+  "kpi": [
+   {
+    "w": 211,
+    "top": 0,
+    "h": 170.8,
+    "borderTop": "3px solid rgba(0, 0, 0, 0)",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 211,
+    "top": 0,
+    "h": 170.8,
+    "borderTop": "3px solid rgb(79, 70, 229)",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 211,
+    "top": 186.8,
+    "h": 126.6,
+    "borderTop": "3px solid rgba(0, 0, 0, 0)",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 211,
+    "top": 186.8,
+    "h": 126.6,
+    "borderTop": "3px solid rgba(0, 0, 0, 0)",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "sidebar": [
+   {
+    "t": "Papan Pemuka",
+    "w": 216,
+    "h": 44
+   },
+   {
+    "t": "RACUN\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "e-Iklan\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "e-Lesen LRMP\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "i-Services\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "BAJA\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Semua Permohonan",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Semua Lesen",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Rekod Pemeriksaa",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Notifikasi\n25",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Profil Syarikat",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Ejen Syarikat",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Bayaran Dalam Ta",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Temujanji Pelang",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Pratonton Borang",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Aplikasi Mudah A",
+    "w": 220,
+    "h": 44
+   }
+  ],
+  "chip": "PERLU TINDAKAN\n8\n\u00a0menunggu tindakan anda",
+  "drawer": true
+ },
+ "390": {
+  "vw": 390,
+  "docW": 390,
+  "topbar": [
+   {
+    "sel": ".topbar-menu",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".hdr-cari",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".hdr-oku",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".hdr-peta",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".notif-btn",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".prof-akaun",
+    "w": 44,
+    "h": 44
+   },
+   {
+    "sel": ".topbar-right > .btn-primary",
+    "w": 44,
+    "h": 44
+   }
+  ],
+  "kpi": [
+   {
+    "w": 166,
+    "top": 0,
+    "h": 170.8,
+    "borderTop": "3px solid rgba(0, 0, 0, 0)",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 166,
+    "top": 0,
+    "h": 170.8,
+    "borderTop": "3px solid rgb(79, 70, 229)",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 166,
+    "top": 186.8,
+    "h": 148.2,
+    "borderTop": "3px solid rgba(0, 0, 0, 0)",
+    "bg": "rgb(255, 255, 255)"
+   },
+   {
+    "w": 166,
+    "top": 186.8,
+    "h": 148.2,
+    "borderTop": "3px solid rgba(0, 0, 0, 0)",
+    "bg": "rgb(255, 255, 255)"
+   }
+  ],
+  "sidebar": [
+   {
+    "t": "Papan Pemuka",
+    "w": 216,
+    "h": 44
+   },
+   {
+    "t": "RACUN\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "e-Iklan\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "e-Lesen LRMP\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "i-Services\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "BAJA\n\u203a",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Semua Permohonan",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Semua Lesen",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Rekod Pemeriksaa",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Notifikasi\n25",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Profil Syarikat",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Ejen Syarikat",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Bayaran Dalam Ta",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Temujanji Pelang",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Pratonton Borang",
+    "w": 220,
+    "h": 44
+   },
+   {
+    "t": "Aplikasi Mudah A",
+    "w": 220,
+    "h": 44
+   }
+  ],
+  "chip": "PERLU TINDAKAN\n8\n\u00a0menunggu tindakan anda",
+  "drawer": true
+ }
+}

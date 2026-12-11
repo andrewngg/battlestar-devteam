@@ -1,0 +1,40 @@
+# PHP gates — independent execution, 2026-12-08T17:11:48+08:00, HEAD 763795fa
+
+## php -v
+PHP 8.3.37 (cli) (built: Nov 18 2026 00:57:04) (ZTS Visual C++ 2019 x64)
+
+## php -l config/mylrmp-modules.php
+No syntax errors detected in config/mylrmp-modules.php
+
+## G2a php artisan test --filter=Navigasi
+  [32;1m✓[39;22m[90m [39m[90ma page under a module the officer cannot open keeps only the tabs they can[39m[90m                                  [39m [90m0.37s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe module bar says what the module is for and groups its pages[39m[90m                                             [39m [90m0.25s[39m  
+  [33;1m-[39;22m[90m [39m[90ma card that opens a draft screen or another module stays off the sidebar[39m[90m [39m[33m→ No module card opens a draft scr[39m[90m…[39m [90m0.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe officer sidebar lists the modules a role may open with their pages grouped[39m[90m                              [39m [90m0.29s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe e lesen module gives way to a link to each e lesen module[39m[90m                                               [39m [90m0.58s[39m  
+  [32;1m✓[39;22m[90m [39m[90ma penilai teknikal of unit toksikologi has i monitoring in the sidebar with the poisoning case reports only[39m[90m [39m [90m1.72s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m6 passed[39;22m[90m (138 assertions)[39m
+  [90mDuration:[39m [39m37.40s[39m
+
+
+## G2b php artisan test --filter=EjenSyarikatTest
+  [90mTests:[39m    [32;1m7 passed[39;22m[90m (465 assertions)[39m
+  [90mDuration:[39m [39m10.17s[39m
+
+
+## G2c php artisan test --filter=BingkaiTugasTest
+  [33;1m-[39;22m[90m [39m[90mevery part draws as designed[39m[90m [39m[33m→ node is not installed[39m[90m                                                        [39m [90m0.57s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe stylesheet ends with one empty anchor per screen in order[39m[90m                                               [39m [90m0.13s[39m  
+  [32;1m✓[39;22m[90m [39m[90mevery word the parts write has an english line[39m[90m                                                              [39m [90m0.12s[39m  
+  [32;1m✓[39;22m[90m [39m[90meach part says how to use it and keeps its looks in the stylesheet[39m[90m                                          [39m [90m0.14s[39m  
+  [32;1m✓[39;22m[90m [39m[90mthe old rail and the form dialog keep working for their users[39m[90m                                               [39m [90m0.15s[39m  
+
+  [90mTests:[39m    [33;1m1 skipped[39;22m[90m,[39m[39m [39m[32;1m4 passed[39;22m[90m (49 assertions)[39m
+  [90mDuration:[39m [39m2.07s[39m
+
+
+## G2d php artisan test tests/Feature/AgihanTeknikalTest.php (F-1 alone)
+  [90mTests:[39m    [32;1m5 passed[39;22m[90m (224 assertions)[39m
+  [90mDuration:[39m [39m12.70s[39m
+

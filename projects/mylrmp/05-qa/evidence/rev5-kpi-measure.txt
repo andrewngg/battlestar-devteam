@@ -1,0 +1,141 @@
+Rev 5 - KPI geometry, round 6 (clamp 960-1240px). Harness rev5-shell.html
+delivery app.css + extracted IndustriLayout.vue <style>; sidebar 242px in flow (242-1240), off-canvas below 960.
+
+width  cols  card widths (px)            heights          .kpi-lbl  lines  .kpi-val offset  row tops (px)        scrollW<=innerW  AC3
+-------------------------------------------------------------------------------------------------------------------------------------
+1440   4     267.00 267.00 267.00 267.00 167/167/167/167 21/21/21/21 1/1/1/1 58/58/58/58      172.8/172.8/172.8/172.8 True             PASS
+1241   4     217.25 217.25 217.25 217.25 185/185/185/185 21/21/21/21 1/1/1/1 58/58/58/58      172.8/172.8/172.8/172.8 True             PASS
+1240   2     450.00 450.00 450.00 450.00 147/147/147/147 21/21/21/21 1/1/1/1 58/58/58/58      172.8/172.8/335.8/335.8 True             PASS
+1101   2     380.50 380.50 380.50 380.50 147/147/147/147 21/21/21/21 1/1/1/1 58/58/58/58      172.8/172.8/335.8/335.8 True             PASS
+960    2     310.00 310.00 310.00 310.00 167/167/147/147 21/21/21/21 1/1/1/1 58/58/58/58      172.8/172.8/355.8/355.8 True             PASS
+959    2     450.50 450.50 450.50 450.50 147/147/147/147 21/21/21/21 1/1/1/1 58/58/58/58      160.8/160.8/323.8/323.8 True             PASS
+768    2     355.00 355.00 355.00 355.00 167/167/147/147 21/21/21/21 1/1/1/1 58/58/58/58      160.8/160.8/343.8/343.8 True             PASS
+480    2     211.00 211.00 211.00 211.00 161/161/123/123 21/21/21/21 1/1/1/1 52/52/52/52      152.8/152.8/329.8/329.8 True             PASS
+390    2     166.00 166.00 166.00 166.00 161/161/141/141 32/21/21/21 2/1/1/1 63/52/52/52      152.8/152.8/329.8/329.8 True             FAIL
+
+per-width detail
+
+[1440px] innerW=1440 clientW=1440 scrollW=1440 bodyScrollW=1440
+  grid-template-columns: 267px 267px 267px 267px  gap=16px  row width=1116  sidebar=242 (static)  main=1198 pad=36px/36px
+  card1: w=267 h=167 top=172.8 content=221 label=21px lines=1 need=138.03 valTop=230.8 offset=58 valColor=rgb(6, 27, 49) border=3px rgba(0, 0, 0, 0)
+  card2: w=267 h=167 top=172.8 content=221 label=21px lines=1 need=91.14 valTop=230.8 offset=58 valColor=rgb(67, 56, 202) border=3px rgb(79, 70, 229)
+  card3: w=267 h=167 top=172.8 content=221 label=21px lines=1 need=71.78 valTop=230.8 offset=58 valColor=rgb(0, 104, 55) border=3px rgba(0, 0, 0, 0)
+  card4: w=267 h=167 top=172.8 content=221 label=21px lines=1 need=49.5 valTop=230.8 offset=58 valColor=rgb(200, 30, 30) border=3px rgba(0, 0, 0, 0)
+  overflow scan: docScrollW=1440 bodyScrollW=1440 offenders=0 []
+  AC3: PASS
+[1241px] innerW=1241 clientW=1241 scrollW=1241 bodyScrollW=1241
+  grid-template-columns: 217.25px 217.25px 217.25px 217.25px  gap=16px  row width=917  sidebar=242 (static)  main=999 pad=36px/36px
+  card1: w=217.25 h=185 top=172.8 content=171.25 label=21px lines=1 need=138.03 valTop=230.8 offset=58 valColor=rgb(6, 27, 49) border=3px rgba(0, 0, 0, 0)
+  card2: w=217.25 h=185 top=172.8 content=171.25 label=21px lines=1 need=91.14 valTop=230.8 offset=58 valColor=rgb(67, 56, 202) border=3px rgb(79, 70, 229)
+  card3: w=217.25 h=185 top=172.8 content=171.25 label=21px lines=1 need=71.78 valTop=230.8 offset=58 valColor=rgb(0, 104, 55) border=3px rgba(0, 0, 0, 0)
+  card4: w=217.25 h=185 top=172.8 content=171.25 label=21px lines=1 need=49.5 valTop=230.8 offset=58 valColor=rgb(200, 30, 30) border=3px rgba(0, 0, 0, 0)
+  font-stress (repo Inter TTF): cols=217.25px 217.25px 217.25px 217.25px
+    card1: w=217.25 content=171.25 need=165.53 lines=1 lblH=21 valOff=58
+    card2: w=217.25 content=171.25 need=110.13 lines=1 lblH=21 valOff=58
+    card3: w=217.25 content=171.25 need=92.88 lines=1 lblH=21 valOff=58
+    card4: w=217.25 content=171.25 need=64.27 lines=1 lblH=21 valOff=58
+  overflow scan: docScrollW=1241 bodyScrollW=1241 offenders=0 []
+  AC3: PASS
+[1240px] innerW=1240 clientW=1240 scrollW=1240 bodyScrollW=1240
+  grid-template-columns: 450px 450px  gap=16px  row width=916  sidebar=242 (static)  main=998 pad=36px/36px
+  card1: w=450 h=147 top=172.8 content=404 label=21px lines=1 need=138.03 valTop=230.8 offset=58 valColor=rgb(6, 27, 49) border=3px rgba(0, 0, 0, 0)
+  card2: w=450 h=147 top=172.8 content=404 label=21px lines=1 need=91.14 valTop=230.8 offset=58 valColor=rgb(67, 56, 202) border=3px rgb(79, 70, 229)
+  card3: w=450 h=147 top=335.8 content=404 label=21px lines=1 need=71.78 valTop=393.8 offset=58 valColor=rgb(0, 104, 55) border=3px rgba(0, 0, 0, 0)
+  card4: w=450 h=147 top=335.8 content=404 label=21px lines=1 need=49.5 valTop=393.8 offset=58 valColor=rgb(200, 30, 30) border=3px rgba(0, 0, 0, 0)
+  font-stress (repo Inter TTF): cols=450px 450px
+    card1: w=450 content=404 need=165.53 lines=1 lblH=21 valOff=58
+    card2: w=450 content=404 need=110.13 lines=1 lblH=21 valOff=58
+    card3: w=450 content=404 need=92.88 lines=1 lblH=21 valOff=58
+    card4: w=450 content=404 need=64.27 lines=1 lblH=21 valOff=58
+  overflow scan: docScrollW=1240 bodyScrollW=1240 offenders=0 []
+  AC3: PASS
+[1101px] innerW=1101 clientW=1101 scrollW=1101 bodyScrollW=1101
+  grid-template-columns: 380.5px 380.5px  gap=16px  row width=777  sidebar=242 (static)  main=859 pad=36px/36px
+  card1: w=380.5 h=147 top=172.8 content=334.5 label=21px lines=1 need=138.03 valTop=230.8 offset=58 valColor=rgb(6, 27, 49) border=3px rgba(0, 0, 0, 0)
+  card2: w=380.5 h=147 top=172.8 content=334.5 label=21px lines=1 need=91.14 valTop=230.8 offset=58 valColor=rgb(67, 56, 202) border=3px rgb(79, 70, 229)
+  card3: w=380.5 h=147 top=335.8 content=334.5 label=21px lines=1 need=71.78 valTop=393.8 offset=58 valColor=rgb(0, 104, 55) border=3px rgba(0, 0, 0, 0)
+  card4: w=380.5 h=147 top=335.8 content=334.5 label=21px lines=1 need=49.5 valTop=393.8 offset=58 valColor=rgb(200, 30, 30) border=3px rgba(0, 0, 0, 0)
+  font-stress (repo Inter TTF): cols=380.5px 380.5px
+    card1: w=380.5 content=334.5 need=165.53 lines=1 lblH=21 valOff=58
+    card2: w=380.5 content=334.5 need=110.13 lines=1 lblH=21 valOff=58
+    card3: w=380.5 content=334.5 need=92.88 lines=1 lblH=21 valOff=58
+    card4: w=380.5 content=334.5 need=64.27 lines=1 lblH=21 valOff=58
+  overflow scan: docScrollW=1101 bodyScrollW=1101 offenders=0 []
+  AC3: PASS
+[960px] innerW=960 clientW=960 scrollW=960 bodyScrollW=960
+  grid-template-columns: 310px 310px  gap=16px  row width=636  sidebar=242 (static)  main=718 pad=36px/36px
+  card1: w=310 h=167 top=172.8 content=264 label=21px lines=1 need=138.03 valTop=230.8 offset=58 valColor=rgb(6, 27, 49) border=3px rgba(0, 0, 0, 0)
+  card2: w=310 h=167 top=172.8 content=264 label=21px lines=1 need=91.14 valTop=230.8 offset=58 valColor=rgb(67, 56, 202) border=3px rgb(79, 70, 229)
+  card3: w=310 h=147 top=355.8 content=264 label=21px lines=1 need=71.78 valTop=413.8 offset=58 valColor=rgb(0, 104, 55) border=3px rgba(0, 0, 0, 0)
+  card4: w=310 h=147 top=355.8 content=264 label=21px lines=1 need=49.5 valTop=413.8 offset=58 valColor=rgb(200, 30, 30) border=3px rgba(0, 0, 0, 0)
+  overflow scan: docScrollW=960 bodyScrollW=960 offenders=0 []
+  AC3: PASS
+[959px] innerW=959 clientW=959 scrollW=959 bodyScrollW=None
+  grid-template-columns: 450.5px 450.5px  gap=None  row width=None  sidebar=242 (fixed)  main=None pad=None
+  card1: w=450.5 h=147 top=160.8 content=None label=21px lines=1 need=None valTop=218.8 offset=58 valColor=None border=None
+  card2: w=450.5 h=147 top=160.8 content=None label=21px lines=1 need=None valTop=218.8 offset=58 valColor=None border=None
+  card3: w=450.5 h=147 top=323.8 content=None label=21px lines=1 need=None valTop=381.8 offset=58 valColor=None border=None
+  card4: w=450.5 h=147 top=323.8 content=None label=21px lines=1 need=None valTop=381.8 offset=58 valColor=None border=None
+  AC3: PASS
+[768px] innerW=768 clientW=768 scrollW=768 bodyScrollW=None
+  grid-template-columns: 355px 355px  gap=None  row width=None  sidebar=242 (fixed)  main=None pad=None
+  card1: w=355 h=167 top=160.8 content=None label=21px lines=1 need=None valTop=218.8 offset=58 valColor=None border=None
+  card2: w=355 h=167 top=160.8 content=None label=21px lines=1 need=None valTop=218.8 offset=58 valColor=None border=None
+  card3: w=355 h=147 top=343.8 content=None label=21px lines=1 need=None valTop=401.8 offset=58 valColor=None border=None
+  card4: w=355 h=147 top=343.8 content=None label=21px lines=1 need=None valTop=401.8 offset=58 valColor=None border=None
+  AC3: PASS
+[480px] innerW=480 clientW=480 scrollW=480 bodyScrollW=None
+  grid-template-columns: 211px 211px  gap=None  row width=None  sidebar=242 (fixed)  main=None pad=None
+  card1: w=211 h=161 top=152.8 content=None label=21px lines=1 need=None valTop=204.8 offset=52 valColor=None border=None
+  card2: w=211 h=161 top=152.8 content=None label=21px lines=1 need=None valTop=204.8 offset=52 valColor=None border=None
+  card3: w=211 h=123 top=329.8 content=None label=21px lines=1 need=None valTop=381.8 offset=52 valColor=None border=None
+  card4: w=211 h=123 top=329.8 content=None label=21px lines=1 need=None valTop=381.8 offset=52 valColor=None border=None
+  overflow scan: docScrollW=480 bodyScrollW=480 offenders=53 [{'tag': 'NAV', 'cls': 'sidebar', 'left': -242, 'right': 0}, {'tag': 'DIV', 'cls': 'sidebar-top', 'left': -242, 'right': 0}, {'tag': 'A', 'cls': 'brand-anchor', 'left': -226, 'right': -75}, {'tag': 'SPAN', 'cls': 'brand-tanda', 'left': -226, 'right': -188}, {'tag': 'IMG', 'cls': 'brand-daun', 'left': -221, 'right': -193}]
+  AC3: PASS
+[390px] innerW=390 clientW=390 scrollW=390 bodyScrollW=None
+  grid-template-columns: 166px 166px  gap=None  row width=None  sidebar=242 (fixed)  main=None pad=None
+  card1: w=166 h=161 top=152.8 content=None label=32px lines=2 need=None valTop=215.8 offset=63 valColor=None border=None
+  card2: w=166 h=161 top=152.8 content=None label=21px lines=1 need=None valTop=204.8 offset=52 valColor=None border=None
+  card3: w=166 h=141 top=329.8 content=None label=21px lines=1 need=None valTop=381.8 offset=52 valColor=None border=None
+  card4: w=166 h=141 top=329.8 content=None label=21px lines=1 need=None valTop=381.8 offset=52 valColor=None border=None
+  AC3: FAIL
+
+verdicts
+  1440  4 cols, equal widths, one label line, value offsets equal, no h-scroll -> PASS
+  1241  4 cols (first 4-up width), 217.25 x4, labels 21/1 line, offset 58 x4, no h-scroll -> PASS  [D3 close-out]
+  1240  2 cols (450.00 x2), 2x2, labels 21, offsets 58, tops 172.8/335.8 -> PASS
+  1101  2 cols (380.50 x2), 2x2, labels 21, offsets 58 -> PASS  [the Rev 4 failure width]
+  960   2 cols (310.00 x2), 2x2, labels 21, offsets 58 -> PASS
+  480   2 cols (211.00 x2), 2x2, labels 21, offsets 52 (mobile type scale) -> PASS; sidebar off-canvas by design
+  390   N-6 carried: 166px cards, card 1 label 32px / 2 lines, value 63 vs 52 -> FAIL at a C5 width, out of AC3's audited set
+
+band scan (rev5-band-scan.json) - 960..1440 every 20px, plus 1240/1241
+width  cols  rows(n x widths)  lbl heights  max lines  val offsets  scrollW  verdict
+960    2     2x[310] / 2x[310] 21/21        1          58/58        960      PASS
+980    2     2x[320] / 2x[320] 21/21        1          58/58        980      PASS
+1000   2     2x[330] / 2x[330] 21/21        1          58/58        1000     PASS
+1020   2     2x[340] / 2x[340] 21/21        1          58/58        1020     PASS
+1040   2     2x[350] / 2x[350] 21/21        1          58/58        1040     PASS
+1060   2     2x[360] / 2x[360] 21/21        1          58/58        1060     PASS
+1080   2     2x[370] / 2x[370] 21/21        1          58/58        1080     PASS
+1100   2     2x[380] / 2x[380] 21/21        1          58/58        1100     PASS
+1120   2     2x[390] / 2x[390] 21/21        1          58/58        1120     PASS
+1140   2     2x[400] / 2x[400] 21/21        1          58/58        1140     PASS
+1160   2     2x[410] / 2x[410] 21/21        1          58/58        1160     PASS
+1180   2     2x[420] / 2x[420] 21/21        1          58/58        1180     PASS
+1200   2     2x[430] / 2x[430] 21/21        1          58/58        1200     PASS
+1220   2     2x[440] / 2x[440] 21/21        1          58/58        1220     PASS
+1240   2     2x[450] / 2x[450] 21/21        1          58/58        1240     PASS
+1240   2     2x[450] / 2x[450] 21/21        1          58/58        1240     PASS
+1241   4     4x[217.25]       21           1          58           1241     PASS
+1260   4     4x[222]          21           1          58           1260     PASS
+1280   4     4x[227]          21           1          58           1280     PASS
+1300   4     4x[232]          21           1          58           1300     PASS
+1320   4     4x[237]          21           1          58           1320     PASS
+1340   4     4x[242]          21           1          58           1340     PASS
+1360   4     4x[247]          21           1          58           1360     PASS
+1380   4     4x[252]          21           1          58           1380     PASS
+1400   4     4x[257]          21           1          58           1400     PASS
+1420   4     4x[262]          21           1          58           1420     PASS
+1440   4     4x[267]          21           1          58           1440     PASS
+widths scanned: 27; failing widths: []
